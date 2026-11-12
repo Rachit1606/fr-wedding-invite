@@ -1,0 +1,356 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf5eb;
+  --foreground: #26181a;
+  --font-cormorant: "Cormorant Garamond", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --font-jakarta: "Plus Jakarta Sans", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-vibes: "Great Vibes", "Segoe Script", "Apple Chancery", "Brush Script MT", cursive;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ivory: #faf5eb;
+  --color-parchment: #f3e8d6;
+  --color-crimson: #6b1829;
+  --color-crimson-deep: #440c18;
+  --color-gold: #c8a253;
+  --color-gold-light: #e8cf92;
+  --color-ink: #26181a;
+  --color-ink-muted: #655052;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-script: var(--font-vibes), cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Subtle luxury handmade paper + gold radial ambient glow */
+.bg-royal-parchment {
+  background-color: #faf5eb;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(200, 162, 83, 0.16), transparent 42%),
+    radial-gradient(circle at 84% 28%, rgba(107, 24, 41, 0.08), transparent 45%),
+    radial-gradient(circle at 50% 88%, rgba(200, 162, 83, 0.14), transparent 50%);
+}
+
+/* Deep royal maroon velvet & antique zari aura */
+.bg-silk-backdrop {
+  background-color: #2c0610;
+  background-image:
+    radial-gradient(circle at 50% 28%, rgba(145, 32, 54, 0.65) 0%, rgba(56, 9, 21, 0.94) 55%, rgba(30, 4, 11, 1) 100%),
+    radial-gradient(circle at 15% 82%, rgba(232, 207, 146, 0.14), transparent 42%),
+    radial-gradient(circle at 85% 18%, rgba(200, 162, 83, 0.15), transparent 40%);
+}
+
+/* Subtle gold metallic sheen for couture cards & buttons */
+.bg-gold-shimmer {
+  background: linear-gradient(
+    115deg,
+    #b68c3a 0%,
+    #e8cf92 35%,
+    #f6e5b8 50%,
+    #c8a253 70%,
+    #9e7629 100%
+  );
+  background-size: 200% auto;
+}
+
+/* 3D Envelope Mechanics */
+.envelope-perspective {
+  perspective: 1600px;
+}
+
+.envelope-flap {
+  transform-origin: top center;
+  transform-style: preserve-3d;
+  transition: transform 1.05s cubic-bezier(0.25, 1, 0.45, 1);
+}
+
+.envelope-flap[data-open="true"] {
+  transform: rotateX(180deg);
+}
+
+.envelope-card {
+  transition:
+    transform 1.25s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 1.25s ease,
+    opacity 0.65s ease;
+  will-change: transform;
+}
+
+.envelope-card[data-open="true"] {
+  transform: translateY(-135px) scale(1.02);
+  box-shadow: 0 28px 55px -12px rgba(24, 4, 8, 0.45);
+}
+
+@media (max-width: 640px) {
+  .envelope-card[data-open="true"] {
+    transform: translateY(-105px) scale(1.01);
+  }
+}
+
+@keyframes seal-crack-anim {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 4px 12px rgba(40, 6, 12, 0.6));
+  }
+  30% {
+    transform: scale(0.95);
+  }
+  60% {
+    transform: scale(1.06);
+    filter: drop-shadow(0 0 18px rgba(245, 175, 45, 0.95));
+  }
+  100% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+}
+
+.animate-seal-crack {
+  animation: seal-crack-anim 0.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes gentle-pulse-ring {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.14);
+    opacity: 0.85;
+  }
+}
+
+.wax-seal-pulse {
+  animation: gentle-pulse-ring 2.8s ease-in-out infinite;
+}
+
+@keyframes slow-mandala-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-mandala-slow {
+  animation: slow-mandala-spin 64s linear infinite;
+}
+
+@keyframes fade-up-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up-enter 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Hanging Lantern Pendulum Sway Animations */
+@keyframes lantern-sway-left {
+  0%, 100% {
+    transform: rotate(-3.5deg);
+  }
+  50% {
+    transform: rotate(3.5deg);
+  }
+}
+
+@keyframes lantern-sway-right {
+  0%, 100% {
+    transform: rotate(3.2deg);
+  }
+  50% {
+    transform: rotate(-3.2deg);
+  }
+}
+
+@keyframes lantern-sway-center-left {
+  0%, 100% {
+    transform: rotate(-2.4deg);
+  }
+  50% {
+    transform: rotate(2.4deg);
+  }
+}
+
+@keyframes lantern-sway-center-right {
+  0%, 100% {
+    transform: rotate(2.6deg);
+  }
+  50% {
+    transform: rotate(-2.6deg);
+  }
+}
+
+/* Lantern Candle Flame & Ambient Glow Flicker */
+@keyframes candle-flicker {
+  0%, 100% {
+    opacity: 0.88;
+    filter: drop-shadow(0 0 8px rgba(245, 175, 45, 0.7)) drop-shadow(0 0 18px rgba(232, 155, 37, 0.45));
+    transform: scale(1);
+  }
+  25% {
+    opacity: 1;
+    filter: drop-shadow(0 0 13px rgba(255, 210, 105, 0.85)) drop-shadow(0 0 25px rgba(232, 155, 37, 0.65));
+    transform: scale(1.04);
+  }
+  60% {
+    opacity: 0.82;
+    filter: drop-shadow(0 0 6px rgba(245, 175, 45, 0.6)) drop-shadow(0 0 14px rgba(232, 155, 37, 0.35));
+    transform: scale(0.97);
+  }
+  80% {
+    opacity: 0.95;
+    filter: drop-shadow(0 0 11px rgba(245, 175, 45, 0.8)) drop-shadow(0 0 20px rgba(232, 155, 37, 0.5));
+    transform: scale(1.02);
+  }
+}
+
+/* Floating Flower Petal Drifts */
+@keyframes petal-fall-1 {
+  0% {
+    transform: translate3d(0, -20px, 0) rotate(0deg) scale(0.85);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.95;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(32px, 580px, 0) rotate(350deg) scale(1.05);
+    opacity: 0;
+  }
+}
+
+@keyframes petal-fall-2 {
+  0% {
+    transform: translate3d(0, -20px, 0) rotate(0deg) scale(1);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.92;
+  }
+  85% {
+    opacity: 0.82;
+  }
+  100% {
+    transform: translate3d(-38px, 580px, 0) rotate(-320deg) scale(0.9);
+    opacity: 0;
+  }
+}
+
+@keyframes petal-fall-3 {
+  0% {
+    transform: translate3d(0, -20px, 0) rotate(0deg) scale(0.75);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.95;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(24px, 580px, 0) rotate(290deg) scale(1.1);
+    opacity: 0;
+  }
+}
+
+/* Fairy Light Gold Sparkle Twinkle */
+@keyframes gold-twinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.25);
+  }
+}
+
+.animate-lantern-1 {
+  transform-origin: top center;
+  animation: lantern-sway-left 4.8s ease-in-out infinite;
+}
+
+.animate-lantern-2 {
+  transform-origin: top center;
+  animation: lantern-sway-center-left 5.4s ease-in-out infinite;
+}
+
+.animate-lantern-3 {
+  transform-origin: top center;
+  animation: lantern-sway-center-right 5.0s ease-in-out infinite;
+}
+
+.animate-lantern-4 {
+  transform-origin: top center;
+  animation: lantern-sway-right 4.5s ease-in-out infinite;
+}
+
+.animate-candle-glow {
+  animation: candle-flicker 3.2s ease-in-out infinite;
+}
+
+.animate-petal-1 {
+  animation: petal-fall-1 7s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+}
+
+.animate-petal-2 {
+  animation: petal-fall-2 8.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+}
+
+.animate-petal-3 {
+  animation: petal-fall-3 6.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) infinite;
+}
+
+.animate-gold-twinkle {
+  animation: gold-twinkle 3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .envelope-flap,
+  .envelope-card,
+  .wax-seal-pulse,
+  .animate-mandala-slow,
+  .animate-fade-up,
+  .animate-lantern-1,
+  .animate-lantern-2,
+  .animate-lantern-3,
+  .animate-lantern-4,
+  .animate-candle-glow,
+  .animate-petal-1,
+  .animate-petal-2,
+  .animate-petal-3,
+  .animate-gold-twinkle {
+    animation: none !important;
+    transition: opacity 0.2s ease !important;
+  }
+}

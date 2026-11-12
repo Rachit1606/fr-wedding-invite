@@ -1,0 +1,88 @@
+[
+  {
+    "id": "guest-001",
+    "slug": "fk8m2q9x",
+    "displayName": "Mr. Khanna & Family",
+    "salutation": "Dearest",
+    "accessTier": "all-events",
+    "side": "both",
+    "relationTag": "Cherished Family · All Celebrations",
+    "personalNote": "From decades of shared festivals to watching Freya & Rachit begin their forever, your blessings and joyful presence across every single celebration in Kapurthala mean the world to our families.",
+    "invitedEventIds": [
+      "engagement",
+      "haldi",
+      "mehendi",
+      "jaago",
+      "wedding-ceremony"
+    ],
+    "maxPartySize": 4,
+    "tableAssignmentHint": "Family Suite Wing · Priority Venue Valet",
+    "accommodationNote": "Rooms reserved at Hotel Ramada Kapurthala starting Feb 9, 12:00 PM."
+  },
+  {
+    "id": "guest-002",
+    "slug": "rh4v8n3p",
+    "displayName": "Mrs. Sunita Sharma & Family",
+    "salutation": "With Love & Reverence to",
+    "accessTier": "wedding-and-prewedding",
+    "side": "groom",
+    "relationTag": "Maternal Family · Pre-Wedding & Wedding",
+    "personalNote": "The Haldi, Mehendi, and Sangeet & Jaago at 45 Karol Bagh simply cannot begin without your laughter, folk songs, and blessings before we gather at Hotel Ramada for Freya & Rachit's vows.",
+    "invitedEventIds": [
+      "haldi",
+      "mehendi",
+      "jaago",
+      "wedding-ceremony"
+    ],
+    "maxPartySize": 5,
+    "tableAssignmentHint": "Groom's Family Pavilion",
+    "accommodationNote": "Family rooms arranged near 45 Karol Bagh starting Feb 10 morning."
+  },
+  {
+    "id": "guest-003",
+    "slug": "mh6r2w9z",
+    "displayName": "Mr. Vikram Mehta & Associates",
+    "salutation": "Cordially Inviting",
+    "accessTier": "engagement-only",
+    "side": "bride",
+    "relationTag": "Leadership & Studio Colleagues · Engagement",
+    "personalNote": "As we kick off the wedding festivities in Kapurthala, we would be honored to raise a toast with you at Freya & Rachit's Engagement & Ring Ceremony at Best Western Kapurthala on February 9.",
+    "invitedEventIds": [
+      "engagement"
+    ],
+    "maxPartySize": 2,
+    "tableAssignmentHint": "Best Western Kapurthala · VIP Lounge Table 4"
+  },
+  {
+    "id": "guest-004",
+    "slug": "kp3t5y8b",
+    "displayName": "Kabir, Rhea & Squad",
+    "salutation": "Hey Besties,",
+    "accessTier": "wedding-and-prewedding",
+    "side": "bride",
+    "relationTag": "University Inner Circle · Mehendi to Wedding Ceremony",
+    "personalNote": "Pack your loudest Bhangra energy and best outfits—we need you front and center from the afternoon Mehendi and Sangeet & Jaago at 45 Karol Bagh all the way through Freya & Rachit's Wedding Ceremony at Hotel Ramada!",
+    "invitedEventIds": [
+      "mehendi",
+      "jaago",
+      "wedding-ceremony"
+    ],
+    "maxPartySize": 3,
+    "tableAssignmentHint": "Friends Courtyard Lounge"
+  },
+  {
+    "id": "guest-005",
+    "slug": "vm9d4c7k",
+    "displayName": "Dr. Arvind & Mrs. Kavita Verma",
+    "salutation": "Respectfully Inviting",
+    "accessTier": "wedding-day-only",
+    "side": "both",
+    "relationTag": "Honored Family Mentors · Wedding Day",
+    "personalNote": "Your wisdom and affection have guided both our families for years. We warmly invite you to bless Freya & Rachit during the sacred Wedding Ceremony at Hotel Ramada Kapurthala.",
+    "invitedEventIds": [
+      "wedding-ceremony"
+    ],
+    "maxPartySize": 2,
+    "tableAssignmentHint": "Mandap Front Row & Family Pavilion"
+  }
+]

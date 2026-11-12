@@ -1,0 +1,50 @@
+[
+  {
+    "id": "moment-01",
+    "title": "Royal Kapurthala Keepsake Portrait",
+    "caption": "Freya & Rachit in royal wedding couture under hanging lanterns and floral canopy.",
+    "dateLabel": "Illustrated Keepsake",
+    "locationLabel": "Freya & Rachit",
+    "imageSrc": "/images/couple/moment-1.svg",
+    "imageAlt": "Illustrated royal watercolor wedding portrait for Freya Jayant Vora and Rachit Khanna with hanging brass lanterns and floral canopy",
+    "doodleKey": "ring-sparkle",
+    "frameStyle": "arch",
+    "tiltClass": "-rotate-1"
+  },
+  {
+    "id": "moment-02",
+    "title": "Sunlit Laughter & Marigolds",
+    "caption": "Replace this frame in public/images/couple/ with your favorite pre-wedding snapshot.",
+    "dateLabel": "Save The Date",
+    "locationLabel": "45 Karol Bagh Courtyard",
+    "imageSrc": "/images/couple/moment-2.svg",
+    "imageAlt": "Illustrated floral keepsake card for Freya & Rachit",
+    "doodleKey": "marigold-hearts",
+    "frameStyle": "polaroid",
+    "tiltClass": "rotate-1"
+  },
+  {
+    "id": "moment-03",
+    "title": "Dance Floor Ready",
+    "caption": "Practicing our Sangeet & Jaago steps until the dhol drops.",
+    "dateLabel": "Feb 2027 Prep",
+    "locationLabel": "Sangeet Rehearsals",
+    "imageSrc": "/images/couple/moment-3.svg",
+    "imageAlt": "Illustrated festive celebration card for Freya & Rachit",
+    "doodleKey": "dhol-beats",
+    "frameStyle": "polaroid",
+    "tiltClass": "-rotate-1"
+  },
+  {
+    "id": "moment-04",
+    "title": "Kapurthala Awaits Us",
+    "caption": "Counting down the days to celebrate in Kapurthala, Punjab with all of you.",
+    "dateLabel": "Feb 9–11, 2027",
+    "locationLabel": "Kapurthala, Punjab",
+    "imageSrc": "/images/couple/moment-4.svg",
+    "imageAlt": "Illustrated Kapurthala heritage silhouette card for Freya & Rachit",
+    "doodleKey": "kapurthala-heritage",
+    "frameStyle": "stamp",
+    "tiltClass": "rotate-1"
+  }
+]

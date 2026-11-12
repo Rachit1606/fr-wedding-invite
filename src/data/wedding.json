@@ -1,0 +1,40 @@
+{
+  "coupleNames": {
+    "first": "Rachit",
+    "second": "Freya",
+    "brideFullName": "Freya Jayant Vora",
+    "groomFullName": "Rachit Khanna",
+    "monogram": "R & F"
+  },
+  "hosts": {
+    "groomSide": "The Khanna Family",
+    "brideSide": "The Vora Family"
+  },
+  "city": "Kapurthala",
+  "state": "Punjab",
+  "country": "India",
+  "dateRangeLabel": "February 9 – 11, 2027",
+  "primaryCeremonyIso": "2027-02-11T11:00:00+05:30",
+  "primaryCeremonyLabel": "Wedding Ceremony · Feb 11, 2027",
+  "hashtag": "#RachitAndFreya",
+  "rsvpDeadlineLabel": "January 10, 2027",
+  "music": {
+    "title": "Wedding Playlist",
+    "subtitle": "Rachit & Freya Celebrations",
+    "trackSrc": "/audio/alfaaz.mp3",
+    "playlist": [
+      {
+        "id": "alfaaz",
+        "title": "Alfaaz",
+        "subtitle": "Romantic Wedding Melody",
+        "src": "/audio/alfaaz.mp3"
+      },
+      {
+        "id": "aaj-sajeya",
+        "title": "Aaj Sajeya",
+        "subtitle": "Joyful Wedding & Baaraat Anthem",
+        "src": "/audio/aajsajeya.mp3"
+      }
+    ]
+  }
+}

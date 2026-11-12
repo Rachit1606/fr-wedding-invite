@@ -1,0 +1,44 @@
+[
+  {
+    "dateIso": "2027-02-09",
+    "dayLabel": "Tuesday · Feb 9, 2027",
+    "shortDate": "Feb 9",
+    "condition": "clear-evening",
+    "conditionLabel": "Crisp & Clear Winter Evening",
+    "highCelsius": 21,
+    "lowCelsius": 9,
+    "humidityPercent": 54,
+    "windKmh": 8,
+    "sunsetTime": "6:08 PM",
+    "goldenHourRange": "5:26 PM – 6:08 PM",
+    "wardrobeTip": "Pleasant daytime mildness cooling to 9°C by evening—carry a cashmere shawl or tailored blazer to Best Western Kapurthala."
+  },
+  {
+    "dateIso": "2027-02-10",
+    "dayLabel": "Wednesday · Feb 10, 2027",
+    "shortDate": "Feb 10",
+    "condition": "sunny",
+    "conditionLabel": "Bright Sunshine & Chilly Night",
+    "highCelsius": 22,
+    "lowCelsius": 9,
+    "humidityPercent": 52,
+    "windKmh": 9,
+    "sunsetTime": "6:09 PM",
+    "goldenHourRange": "5:27 PM – 6:09 PM",
+    "wardrobeTip": "Comfortable sunshine for Haldi & Mehendi at 45 Karol Bagh; layer with a warm velvet wrap for the evening Sangeet & Jaago."
+  },
+  {
+    "dateIso": "2027-02-11",
+    "dayLabel": "Thursday · Feb 11, 2027",
+    "shortDate": "Feb 11",
+    "condition": "partly-cloudy",
+    "conditionLabel": "Gentle Breeze & Clear Stars",
+    "highCelsius": 21,
+    "lowCelsius": 10,
+    "humidityPercent": 55,
+    "windKmh": 8,
+    "sunsetTime": "6:10 PM",
+    "goldenHourRange": "5:28 PM – 6:10 PM",
+    "wardrobeTip": "Ideal winter-spring Punjab weather for silk sarees and sherwanis during the Wedding Ceremony at Hotel Ramada Kapurthala."
+  }
+]
