@@ -1,31 +1,171 @@
 [
   {
-    "id": "engagement",
-    "slug": "engagement",
-    "title": "Engagement",
-    "subtitle": "The Ring Ceremony & Celebration Dinner",
-    "category": "engagement",
-    "themeKey": "champagne-royal",
+    "id": "mehndi",
+    "slug": "mehndi",
+    "orderLabel": "01 / 08",
+    "title": "Mehndi Ceremony",
+    "subtitle": "Hands adorned · Hearts entwined",
+    "tagline": "Hands adorned · Hearts entwined",
+    "quote": "“Where henna blooms, love begins to write its first beautiful chapter.”",
+    "category": "pre-wedding",
+    "themeKey": "emerald-botanical",
     "dateIso": "2027-02-09",
-    "dateLabel": "Tuesday, February 9, 2027",
+    "dateLabel": "Tuesday, 9 Feb 2027",
     "dayNumber": 1,
-    "startTimeIso": "2027-02-09T18:30:00+05:30",
-    "timeRangeLabel": "6:30 PM – 11:00 PM IST",
-    "description": "An intimate twilight celebration marking the official exchange of rings at Best Western Kapurthala, followed by toasts, music, and a celebratory dinner.",
+    "startTimeIso": "2027-02-09T11:00:00+05:30",
+    "timeRangeLabel": "11:00 AM",
+    "description": "Where henna blooms, love begins to write its first beautiful chapter. An intimate garden courtyard gathering with skilled mehndi artists, folk geet, and warm family celebration.",
     "dressCode": {
-      "themeTitle": "Champagne, Ivory & Pearl Couture",
-      "summary": "Modern Indo-Western silhouettes with subtle metallic shimmer and sculpted tailoring.",
-      "womensAttire": "Champagne pre-draped sarees, ivory gowns, or pearl-embroidered anarkalis.",
-      "mensAttire": "Ivory or charcoal bandhgala suits, tailored tuxedos, or silk Nehru jackets.",
+      "themeTitle": "Botanical Greens & Floral Silhouettes",
+      "summary": "Festive greens, mint, pistachio, and cheerful floral prints.",
+      "womensAttire": "Emerald or mint lehengas, shararas, floral anarkalis, or draped sarees.",
+      "mensAttire": "Sage, olive, or ivory linen kurtas with floral or textured Nehru vests.",
       "swatches": [
-        { "name": "Champagne", "hex": "#E3C578" },
-        { "name": "Warm Ivory", "hex": "#F5EFE6" },
-        { "name": "Rosewood", "hex": "#9C5B62" },
-        { "name": "Obsidian", "hex": "#2A2426" }
+        { "name": "Peacock Emerald", "hex": "#16655B" },
+        { "name": "Sage Green", "hex": "#8AB17D" },
+        { "name": "Henna Herb", "hex": "#4A6B47" },
+        { "name": "Ivory Bloom", "hex": "#FAF6ED" }
       ]
     },
     "venue": {
-      "name": "Best Western Kapurthala",
+      "name": "45, Karol Bagh, Kapurthala",
+      "area": "Karol Bagh, Kapurthala",
+      "address": "45, Karol Bagh, Kapurthala, Punjab 144601, India",
+      "mapQuery": "45 Karol Bagh Kapurthala Punjab India",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=45+Karol+Bagh+Kapurthala+Punjab+India",
+      "parkingOrShuttleNote": "Hosted at home at 45 Karol Bagh; dedicated parking assistance available along the lane."
+    },
+    "rituals": [
+      {
+        "time": "11:00 AM",
+        "title": "Mehndi Artistry Begins",
+        "detail": "Bridal and guest henna application with traditional Punjabi folk singing."
+      },
+      {
+        "time": "1:00 PM",
+        "title": "Courtyard Lunch & Chooris",
+        "detail": "Fresh garden lunch and artisanal bangle station for guests."
+      }
+    ]
+  },
+  {
+    "id": "shagun",
+    "slug": "shagun",
+    "orderLabel": "02 / 08",
+    "title": "Shagun Ceremony",
+    "subtitle": "Blessings · Togetherness",
+    "tagline": "Blessings · Togetherness",
+    "quote": "“A little shagun, a lifetime of blessings — where two families become one.”",
+    "category": "ceremony",
+    "themeKey": "champagne-royal",
+    "dateIso": "2027-02-09",
+    "dateLabel": "Tuesday, 9 Feb 2027",
+    "dayNumber": 1,
+    "startTimeIso": "2027-02-09T20:00:00+05:30",
+    "timeRangeLabel": "8:00 PM",
+    "description": "A little shagun, a lifetime of blessings — where two families become one. Elders exchange auspicious blessings, tokens of love, and sacred greetings.",
+    "dressCode": {
+      "themeTitle": "Classic Gold, Ivory & Heritage Formals",
+      "summary": "Refined Indian traditional or Indo-Western evening wear.",
+      "womensAttire": "Banarasi or Kanjeevaram silk sarees, embellished suits, or festive lehengas.",
+      "mensAttire": "Tailored bandhgalas, silk kurta-churidars, or structured Nehru jacket sets.",
+      "swatches": [
+        { "name": "Champagne Gold", "hex": "#E3C578" },
+        { "name": "Warm Ivory", "hex": "#F5EFE6" },
+        { "name": "Rosewood", "hex": "#9C5B62" },
+        { "name": "Deep Ochre", "hex": "#C8A253" }
+      ]
+    },
+    "venue": {
+      "name": "Venue to be shared with family",
+      "area": "Kapurthala, Punjab",
+      "address": "Venue details to be shared directly with family members, Kapurthala, Punjab",
+      "mapQuery": "Kapurthala Punjab India",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kapurthala+Punjab+India",
+      "parkingOrShuttleNote": "Venue coordination and hospitality guidance provided upon arrival."
+    },
+    "rituals": [
+      {
+        "time": "8:00 PM",
+        "title": "Auspicious Tilak & Shagun",
+        "detail": "Family elders bless the couple with ceremonial shagun, sweets, and tokens of affection."
+      }
+    ]
+  },
+  {
+    "id": "ring-ceremony",
+    "slug": "ring-ceremony",
+    "orderLabel": "03 / 08",
+    "title": "Ring Ceremony",
+    "subtitle": "A promise · Forever begins",
+    "tagline": "A promise · Forever begins",
+    "quote": "“A circle with no end, just like the love we promise today.”",
+    "category": "engagement",
+    "themeKey": "champagne-royal",
+    "dateIso": "2027-02-09",
+    "dateLabel": "Tuesday, 9 Feb 2027",
+    "dayNumber": 1,
+    "startTimeIso": "2027-02-09T21:00:00+05:30",
+    "timeRangeLabel": "9:00 PM",
+    "description": "A circle with no end, just like the love we promise today. Freya & Rachit formally exchange rings to begin their journey towards forever.",
+    "dressCode": {
+      "themeTitle": "Cocktail Glamour & Royal Radiance",
+      "summary": "Evening wear with subtle sparkle, shimmer, and sharp tailoring.",
+      "womensAttire": "Cocktail sarees, metallic gowns, or contemporary fusion sets.",
+      "mensAttire": "Sharp tuxedos, charcoal suits, or silk bandhgalas.",
+      "swatches": [
+        { "name": "Zari Gold", "hex": "#D4AF37" },
+        { "name": "Pearl White", "hex": "#FDFCF7" },
+        { "name": "Midnight Wine", "hex": "#5C1D24" },
+        { "name": "Obsidian", "hex": "#1F1A1B" }
+      ]
+    },
+    "venue": {
+      "name": "Venue to be shared with family",
+      "area": "Kapurthala, Punjab",
+      "address": "Venue details to be shared directly with family members, Kapurthala, Punjab",
+      "mapQuery": "Kapurthala Punjab India",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kapurthala+Punjab+India",
+      "parkingOrShuttleNote": "Valet assistance and coordinator available at the entrance."
+    },
+    "rituals": [
+      {
+        "time": "9:00 PM",
+        "title": "Exchange of Rings",
+        "detail": "Freya & Rachit exchange rings amidst celebration toasts and loving applause."
+      }
+    ]
+  },
+  {
+    "id": "dance-and-dine",
+    "slug": "dance-and-dine",
+    "orderLabel": "04 / 08",
+    "title": "Dance & Dine",
+    "subtitle": "Music · Laughter · Feast",
+    "tagline": "Music · Laughter · Feast",
+    "quote": "“Tonight we dance, we laugh, we celebrate — because happiness tastes better together.”",
+    "category": "pre-wedding",
+    "themeKey": "velvet-gala",
+    "dateIso": "2027-02-09",
+    "dateLabel": "Tuesday, 9 Feb 2027",
+    "dayNumber": 1,
+    "startTimeIso": "2027-02-09T21:30:00+05:30",
+    "timeRangeLabel": "9:30 PM onwards",
+    "description": "Tonight we dance, we laugh, we celebrate — because happiness tastes better together. An electric evening featuring musical dance performances and a sumptuous banquet.",
+    "dressCode": {
+      "themeTitle": "Velvet Gala & Festive Chic",
+      "summary": "Modern Indo-Western silhouettes crafted for dancing and celebrating.",
+      "womensAttire": "Designer lehengas, draped evening sarees, or modern cocktail attire.",
+      "mensAttire": "Tailored dinner jackets, tuxedos, or embroidered bandhgalas.",
+      "swatches": [
+        { "name": "Royal Velvet", "hex": "#3B2F4A" },
+        { "name": "Gilded Gold", "hex": "#C8A253" },
+        { "name": "Midnight Indigo", "hex": "#1E2A4A" },
+        { "name": "Parchment Cream", "hex": "#FAF6ED" }
+      ]
+    },
+    "venue": {
+      "name": "Best Western, Kapurthala",
       "area": "Kapurthala, Punjab",
       "address": "Best Western Kapurthala, Jalandhar Road, Kapurthala, Punjab 144601, India",
       "mapQuery": "Best Western Kapurthala Punjab India",
@@ -34,193 +174,180 @@
     },
     "rituals": [
       {
-        "time": "6:30 PM",
-        "title": "Welcome Drinks & Appetizers",
-        "detail": "Warm hospitality, artisanal mocktails, and live acoustic melodies as guests arrive."
+        "time": "9:30 PM",
+        "title": "Dance Floor Opens",
+        "detail": "Family dance performances followed by an energetic open DJ dance floor."
       },
       {
-        "time": "7:45 PM",
-        "title": "Tilak & Ring Exchange",
-        "detail": "Blessings from both elders followed by the formal exchange of rings."
-      },
-      {
-        "time": "8:45 PM",
-        "title": "Celebration Toasts & Gala Dinner",
-        "detail": "Family tributes and a curated North Indian & contemporary banquet."
+        "time": "10:30 PM",
+        "title": "Gala Dinner Spread",
+        "detail": "Curated culinary feast celebrating Punjabi & contemporary delicacies."
       }
     ]
   },
   {
     "id": "haldi",
     "slug": "haldi",
-    "title": "Haldi",
-    "subtitle": "Sunlit Haldi & Phoolon Ki Holi at Home",
+    "orderLabel": "05 / 08",
+    "title": "Haldi Ceremony",
+    "subtitle": "Golden glow · Joyful rituals",
+    "tagline": "Golden glow · Joyful rituals",
+    "quote": "“Golden haldi, golden smiles — a glow that comes from being loved.”",
     "category": "pre-wedding",
     "themeKey": "marigold-sun",
     "dateIso": "2027-02-10",
-    "dateLabel": "Wednesday, February 10, 2027",
+    "dateLabel": "Wednesday, 10 Feb 2027",
     "dayNumber": 2,
-    "startTimeIso": "2027-02-10T10:00:00+05:30",
-    "timeRangeLabel": "10:00 AM – 1:00 PM IST",
-    "description": "Morning sunbeams, fresh marigold garlands, sacred turmeric blessings, and a joyful shower of rose and jasmine petals in the family home courtyard at 45 Karol Bagh.",
+    "startTimeIso": "2027-02-10T11:00:00+05:30",
+    "timeRangeLabel": "11:00 AM",
+    "description": "Golden haldi, golden smiles — a glow that comes from being loved. Turmeric blessings, floral marigold showers, and joyful laughter under the morning sun.",
     "dressCode": {
       "themeTitle": "Marigold, Turmeric & Sunlit Yellow",
-      "summary": "Breathable daytime cottons, linens, and organzas meant for sunshine and petal showers.",
-      "womensAttire": "Mustard, sunshine yellow, or floral cotton lehengas, shararas, and organza sarees.",
-      "mensAttire": "Yellow or white Chikankari kurtas paired with linen Nehru vests and sunglasses.",
+      "summary": "Lightweight festive cottons, linens, and organzas in radiant yellows.",
+      "womensAttire": "Mustard, sunshine yellow, or floral lehengas, shararas, and organza sarees.",
+      "mensAttire": "Yellow or ivory Chikankari kurtas paired with linen Nehru vests.",
       "swatches": [
         { "name": "Marigold", "hex": "#E89B25" },
-        { "name": "Turmeric", "hex": "#F5C443" },
-        { "name": "Blush Petal", "hex": "#F2B5B5" },
+        { "name": "Turmeric Yellow", "hex": "#F5C443" },
+        { "name": "Blush Rose", "hex": "#F2B5B5" },
         { "name": "Cotton Cream", "hex": "#FFF9EB" }
       ]
     },
     "venue": {
-      "name": "Khanna Residence · 45 Karol Bagh",
-      "area": "Karol Bagh, Kapurthala",
-      "address": "45 Karol Bagh, Kapurthala, Punjab 144601, India",
-      "mapQuery": "45 Karol Bagh Kapurthala Punjab India",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=45+Karol+Bagh+Kapurthala+Punjab+India",
-      "parkingOrShuttleNote": "Hosted at home at 45 Karol Bagh; dedicated parking assistance available along the lane."
+      "name": "Venue to be shared with family",
+      "area": "Kapurthala, Punjab",
+      "address": "Venue details to be shared directly with family members, Kapurthala, Punjab",
+      "mapQuery": "Kapurthala Punjab India",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kapurthala+Punjab+India",
+      "parkingOrShuttleNote": "Hospitality attendants on site for guest parking and welcome refreshments."
     },
     "rituals": [
       {
-        "time": "10:00 AM",
-        "title": "Chai, Chaat & Morning Brunch",
-        "detail": "Freshly brewed masala chai, crisp Punjabi pakoras, jalebi, and home-style treats."
-      },
-      {
         "time": "11:00 AM",
-        "title": "Sacred Haldi Anointing",
-        "detail": "Loved ones apply auspicious sandalwood-turmeric paste to Freya & Rachit."
+        "title": "Sacred Haldi Ubtan",
+        "detail": "Family and loved ones apply fragrant turmeric paste with heartiest blessings."
       },
       {
         "time": "12:00 PM",
         "title": "Phoolon Ki Holi",
-        "detail": "Cascading marigold and rose petals set to upbeat folk dholak rhythms."
+        "detail": "Marigold and rose petal showers set to cheerful Punjabi dholak beats."
       }
     ]
   },
   {
-    "id": "mehendi",
-    "slug": "mehendi",
-    "title": "Mehendi",
-    "subtitle": "Home Courtyard Henna & Afternoon Festivities",
-    "category": "pre-wedding",
-    "themeKey": "emerald-botanical",
-    "dateIso": "2027-02-10",
-    "dateLabel": "Wednesday, February 10, 2027",
-    "dayNumber": 2,
-    "startTimeIso": "2027-02-10T14:30:00+05:30",
-    "timeRangeLabel": "2:30 PM – 5:30 PM IST",
-    "description": "An intimate afternoon gathering at 45 Karol Bagh featuring intricate bridal & guest henna artisans, colorful bangle favors, Punjabi tappay, and sunlit lounging.",
-    "dressCode": {
-      "themeTitle": "Emerald, Sage & Botanical Florals",
-      "summary": "Lively shades of green, pistachio, and jewel prints styled comfortably for afternoon warmth.",
-      "womensAttire": "Emerald lehengas, lime-green kaftans, or floral cape sets with floral hair accents.",
-      "mensAttire": "Sage, forest green, or ivory printed kurtas with textured jackets or loafers.",
-      "swatches": [
-        { "name": "Peacock Emerald", "hex": "#16655B" },
-        { "name": "Pistachio", "hex": "#8AB17D" },
-        { "name": "Henna Leaf", "hex": "#4A6B47" },
-        { "name": "Antique Brass", "hex": "#C8A253" }
-      ]
-    },
-    "venue": {
-      "name": "Khanna Residence · 45 Karol Bagh",
-      "area": "Karol Bagh, Kapurthala",
-      "address": "45 Karol Bagh, Kapurthala, Punjab 144601, India",
-      "mapQuery": "45 Karol Bagh Kapurthala Punjab India",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=45+Karol+Bagh+Kapurthala+Punjab+India",
-      "parkingOrShuttleNote": "Hosted at home at 45 Karol Bagh; direct drop-off at the main residence gate."
-    },
-    "rituals": [
-      {
-        "time": "2:30 PM",
-        "title": "Artisan Henna & Choori Corner",
-        "detail": "Custom henna artists alongside hand-crafted bangle and festive favor baskets."
-      },
-      {
-        "time": "3:45 PM",
-        "title": "Dholak Geet & High Tea",
-        "detail": "Traditional ladies' sangeet songs paired with gourmet tea platters and refreshing coolers."
-      },
-      {
-        "time": "5:00 PM",
-        "title": "Family Portrait Hour",
-        "detail": "Golden-hour family portraits in the floral-draped courtyard at 45 Karol Bagh."
-      }
-    ]
-  },
-  {
-    "id": "jaago",
-    "slug": "jaago",
-    "title": "Sangeet & Jaago",
-    "subtitle": "Home Sangeet, Midnight Jaago & Dhol Night",
+    "id": "dj-night-jaago",
+    "slug": "dj-night-jaago",
+    "orderLabel": "06 / 08",
+    "title": "DJ Night & Jaago",
+    "subtitle": "All night · Family alive",
+    "tagline": "All night · Family alive",
+    "quote": "“Jaago all night, for love never sleeps when the family comes alive.”",
     "category": "pre-wedding",
     "themeKey": "phulkari-midnight",
     "dateIso": "2027-02-10",
-    "dateLabel": "Wednesday, February 10, 2027",
+    "dateLabel": "Wednesday, 10 Feb 2027",
     "dayNumber": 2,
-    "startTimeIso": "2027-02-10T20:30:00+05:30",
-    "timeRangeLabel": "8:30 PM – 12:30 AM IST",
-    "description": "Celebrate the wedding eve at home in true Punjabi style! Illuminated brass gagars, choreographed Sangeet performances, roaring dhol players, traditional Boliyan folk songs, and late-night dancing.",
+    "startTimeIso": "2027-02-10T20:00:00+05:30",
+    "timeRangeLabel": "8:00 PM onwards",
+    "description": "Jaago all night, for love never sleeps when the family comes alive. Traditional illuminated brass jaago procession, boliyan, roaring dholis, and high-octane DJ mixes.",
     "dressCode": {
-      "themeTitle": "Vibrant Phulkari & Festive Jewel Tones",
-      "summary": "Unapologetically colorful Punjabi glam—think magenta, cobalt, mirror-work, and warm shawls.",
-      "womensAttire": "Patiala suits with phulkari dupattas, mirror-work lehengas, parandas, and juttis.",
-      "mensAttire": "Velvet shawls over vibrant kurtas, Bandhgala vests, and comfortable dancing juttis.",
+      "themeTitle": "Vibrant Phulkari & Folk Jewel Tones",
+      "summary": "Vibrant Punjabi glam—magenta, royal cobalt, mirror-work, and festive warmth.",
+      "womensAttire": "Patiala salwar suits with phulkari dupattas, mirror lehengas, parandas, and juttis.",
+      "mensAttire": "Festive kurtas with embroidered or velvet waistcoats and dancing shoes.",
       "swatches": [
         { "name": "Rani Pink", "hex": "#C21E56" },
         { "name": "Royal Cobalt", "hex": "#1E3A8A" },
         { "name": "Phulkari Saffron", "hex": "#D97706" },
-        { "name": "Midnight Plum", "hex": "#3B132A" }
+        { "name": "Midnight Wine", "hex": "#3B132A" }
       ]
     },
     "venue": {
-      "name": "Khanna Residence · 45 Karol Bagh",
+      "name": "45, Karol Bagh, Kapurthala",
       "area": "Karol Bagh, Kapurthala",
-      "address": "45 Karol Bagh, Kapurthala, Punjab 144601, India",
+      "address": "45, Karol Bagh, Kapurthala, Punjab 144601, India",
       "mapQuery": "45 Karol Bagh Kapurthala Punjab India",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=45+Karol+Bagh+Kapurthala+Punjab+India",
-      "parkingOrShuttleNote": "Warm outdoor courtyard heaters provided at 45 Karol Bagh; street-side parking guidance available."
+      "parkingOrShuttleNote": "Outdoor courtyard heaters provided at 45 Karol Bagh; lane parking coordination available."
     },
     "rituals": [
       {
-        "time": "8:30 PM",
-        "title": "Sangeet Performances & Illuminated Jaago",
-        "detail": "Family dance tributes followed by the traditional candle-lit gagar procession."
+        "time": "8:00 PM",
+        "title": "Illuminated Jaago Procession",
+        "detail": "Maternal aunts and family carry the illuminated brass gagar with joyful folk boliyan."
       },
       {
         "time": "9:30 PM",
-        "title": "Gidda, Bhangra & Folk Boliyan",
-        "detail": "High-energy dance circle with live Punjabi dholis and folk singers."
-      },
-      {
-        "time": "11:00 PM",
-        "title": "Tandoor Supper & After-Hours DJ",
-        "detail": "Hot tandoori starters, winter gajar halwa, and upbeat Bollywood & Bhangra mixes."
+        "title": "Live Dhol & DJ Night",
+        "detail": "Bhangra and Gidda circles fueled by live dhol players and DJ anthems."
       }
     ]
   },
   {
-    "id": "wedding-ceremony",
-    "slug": "wedding-ceremony",
-    "title": "Wedding Ceremony",
-    "subtitle": "Baraat Procession, Varmala & Sacred Pheras",
+    "id": "sehrabandi",
+    "slug": "sehrabandi",
+    "orderLabel": "07 / 08",
+    "title": "Sehrabandi",
+    "subtitle": "The groom · A new promise",
+    "tagline": "The groom · A new promise",
+    "quote": "“As the sehra is tied, a boy becomes a groom and a dream becomes a promise.”",
+    "category": "ceremony",
+    "themeKey": "champagne-royal",
+    "dateIso": "2027-02-11",
+    "dateLabel": "Thursday, 11 Feb 2027",
+    "dayNumber": 3,
+    "startTimeIso": "2027-02-11T18:00:00+05:30",
+    "timeRangeLabel": "6:00 PM",
+    "description": "As the sehra is tied, a boy becomes a groom and a dream becomes a promise. An emotional and auspicious pre-baraat ritual surrounded by parents and sisters at home.",
+    "dressCode": {
+      "themeTitle": "Royal Heritage & Traditional Regalia",
+      "summary": "Classic North Indian formal attire fit for the wedding evening.",
+      "womensAttire": "Rich Banarasi sarees, heritage silk suits, or pastel zardozi lehengas.",
+      "mensAttire": "Tailored achkans, bandhgalas, or silk kurta-churidars with wedding turbans.",
+      "swatches": [
+        { "name": "Regal Gold", "hex": "#C8A253" },
+        { "name": "Royal Ivory", "hex": "#FAF5EB" },
+        { "name": "Crimson Zari", "hex": "#7A1C2E" },
+        { "name": "Warm Sand", "hex": "#D4B996" }
+      ]
+    },
+    "venue": {
+      "name": "45, Karol Bagh, Kapurthala",
+      "area": "Karol Bagh, Kapurthala",
+      "address": "45, Karol Bagh, Kapurthala, Punjab 144601, India",
+      "mapQuery": "45 Karol Bagh Kapurthala Punjab India",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=45+Karol+Bagh+Kapurthala+Punjab+India",
+      "parkingOrShuttleNote": "At home at 45 Karol Bagh; assembling family and relatives before departure."
+    },
+    "rituals": [
+      {
+        "time": "6:00 PM",
+        "title": "Tying of the Auspicious Sehra",
+        "detail": "Sisters tie the traditional sehra and apply kohl, followed by parents' blessings."
+      }
+    ]
+  },
+  {
+    "id": "baraat",
+    "slug": "baraat",
+    "orderLabel": "08 / 08",
+    "title": "Departure of Baraat",
+    "subtitle": "Drums · Celebration · Journey",
+    "tagline": "Drums · Celebration · Journey",
+    "quote": "“With drums beating and hearts full, the baraat sets out to bring home his forever.”",
     "category": "ceremony",
     "themeKey": "crimson-heritage",
     "dateIso": "2027-02-11",
-    "dateLabel": "Thursday, February 11, 2027",
+    "dateLabel": "Thursday, 11 Feb 2027",
     "dayNumber": 3,
-    "startTimeIso": "2027-02-11T11:00:00+05:30",
-    "timeRangeLabel": "11:00 AM – 4:00 PM IST",
-    "description": "The centerpiece of our celebration at Hotel Ramada Kapurthala: a joyful Baraat arrival, Milni, sacred Vedic chants beneath a floral Mandap, the Varmala garland exchange, and the Seven Vows.",
+    "startTimeIso": "2027-02-11T20:00:00+05:30",
+    "timeRangeLabel": "8:00 PM for Ramada, Kapurthala",
+    "description": "With drums beating and hearts full, the baraat sets out to bring home his forever. The groom's grand musical procession arrives at Ramada, Kapurthala for the wedding ceremonies.",
     "dressCode": {
-      "themeTitle": "Regal Heritage: Blush, Gold & Heritage Pastels",
-      "summary": "Classic Indian wedding finery; kindly reserve solid bridal crimson for the bride.",
+      "themeTitle": "Grand Wedding Royalty: Crimson, Gold & Pastels",
+      "summary": "Full ceremonial wedding finery for the grand wedding night.",
       "womensAttire": "Kanjeevaram or Banarasi silk sarees, pastel rose or gold-zari embroidered lehengas.",
-      "mensAttire": "Sherwanis, silk achkans, or classic kurta-churidars with heritage safas (turbans provided at arrival).",
+      "mensAttire": "Sherwanis, silk achkans, or classic bandhgalas with heritage safas.",
       "swatches": [
         { "name": "Sindoor Crimson", "hex": "#7A1C2E" },
         { "name": "Zari Gold", "hex": "#C8A253" },
@@ -229,28 +356,23 @@
       ]
     },
     "venue": {
-      "name": "Hotel Ramada Kapurthala",
+      "name": "Ramada, Kapurthala",
       "area": "Kapurthala, Punjab",
       "address": "Hotel Ramada, Jalandhar Road, Kapurthala, Punjab 144601, India",
       "mapQuery": "Ramada Kapurthala Punjab India",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel+Ramada+Kapurthala+Punjab+India",
-      "parkingOrShuttleNote": "Safa-tying lounge opens at 10:30 AM at the Hotel Ramada Baraat lawn; valet parking included."
+      "parkingOrShuttleNote": "Baraat reception lawn and valet parking at Hotel Ramada main portico."
     },
     "rituals": [
       {
-        "time": "11:00 AM",
-        "title": "Sehra Bandi & Grand Baraat",
-        "detail": "Festive groom procession with brass band, floral umbrellas, and joyful dancing."
+        "time": "8:00 PM",
+        "title": "Departure of Grand Baraat",
+        "detail": "Baraat procession departs with brass band, dhol players, and celebratory dancing."
       },
       {
-        "time": "12:15 PM",
-        "title": "Milni & Varmala Exchange",
-        "detail": "Warm welcoming of both families followed by the ceremonial floral garland exchange."
-      },
-      {
-        "time": "1:15 PM",
-        "title": "Sacred Mandap Pheras & Wedding Feast",
-        "detail": "Traditional seven vows around the sacred fire followed by a celebratory Punjabi & North Indian wedding lunch."
+        "time": "9:00 PM",
+        "title": "Milni, Varmala & Wedding Feast",
+        "detail": "Warm family Milni reception at Ramada followed by Varmala garland exchange and wedding dinner."
       }
     ]
   }

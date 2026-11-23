@@ -3,7 +3,10 @@
 import { useState } from "react";
 import type { EventDayGroup } from "@/types";
 import { OrnamentalDivider } from "@/components/ui/OrnamentalDivider";
-import { DoodleDhol, DoodleMarigoldHearts } from "@/components/ui/WeddingDoodles";
+import {
+  DoodleDhol,
+  DoodleMarigoldHearts,
+} from "@/components/ui/WeddingDoodles";
 import { EventCard } from "./EventCard";
 
 export interface EventTimelineProps {
@@ -11,9 +14,60 @@ export interface EventTimelineProps {
   guestDisplayName: string;
 }
 
+const AT_A_GLANCE_EVENTS = [
+  {
+    name: "Mehndi Ceremony",
+    time: "11:00 AM",
+    dateBadge: "9 Feb · 01 / 08",
+    targetId: "mehndi",
+  },
+  {
+    name: "Shagun Ceremony",
+    time: "8:00 PM",
+    dateBadge: "9 Feb · 02 / 08",
+    targetId: "shagun",
+  },
+  {
+    name: "Ring Ceremony",
+    time: "9:00 PM",
+    dateBadge: "9 Feb · 03 / 08",
+    targetId: "ring-ceremony",
+  },
+  {
+    name: "Dance & Dine",
+    time: "9:30 PM onwards",
+    dateBadge: "9 Feb · 04 / 08",
+    targetId: "dance-and-dine",
+  },
+  {
+    name: "Haldi Ceremony",
+    time: "11:00 AM",
+    dateBadge: "10 Feb · 05 / 08",
+    targetId: "haldi",
+  },
+  {
+    name: "DJ Night & Jaago",
+    time: "8:00 PM onwards",
+    dateBadge: "10 Feb · 06 / 08",
+    targetId: "dj-night-jaago",
+  },
+  {
+    name: "Sehrabandi",
+    time: "6:00 PM",
+    dateBadge: "11 Feb · 07 / 08",
+    targetId: "sehrabandi",
+  },
+  {
+    name: "Departure of Baraat",
+    time: "8:00 PM for Ramada, Kapurthala",
+    dateBadge: "11 Feb · 08 / 08",
+    targetId: "baraat",
+  },
+];
+
 /**
- * Renders only the dates and ceremonies authorized for the current guest.
- * Automatically scales from 1 ceremony (e.g., Engagement only) to multi-day celebrations.
+ * Schedule of ceremonies component supporting day filters, at-a-glance overview,
+ * and individual ceremony cards.
  */
 export function EventTimeline({
   eventsByDate,
@@ -32,28 +86,64 @@ export function EventTimeline({
   );
 
   return (
-    <section id="events" className="scroll-mt-24 space-y-6">
+    <section id="schedule" className="scroll-mt-24 space-y-8">
+      {/* Compatibility alias for existing #events links */}
+      <span id="events" className="sr-only" aria-hidden="true" />
+
+      {/* Section Header */}
       <div className="text-center">
         <div className="mb-1 flex items-center justify-center gap-3 text-crimson/75">
           <DoodleMarigoldHearts className="h-8 w-8" />
           <p className="text-[11px] font-semibold tracking-[0.26em] text-crimson uppercase">
-            Curated Celebrations
+            ✦ The Celebrations ✦
           </p>
           <DoodleDhol className="h-8 w-8" />
         </div>
         <h2 className="mt-1 font-serif text-3xl font-semibold text-ink sm:text-4xl">
-          Itinerary for {guestDisplayName}
+          Schedule of Ceremonies
         </h2>
-        <p className="mx-auto mt-2 max-w-xl text-sm text-ink-muted">
-          Showing the {totalFunctions}{" "}
-          {totalFunctions === 1 ? "celebration" : "celebrations"} personally
-          scheduled on your invitation across {eventsByDate.length}{" "}
-          {eventsByDate.length === 1 ? "day" : "days"}.
+        <p className="mx-auto mt-2 max-w-xl font-serif text-sm italic text-ink-muted sm:text-base">
+          Each moment has its own colour, its own music — and its own blessing.
+        </p>
+        <p className="mt-1 text-xs text-ink-muted">
+          Showing personalized invitations for {guestDisplayName} ({totalFunctions} {totalFunctions === 1 ? "ceremony" : "ceremonies"}).
         </p>
         <OrnamentalDivider className="mt-4" />
       </div>
 
-      {/* Day Filter Tabs (shown only when guest is invited across multiple days) */}
+      {/* At a glance — Quick Summary */}
+      <div className="rounded-2xl border border-gold/45 bg-parchment/60 p-5 shadow-xs sm:p-7">
+        <div className="text-center">
+          <h3 className="font-serif text-xl font-semibold text-ink sm:text-2xl">
+            At a glance — From mehndi to baraat
+          </h3>
+          <p className="mt-1 font-serif text-xs italic text-crimson sm:text-sm">
+            9 Feb · Mehndi at 11 AM → 11 Feb · Baraat at 8 PM
+          </p>
+        </div>
+
+        <div className="mt-5 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+          {AT_A_GLANCE_EVENTS.map((item) => (
+            <a
+              key={item.name}
+              href={`#${item.targetId}`}
+              className="flex flex-col rounded-xl border border-gold/30 bg-ivory/85 p-3 text-left transition hover:border-crimson/50 hover:bg-ivory hover:shadow-xs"
+            >
+              <span className="text-[10px] font-semibold tracking-wider text-crimson uppercase">
+                {item.dateBadge}
+              </span>
+              <span className="mt-0.5 font-serif text-xs font-semibold text-ink">
+                {item.name}
+              </span>
+              <span className="mt-0.5 text-[11px] text-ink-muted">
+                {item.time}
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      {/* Day Filter Tabs */}
       {eventsByDate.length > 1 && (
         <div
           className="flex flex-wrap items-center justify-center gap-2"
@@ -71,7 +161,7 @@ export function EventTimeline({
                 : "border-gold/45 bg-ivory text-ink hover:bg-parchment"
             }`}
           >
-            All Invited ({totalFunctions})
+            All days
           </button>
 
           {eventsByDate.map((group) => {
@@ -89,8 +179,7 @@ export function EventTimeline({
                     : "border-gold/45 bg-ivory text-ink hover:bg-parchment"
                 }`}
               >
-                {group.shortDateLabel} · {group.events.length}{" "}
-                {group.events.length === 1 ? "Event" : "Events"}
+                {group.shortDateLabel}
               </button>
             );
           })}

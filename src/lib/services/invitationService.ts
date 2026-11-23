@@ -26,7 +26,7 @@ function formatShortDate(dateIso: string): string {
     "02": "Feb",
   };
   const labelMonth = monthNames[month] ?? month;
-  return `${labelMonth} ${Number(day)}`;
+  return `${Number(day)} ${labelMonth} 2027`;
 }
 
 function buildDayTitle(events: WeddingEvent[]): string {

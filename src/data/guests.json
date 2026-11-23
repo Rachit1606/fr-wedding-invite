@@ -2,18 +2,21 @@
   {
     "id": "guest-001",
     "slug": "fk8m2q9x",
-    "displayName": "Mr. Khanna & Family",
+    "displayName": "Mr. Sharma & Family",
     "salutation": "Dearest",
     "accessTier": "all-events",
     "side": "both",
     "relationTag": "Cherished Family · All Celebrations",
-    "personalNote": "From decades of shared festivals to watching Freya & Rachit begin their forever, your blessings and joyful presence across every single celebration in Kapurthala mean the world to our families.",
+    "personalNote": "From decades of shared family moments to watching Rachit & Freya begin their forever, your blessings and joyful presence across every ceremony in Kapurthala mean everything to our family.",
     "invitedEventIds": [
-      "engagement",
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
       "haldi",
-      "mehendi",
-      "jaago",
-      "wedding-ceremony"
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
     ],
     "maxPartySize": 4,
     "tableAssignmentHint": "Family Suite Wing · Priority Venue Valet",
@@ -27,12 +30,14 @@
     "accessTier": "wedding-and-prewedding",
     "side": "groom",
     "relationTag": "Maternal Family · Pre-Wedding & Wedding",
-    "personalNote": "The Haldi, Mehendi, and Sangeet & Jaago at 45 Karol Bagh simply cannot begin without your laughter, folk songs, and blessings before we gather at Hotel Ramada for Freya & Rachit's vows.",
+    "personalNote": "The Mehndi, Haldi, and DJ Night & Jaago at 45 Karol Bagh simply cannot begin without your laughter, folk songs, and blessings before we assemble for the Sehrabandi and Baraat to Ramada.",
     "invitedEventIds": [
+      "mehndi",
+      "dance-and-dine",
       "haldi",
-      "mehendi",
-      "jaago",
-      "wedding-ceremony"
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
     ],
     "maxPartySize": 5,
     "tableAssignmentHint": "Groom's Family Pavilion",
@@ -46,9 +51,11 @@
     "accessTier": "engagement-only",
     "side": "bride",
     "relationTag": "Leadership & Studio Colleagues · Engagement",
-    "personalNote": "As we kick off the wedding festivities in Kapurthala, we would be honored to raise a toast with you at Freya & Rachit's Engagement & Ring Ceremony at Best Western Kapurthala on February 9.",
+    "personalNote": "As we begin the wedding festivities in Kapurthala, we would be honored to raise a toast with you at the Shagun, Ring Ceremony, and Dance & Dine on February 9.",
     "invitedEventIds": [
-      "engagement"
+      "shagun",
+      "ring-ceremony",
+      "barrat"
     ],
     "maxPartySize": 2,
     "tableAssignmentHint": "Best Western Kapurthala · VIP Lounge Table 4"
@@ -60,12 +67,12 @@
     "salutation": "Hey Besties,",
     "accessTier": "wedding-and-prewedding",
     "side": "bride",
-    "relationTag": "University Inner Circle · Mehendi to Wedding Ceremony",
-    "personalNote": "Pack your loudest Bhangra energy and best outfits—we need you front and center from the afternoon Mehendi and Sangeet & Jaago at 45 Karol Bagh all the way through Freya & Rachit's Wedding Ceremony at Hotel Ramada!",
+    "relationTag": "University Inner Circle · Celebrations",
+    "personalNote": "Pack your loudest Bhangra energy and dancing shoes—we need you front and center for Dance & Dine, DJ Night & Jaago at 45 Karol Bagh, and the grand Baraat procession to Ramada Kapurthala!",
     "invitedEventIds": [
-      "mehendi",
-      "jaago",
-      "wedding-ceremony"
+      "dance-and-dine",
+      "dj-night-jaago",
+      "baraat"
     ],
     "maxPartySize": 3,
     "tableAssignmentHint": "Friends Courtyard Lounge"
@@ -78,9 +85,10 @@
     "accessTier": "wedding-day-only",
     "side": "both",
     "relationTag": "Honored Family Mentors · Wedding Day",
-    "personalNote": "Your wisdom and affection have guided both our families for years. We warmly invite you to bless Freya & Rachit during the sacred Wedding Ceremony at Hotel Ramada Kapurthala.",
+    "personalNote": "Your wisdom and affection have guided our family for years. We warmly invite you to bless the couple during the Sehrabandi and Departure of Baraat for Ramada, Kapurthala.",
     "invitedEventIds": [
-      "wedding-ceremony"
+      "sehrabandi",
+      "baraat"
     ],
     "maxPartySize": 2,
     "tableAssignmentHint": "Mandap Front Row & Family Pavilion"

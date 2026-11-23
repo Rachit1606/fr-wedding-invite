@@ -43,12 +43,16 @@ function buildCountdownTargets(
   ];
 
   const isInvitedToWedding = invitedEvents.some(
-    (event) => event.id === "wedding-ceremony",
+    (event) => event.id === "baraat" || event.id === "wedding-ceremony",
   );
-  if (isInvitedToWedding && firstInvited.id !== "wedding-ceremony") {
+  if (
+    isInvitedToWedding &&
+    firstInvited.id !== "baraat" &&
+    firstInvited.id !== "wedding-ceremony"
+  ) {
     targets.push({
       id: "wedding-day",
-      tabLabel: "Wedding Ceremony",
+      tabLabel: "Departure of Baraat",
       caption: `Countdown · ${wedding.primaryCeremonyLabel}`,
       targetIso: wedding.primaryCeremonyIso,
     });
@@ -71,6 +75,8 @@ export function PersonalizedHero({
     ? wedding.coupleNames.groomFullName
     : wedding.coupleNames.brideFullName;
 
+  const intro = wedding.introDetails;
+
   return (
     <section
       id="overview"
@@ -89,27 +95,54 @@ export function PersonalizedHero({
           <DoodleRingSparkle className="hidden text-crimson/70 sm:block" />
         </div>
 
-        <p className="mt-4 text-sm text-ink-muted">
-          <span className="font-medium text-ink">{wedding.hosts.brideSide}</span>
-          <span className="mx-2 text-gold">&amp;</span>
-          <span className="font-medium text-ink">{wedding.hosts.groomSide}</span>
-        </p>
-        <p className="mt-1 text-xs tracking-[0.16em] text-ink-muted uppercase">
-          Joyfully invite you to the wedding celebrations of
+        {/* Eyebrow */}
+        <p className="mt-4 text-xs font-semibold tracking-[0.24em] text-crimson uppercase">
+          {intro?.eyebrow ?? "With the Blessings of ✦"}
         </p>
 
-        {/* Couple Names — First names prominent, full formal names delicately styled below */}
+        {/* Title & Subtitle */}
+        <h1 className="mt-1 font-serif text-3xl font-semibold tracking-wide text-ink sm:text-4xl">
+          {intro?.title ?? "Wedding Celebrations"}
+        </h1>
+        <p className="mt-1 font-serif text-sm italic text-ink-muted sm:text-base">
+          {intro?.subtitle ?? "With the blessings of our loved ones"}
+        </p>
+
+        {/* Couple Names */}
         <div className="mt-5 flex flex-col items-center">
-          <h1 className="font-script text-5xl leading-tight text-crimson sm:text-7xl">
+          <h2 className="font-script text-5xl leading-tight text-crimson sm:text-7xl">
             {wedding.coupleNames.first}{" "}
             <span className="text-gold">&amp;</span>{" "}
             {wedding.coupleNames.second}
-          </h1>
+          </h2>
           <p className="mt-1 font-serif text-sm font-medium tracking-[0.22em] text-ink/80 uppercase sm:text-base">
             {primaryFullName} · {secondaryFullName}
           </p>
-          <p className="mt-2 font-serif text-sm font-medium tracking-[0.18em] text-ink-muted uppercase sm:text-base">
-            {wedding.dateRangeLabel} · {wedding.city}, {wedding.state}
+        </div>
+
+        {/* Groom Details Card */}
+        <div className="mx-auto mt-6 max-w-md rounded-2xl border border-gold/40 bg-parchment/65 p-4 text-center shadow-xs">
+          <span className="inline-block rounded-full border border-gold/50 bg-ivory px-3 py-0.5 text-[10px] font-semibold tracking-[0.2em] text-crimson uppercase">
+            {intro?.groomLabel ?? "The Groom"}
+          </span>
+          <p className="mt-2 font-serif text-sm font-medium text-ink sm:text-base">
+            {intro?.groomGrandparents ??
+              "Grandson of Late Mrs. Saroj Lata & Mr. Ramesh Khanna ❧"}
+          </p>
+          <p className="mt-1 text-xs text-ink-muted sm:text-sm">
+            {intro?.groomParents ?? "Son of Mrs. Anita & Mr. Vikas Khanna"}
+          </p>
+        </div>
+
+        {/* Dates Highlight & Description */}
+        <div className="mt-6">
+          <p className="font-serif text-sm font-semibold tracking-[0.16em] text-crimson sm:text-base">
+            {intro?.datesHighlight ??
+              "09 Feb (Tue) · 10 Feb (Wed) · 11 Feb (Thu) — 2027"}
+          </p>
+          <p className="mx-auto mt-2 max-w-2xl text-xs leading-relaxed text-ink-muted sm:text-sm">
+            {intro?.description ??
+              "Three days of rituals, music, laughter and love — beginning at home in Karol Bagh and ending with the baraat’s joyful journey."}
           </p>
         </div>
 
@@ -130,10 +163,10 @@ export function PersonalizedHero({
             {guest.relationTag}
           </span>
 
-          <h2 className="mt-3 font-serif text-3xl font-semibold text-ink sm:text-4xl">
+          <h3 className="mt-3 font-serif text-3xl font-semibold text-ink sm:text-4xl">
             {guest.salutation}{" "}
             <span className="text-crimson">{guest.displayName}</span>
-          </h2>
+          </h3>
 
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-ink-muted sm:text-base">
             {guest.personalNote}
@@ -178,13 +211,19 @@ export function PersonalizedHero({
           <CountdownTimer targets={countdownTargets} />
         </div>
 
-        {/* Quick Action Anchor */}
+        {/* Navigation / CTAs */}
         <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
           <a
-            href="#events"
+            href="#schedule"
             className="inline-flex items-center justify-center rounded-full border border-crimson bg-crimson px-7 py-2.5 text-xs font-semibold tracking-[0.16em] text-ivory uppercase shadow-sm transition hover:bg-crimson-deep"
           >
-            Explore Your Schedule
+            Explore the Schedule
+          </a>
+          <a
+            href="#family"
+            className="inline-flex items-center justify-center rounded-full border border-gold/60 bg-ivory px-7 py-2.5 text-xs font-semibold tracking-[0.16em] text-ink uppercase shadow-sm transition hover:bg-parchment hover:border-crimson"
+          >
+            Family &amp; Blessings
           </a>
         </div>
       </div>

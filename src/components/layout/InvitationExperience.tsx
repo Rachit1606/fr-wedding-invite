@@ -9,6 +9,7 @@ import {
 import { WaxSealEnvelope } from "@/components/envelope/WaxSealEnvelope";
 import { GuestInvitationShell } from "@/components/layout/GuestInvitationShell";
 import { PersonalizedHero } from "@/components/hero/PersonalizedHero";
+import { FamilyBlessingsSection } from "@/components/family/FamilyBlessingsSection";
 import { CoupleGallery } from "@/components/gallery/CoupleGallery";
 import { EventTimeline } from "@/components/timeline/EventTimeline";
 import { WeddingWeatherWidget } from "@/components/weather/WeddingWeatherWidget";
@@ -110,6 +111,8 @@ export function InvitationExperience({ context }: InvitationExperienceProps) {
             wedding={wedding}
             invitedEvents={events}
           />
+
+          <FamilyBlessingsSection familySection={wedding.familySection} />
 
           <CoupleGallery
             photos={galleryPhotos}

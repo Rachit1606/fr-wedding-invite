@@ -48,6 +48,38 @@ export interface WeddingMusicConfig {
   playlist?: WeddingTrack[];
 }
 
+export interface IntroDetails {
+  eyebrow: string;
+  title: string;
+  subtitle: string;
+  groomLabel: string;
+  groomGrandparents: string;
+  groomParents: string;
+  datesHighlight: string;
+  description: string;
+}
+
+export interface FamilyCardDetails {
+  title: string;
+  grandparents: string;
+  parents: string;
+}
+
+export interface FamilySectionDetails {
+  eyebrow: string;
+  heading: string;
+  body: string;
+  familyCard: FamilyCardDetails;
+}
+
+export interface ClosingDetails {
+  heading: string;
+  message: string;
+  ornament: string;
+  signOff: string;
+  eventsStrip: string[];
+}
+
 /**
  * Couple, host family, and destination metadata from `src/data/wedding.json`.
  */
@@ -72,4 +104,7 @@ export interface WeddingMetadata {
   hashtag: string;
   rsvpDeadlineLabel: string;
   music: WeddingMusicConfig;
+  introDetails?: IntroDetails;
+  familySection?: FamilySectionDetails;
+  closingDetails?: ClosingDetails;
 }

@@ -13,11 +13,47 @@
   "city": "Kapurthala",
   "state": "Punjab",
   "country": "India",
-  "dateRangeLabel": "February 9 – 11, 2027",
-  "primaryCeremonyIso": "2027-02-11T11:00:00+05:30",
-  "primaryCeremonyLabel": "Wedding Ceremony · Feb 11, 2027",
+  "dateRangeLabel": "09 Feb (Tue) · 10 Feb (Wed) · 11 Feb (Thu) — 2027",
+  "primaryCeremonyIso": "2027-02-11T20:00:00+05:30",
+  "primaryCeremonyLabel": "Departure of Baraat · Feb 11, 2027",
   "hashtag": "#RachitAndFreya",
   "rsvpDeadlineLabel": "January 10, 2027",
+  "introDetails": {
+    "eyebrow": "With the Blessings of ✦",
+    "title": "Wedding Celebrations",
+    "subtitle": "With the blessings of our loved ones",
+    "groomLabel": "The Groom",
+    "groomGrandparents": "Grandson of Late Mrs. Saroj Lata & Mr. Ramesh Khanna ❧",
+    "groomParents": "Son of Mrs. Anita & Mr. Vikas Khanna",
+    "datesHighlight": "09 Feb (Tue) · 10 Feb (Wed) · 11 Feb (Thu) — 2027",
+    "description": "Three days of rituals, music, laughter and love — beginning at home in Karol Bagh and ending with the baraat’s joyful journey."
+  },
+  "familySection": {
+    "eyebrow": "With love & gratitude",
+    "heading": "A family becomes a celebration.",
+    "body": "Surrounded by elders, parents and everyone we hold dear, we open our home and our hearts for three unforgettable days.",
+    "familyCard": {
+      "title": "The Khanna Family",
+      "grandparents": "Late Mrs. Saroj Lata & Mr. Ramesh Khanna",
+      "parents": "Mrs. Anita & Mr. Vikas Khanna"
+    }
+  },
+  "closingDetails": {
+    "heading": "With Love",
+    "message": "“Your presence is the most precious gift. Please join us to bless the couple.”",
+    "ornament": "✦ ❦ ✦",
+    "signOff": "The Khanna Family · Kapurthala · February 2027",
+    "eventsStrip": [
+      "Mehndi",
+      "Shagun",
+      "Ring Ceremony",
+      "Dance & Dine",
+      "Haldi",
+      "DJ Night & Jaago",
+      "Sehrabandi",
+      "Baraat"
+    ]
+  },
   "music": {
     "title": "Wedding Playlist",
     "subtitle": "Rachit & Freya Celebrations",

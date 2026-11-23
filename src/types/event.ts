@@ -57,6 +57,9 @@ export interface WeddingEvent {
   slug: string;
   title: string;
   subtitle: string;
+  orderLabel?: string;
+  tagline?: string;
+  quote?: string;
   category: EventCategory;
   themeKey: EventThemeKey;
   dateIso: string;

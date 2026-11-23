@@ -32,7 +32,7 @@ interface BurstPetal {
 export function RoyalWeddingCard({
   coupleTitle = "Rachit & Freya",
   coupleSubtitle = "Rachit Khanna & Freya Jayant Vora",
-  dateVenueLabel = "February 9 – 11, 2027 • Kapurthala, Punjab, India",
+  dateVenueLabel = "09 Feb (Tue) · 10 Feb (Wed) · 11 Feb (Thu) — 2027 • Kapurthala, Punjab",
   className = "",
   compact = false,
 }: RoyalWeddingCardProps) {
