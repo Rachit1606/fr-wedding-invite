@@ -31,9 +31,7 @@ export async function generateMetadata({
 
   return {
     title: `${context.guest.displayName} · Invitation to ${primaryName} & ${secondaryName}'s Wedding`,
-    description: `Personalized wedding itinerary (${context.events.length} ${
-      context.events.length === 1 ? "function" : "functions"
-    }) for ${context.guest.displayName} in ${context.wedding.city}.`,
+    description: `Personalized wedding itinerary for ${context.guest.displayName} in ${context.wedding.city}.`,
   };
 }
 

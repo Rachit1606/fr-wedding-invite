@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="28" fill="#6B1829" />
+  <circle
+    cx="60"
+    cy="60"
+    r="54"
+    stroke="#E8CF92"
+    stroke-width="1.4"
+    stroke-opacity="0.6"
+    stroke-dasharray="3 3"
+  />
+  <circle
+    cx="60"
+    cy="60"
+    r="48"
+    fill="#E8CF92"
+    fill-opacity="0.08"
+    stroke="#E8CF92"
+    stroke-width="1.4"
+    stroke-opacity="0.7"
+  />
+  <!-- Mukut (Royal Three-Tier Crown) -->
+  <path
+    d="M44 37L48 25L60 18L72 25L76 37H44Z"
+    fill="#F6E2AE"
+    fill-opacity="0.28"
+    stroke="#E8CF92"
+    stroke-width="2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M49 32H71M52 26H68"
+    stroke="#F6E2AE"
+    stroke-width="1.4"
+    stroke-linecap="round"
+  />
+  <circle cx="60" cy="14" r="2.8" fill="#F6E2AE" />
+  <!-- Left & Right Ears -->
+  <path
+    d="M41 44C30 41 24 50 26 60C28 69 36 72 42 68"
+    fill="#F6E2AE"
+    fill-opacity="0.16"
+    stroke="#E8CF92"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M79 44C90 41 96 50 94 60C92 69 84 72 78 68"
+    fill="#F6E2AE"
+    fill-opacity="0.16"
+    stroke="#E8CF92"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <!-- Forehead Dome & Sacred Tilak -->
+  <path
+    d="M41 47C41 38 49 34 60 34C71 34 79 38 79 47"
+    stroke="#E8CF92"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M60 39V46"
+    stroke="#F87171"
+    stroke-width="2.4"
+    stroke-linecap="round"
+  />
+  <path
+    d="M55 41C57 44 63 44 65 41"
+    stroke="#F6E2AE"
+    stroke-width="1.5"
+    stroke-linecap="round"
+  />
+  <!-- Gentle Eyes -->
+  <path
+    d="M47 49C49.5 47 52.5 47 54.5 49"
+    stroke="#E8CF92"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M65.5 49C67.5 47 70.5 47 73 49"
+    stroke="#E8CF92"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <!-- Graceful Curved Trunk -->
+  <path
+    d="M56 53C55 64 56 75 64 81C70 85.5 78 83 79 77C80 72 75 70 72 73"
+    stroke="#E8CF92"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Tusks -->
+  <path
+    d="M49 58C46 62 47 66 50 67"
+    stroke="#F6E2AE"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <path
+    d="M71 58C73 61 73 63.5 71 65"
+    stroke="#F6E2AE"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+  <!-- Lotus Pedestal -->
+  <path
+    d="M36 93C44 88 52 88 60 93C68 88 76 88 84 93C76 98 68 99 60 97C52 99 44 98 36 93Z"
+    fill="#F6E2AE"
+    fill-opacity="0.28"
+    stroke="#E8CF92"
+    stroke-width="1.6"
+    stroke-linejoin="round"
+  />
+  <circle cx="60" cy="102" r="2" fill="#F6E2AE" />
+  <circle cx="48" cy="100" r="1.4" fill="#F6E2AE" />
+  <circle cx="72" cy="100" r="1.4" fill="#F6E2AE" />
+</svg>

@@ -34,7 +34,7 @@ export function GuestInvitationShell({
       <header className="sticky top-0 z-40 border-b border-gold/35 bg-ivory/90 backdrop-blur-md">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex min-w-0 items-center gap-3">
-            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gold/60 bg-crimson font-serif text-sm font-semibold text-gold-light shadow-xs">
+            <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gold/60 bg-crimson font-serif text-[10px] leading-none font-semibold tracking-tight whitespace-nowrap text-gold-light shadow-xs">
               {wedding.coupleNames.monogram}
             </span>
             <div className="min-w-0">
