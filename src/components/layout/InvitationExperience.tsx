@@ -17,6 +17,7 @@ import {
   WeddingMusicPlayer,
   useWeddingAudio,
 } from "@/components/audio/WeddingMusicPlayer";
+import { CartoonCouple } from "@/components/characters/CartoonCouple";
 
 export interface InvitationExperienceProps {
   context: GuestInvitationContext;
@@ -114,16 +115,52 @@ export function InvitationExperience({ context }: InvitationExperienceProps) {
 
           <FamilyBlessingsSection familySection={wedding.familySection} />
 
+          {/* ── Cartoon interlude: couple "together" scene ── */}
+          <div
+            className="flex flex-col items-center gap-3 py-2"
+            aria-hidden="true"
+          >
+            <CartoonCouple
+              character="both"
+              pose="together"
+              size="md"
+              animated
+            />
+            <p className="font-script text-xl text-crimson">
+              Hand in Hand ✨
+            </p>
+          </div>
+
           <CoupleGallery
             photos={galleryPhotos}
             coupleLabel={`${wedding.coupleNames.first} & ${wedding.coupleNames.second}`}
           />
 
+          {/* ── Cartoon interlude: couple inviting you to the schedule ── */}
+          <div
+            className="flex items-center justify-center gap-4 py-2"
+            aria-hidden="true"
+          >
+            <CartoonCouple
+              character="rachit"
+              pose="step-forward"
+              size="sm"
+              animated
+              speechBubble={"Let's celebrate! 🎉"}
+            />
+            <CartoonCouple
+              character="freya"
+              pose="namaste"
+              size="sm"
+              animated
+              speechBubble={"See you there! 🙏"}
+            />
+          </div>
+
           <EventTimeline
             eventsByDate={eventsByDate}
             guestDisplayName={guest.displayName}
           />
-
           <WeddingWeatherWidget
             city={wedding.city}
             forecast={weatherForecast}

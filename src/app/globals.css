@@ -331,6 +331,115 @@ body {
   animation: gold-twinkle 3s ease-in-out infinite;
 }
 
+/* ═══════════════════════════════════════════════════
+   CARTOON CHARACTER ANIMATIONS
+   ═══════════════════════════════════════════════════ */
+
+/* Gentle idle float/bob for characters standing in place */
+@keyframes character-idle {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+/* Wave hand animation (applied to right arm subtree) */
+@keyframes character-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+    transform-origin: bottom left;
+  }
+  25% {
+    transform: rotate(-18deg);
+    transform-origin: bottom left;
+  }
+  75% {
+    transform: rotate(14deg);
+    transform-origin: bottom left;
+  }
+}
+
+/* Step-forward Rachit */
+@keyframes character-step-r {
+  0%, 100% {
+    transform: translateX(0) translateY(0);
+  }
+  30% {
+    transform: translateX(4px) translateY(-3px);
+  }
+  60% {
+    transform: translateX(2px) translateY(0px);
+  }
+}
+
+/* Step-forward Freya */
+@keyframes character-step-f {
+  0%, 100% {
+    transform: translateX(0) translateY(0);
+  }
+  30% {
+    transform: translateX(-4px) translateY(-3px);
+  }
+  60% {
+    transform: translateX(-2px) translateY(0px);
+  }
+}
+
+/* Heartbeat for joined-hands heart */
+@keyframes heart-beat {
+  0%, 100% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.18);
+  }
+  50% {
+    transform: scale(0.95);
+  }
+  75% {
+    transform: scale(1.1);
+  }
+}
+
+/* Sparkle / twinkle on accessories */
+@keyframes character-sparkle {
+  0%, 100% {
+    opacity: 0.6;
+    transform: scale(0.9) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2) rotate(15deg);
+  }
+}
+
+.animate-character-idle {
+  animation: character-idle 3.2s ease-in-out infinite;
+}
+
+.animate-character-wave-r {
+  animation: character-wave 1.8s ease-in-out infinite;
+  transform-origin: 82px 95px;
+}
+
+.animate-character-step-r {
+  animation: character-step-r 1.6s ease-in-out infinite;
+}
+
+.animate-character-step-f {
+  animation: character-step-f 1.6s ease-in-out 0.3s infinite;
+}
+
+.animate-heart-beat {
+  animation: heart-beat 1.4s ease-in-out infinite;
+}
+
+.animate-character-sparkle {
+  animation: character-sparkle 2.5s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -349,7 +458,13 @@ body {
   .animate-petal-1,
   .animate-petal-2,
   .animate-petal-3,
-  .animate-gold-twinkle {
+  .animate-gold-twinkle,
+  .animate-character-idle,
+  .animate-character-wave-r,
+  .animate-character-step-r,
+  .animate-character-step-f,
+  .animate-heart-beat,
+  .animate-character-sparkle {
     animation: none !important;
     transition: opacity 0.2s ease !important;
   }

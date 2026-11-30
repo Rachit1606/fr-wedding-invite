@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import type { GuestProfile, WeddingMetadata } from "@/types";
 import { OrnamentalDivider } from "@/components/ui/OrnamentalDivider";
+import { CartoonCouple } from "@/components/characters/CartoonCouple";
 
 export interface GuestInvitationShellProps {
   guest: GuestProfile;
@@ -153,6 +154,20 @@ export function GuestInvitationShell({
           </div>
 
           <OrnamentalDivider className="py-2" />
+
+          {/* Cartoon couple waving goodbye at the footer */}
+          <div
+            className="flex items-end justify-center gap-6 pt-2"
+            aria-hidden="true"
+          >
+            <CartoonCouple character="rachit" pose="namaste" size="xs" animated />
+            <div className="pb-4 text-center">
+              <p className="font-script text-base text-crimson">
+                See you in Kapurthala! 🎉
+              </p>
+            </div>
+            <CartoonCouple character="freya" pose="wave" size="xs" animated />
+          </div>
 
           <p className="text-xs text-ink-muted">
             Viewing personalized invitation for{" "}

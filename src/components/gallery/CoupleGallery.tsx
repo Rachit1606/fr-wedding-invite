@@ -5,6 +5,7 @@ import Image from "next/image";
 import type { CouplePhotoMoment, FrameStyle } from "@/types";
 import { OrnamentalDivider } from "@/components/ui/OrnamentalDivider";
 import { DoodleSticker } from "@/components/ui/WeddingDoodles";
+import { CartoonCouple } from "@/components/characters/CartoonCouple";
 
 export interface CoupleGalleryProps {
   photos: CouplePhotoMoment[];
@@ -58,6 +59,27 @@ export function CoupleGallery({ photos, coupleLabel }: CoupleGalleryProps) {
           celebration doodles ahead of Kapurthala.
         </p>
         <OrnamentalDivider className="mt-4" />
+
+        {/* Cartoon couple stepping forward to introduce the gallery */}
+        <div
+          className="mt-4 flex items-end justify-center gap-5"
+          aria-hidden="true"
+        >
+          <CartoonCouple
+            character="rachit"
+            pose="step-forward"
+            size="sm"
+            animated
+            speechBubble={"Our Story 📸"}
+          />
+          <CartoonCouple
+            character="freya"
+            pose="step-forward"
+            size="sm"
+            animated
+            speechBubble={"In pictures! 🌸"}
+          />
+        </div>
       </div>
 
       {/* Scrapbook Grid */}

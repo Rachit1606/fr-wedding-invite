@@ -10,6 +10,7 @@ import {
 } from "@/components/ui/WeddingDoodles";
 import { RoyalWeddingCard } from "@/components/illustration/RoyalWeddingCard";
 import { CountdownTimer, type CountdownTarget } from "./CountdownTimer";
+import { CartoonCouple } from "@/components/characters/CartoonCouple";
 
 export interface PersonalizedHeroProps {
   guest: GuestProfile;
@@ -192,6 +193,34 @@ export function PersonalizedHero({
           >
             Family &amp; Blessings
           </a>
+        </div>
+
+        {/* Cartoon couple stepping forward — "join us on this journey" */}
+        <div className="mt-10 flex items-end justify-center gap-4" aria-hidden="true">
+          <div className="flex flex-col items-center gap-1">
+            <CartoonCouple
+              character="rachit"
+              pose="step-forward"
+              size="sm"
+              animated
+            />
+            <p className="font-script text-sm text-crimson">Rachit</p>
+          </div>
+          <div className="pb-6 text-center">
+            <p className="font-serif text-xs italic text-ink-muted">
+              Come, walk with us…
+            </p>
+            <p className="mt-1 font-script text-2xl text-crimson">🌸 ❤️ 🌸</p>
+          </div>
+          <div className="flex flex-col items-center gap-1">
+            <CartoonCouple
+              character="freya"
+              pose="step-forward"
+              size="sm"
+              animated
+            />
+            <p className="font-script text-sm text-crimson">Freya</p>
+          </div>
         </div>
       </div>
     </section>

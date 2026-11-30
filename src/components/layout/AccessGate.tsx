@@ -9,6 +9,7 @@ import {
   RoyalCornerFiligree,
 } from "@/components/ui/OrnamentalDivider";
 import { GanpatiEmblem } from "@/components/ui/GanpatiEmblem";
+import { CartoonCouple } from "@/components/characters/CartoonCouple";
 
 export interface AccessGateProps {
   wedding: WeddingMetadata;
@@ -70,6 +71,46 @@ export function AccessGate({ wedding, invalidToken }: AccessGateProps) {
           strokeDasharray="3 5"
         />
       </svg>
+
+      {/* ── CARTOON CHARACTERS flanking the card ── */}
+      {/* Rachit — left side, stepping forward toward the card */}
+      <div
+        className="pointer-events-none absolute bottom-0 left-0 z-20 hidden sm:block"
+        aria-hidden="true"
+      >
+        <CartoonCouple
+          character="rachit"
+          pose="step-forward"
+          size="lg"
+          animated
+          speechBubble={"Welcome! 🙏\nEnter your code\nto unseal us!"}
+          className="drop-shadow-[0_8px_24px_rgba(0,0,0,0.5)]"
+        />
+      </div>
+
+      {/* Freya — right side, waving */}
+      <div
+        className="pointer-events-none absolute bottom-0 right-0 z-20 hidden sm:block"
+        aria-hidden="true"
+      >
+        <CartoonCouple
+          character="freya"
+          pose="wave"
+          size="lg"
+          animated
+          speechBubble={"We can't wait\nto see you! 💕"}
+          className="drop-shadow-[0_8px_24px_rgba(0,0,0,0.5)]"
+        />
+      </div>
+
+      {/* Mobile: smaller characters above card */}
+      <div
+        className="pointer-events-none z-20 mb-4 flex items-end justify-center gap-4 sm:hidden"
+        aria-hidden="true"
+      >
+        <CartoonCouple character="rachit" pose="namaste" size="sm" animated />
+        <CartoonCouple character="freya" pose="wave" size="sm" animated />
+      </div>
 
       <section className="relative z-10 w-full max-w-lg overflow-hidden rounded-[2rem] border border-gold/65 bg-ivory/98 p-2 shadow-[0_34px_85px_rgba(12,2,5,0.72)] animate-fade-up">
         {/* Inner Archival Gold Frame */}
@@ -149,8 +190,67 @@ export function AccessGate({ wedding, invalidToken }: AccessGateProps) {
               Unseal My Invitation
             </button>
           </form>
+
+          {/* Cartoon couple peeking from below the form on the card */}
+          <div className="mt-6 flex items-end justify-center gap-6" aria-hidden="true">
+            <div className="flex flex-col items-center gap-1">
+              <CartoonCouple
+                character="rachit"
+                pose="namaste"
+                size="xs"
+                animated
+              />
+              <p className="font-script text-xs text-crimson">Rachit</p>
+            </div>
+            <div className="text-center">
+              <p className="font-serif text-[10px] font-medium tracking-[0.18em] text-ink-muted uppercase">
+                We&apos;re waiting for you!
+              </p>
+              <p className="font-script text-lg text-crimson">🌸</p>
+            </div>
+            <div className="flex flex-col items-center gap-1">
+              <CartoonCouple
+                character="freya"
+                pose="wave"
+                size="xs"
+                animated
+              />
+              <p className="font-script text-xs text-crimson">Freya</p>
+            </div>
+          </div>
         </div>
       </section>
+
+      {/* ── CARTOON CHARACTERS flanking the card (desktop) ── */}
+      {/* Rachit — left side, stepping forward toward the card */}
+      <div
+        className="pointer-events-none absolute bottom-0 left-0 z-20 hidden sm:block"
+        aria-hidden="true"
+      >
+        <CartoonCouple
+          character="rachit"
+          pose="step-forward"
+          size="lg"
+          animated
+          speechBubble={"Welcome! 🙏\nEnter your code\nto unseal us!"}
+          className="drop-shadow-[0_8px_24px_rgba(0,0,0,0.5)]"
+        />
+      </div>
+
+      {/* Freya — right side, waving */}
+      <div
+        className="pointer-events-none absolute bottom-0 right-0 z-20 hidden sm:block"
+        aria-hidden="true"
+      >
+        <CartoonCouple
+          character="freya"
+          pose="wave"
+          size="lg"
+          animated
+          speechBubble={"We can't wait\nto see you! 💕"}
+          className="drop-shadow-[0_8px_24px_rgba(0,0,0,0.5)]"
+        />
+      </div>
     </main>
   );
 }
