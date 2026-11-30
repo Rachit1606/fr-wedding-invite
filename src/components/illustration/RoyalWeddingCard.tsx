@@ -25,11 +25,6 @@ interface BurstPetal {
 
 const DEFAULT_COUPLE_PHOTOS = [
   "/images/couple/DSCF4823.jpg",
-  "/images/couple/DSCF4587.jpg",
-  "/images/couple/DSCF4686.jpg",
-  "/images/couple/DSCF4878.jpg",
-  "/images/couple/DSCF5067.jpg",
-  "/images/couple/DSCF4815.jpg",
 ];
 
 /**
@@ -120,7 +115,7 @@ export function RoyalWeddingCard({
                 : "text-ink-muted hover:text-ink"
             }`}
           >
-            📷 Photo Portrait ({photoIndex + 1}/{photos.length})
+            📷 Photo Portrait{photos.length > 1 ? ` (${photoIndex + 1}/${photos.length})` : ""}
           </button>
           <button
             type="button"

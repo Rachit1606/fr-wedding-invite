@@ -61,7 +61,13 @@ export function CoupleGallery({ photos, coupleLabel }: CoupleGalleryProps) {
       </div>
 
       {/* Scrapbook Grid */}
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div
+        className={
+          photos.length === 1
+            ? "mx-auto max-w-sm"
+            : "grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
+        }
+      >
         {photos.map((photo) => (
           <figure
             key={photo.id}
