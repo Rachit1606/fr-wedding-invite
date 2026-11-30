@@ -15,9 +15,9 @@ export async function generateMetadata({
 
   if (!context) {
     return {
-      title: "Rachit Khanna & Freya Jayant Vora · Royal Wedding Invitation (Feb 9–11, 2027)",
+      title: "Rachit Khanna & Freya Vora · Royal Wedding Invitation (Feb 9–11, 2027)",
       description:
-        "Enter your personalized guest code to celebrate Rachit Khanna & Freya Jayant Vora in Kapurthala, Punjab.",
+        "Enter your personalized guest code to celebrate Rachit Khanna & Freya Vora in Kapurthala, Punjab.",
     };
   }
 

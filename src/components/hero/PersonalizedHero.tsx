@@ -130,7 +130,7 @@ export function PersonalizedHero({
               "Grandson of Late Mrs. Saroj Lata & Mr. Ramesh Khanna ❧"}
           </p>
           <p className="mt-1 text-xs text-ink-muted sm:text-sm">
-            {intro?.groomParents ?? "Son of Mrs. Anita & Mr. Vikas Khanna"}
+            {intro?.groomParents ?? "Son of Mrs. Anita Khanna & Mr. Vikas Khanna"}
           </p>
         </div>
 

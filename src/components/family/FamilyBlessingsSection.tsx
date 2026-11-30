@@ -19,7 +19,7 @@ export function FamilyBlessingsSection({
   const familyCard = familySection?.familyCard ?? {
     title: "The Khanna Family",
     grandparents: "Late Mrs. Saroj Lata & Mr. Ramesh Khanna",
-    parents: "Mrs. Anita & Mr. Vikas Khanna",
+    parents: "Mrs. Anita Khanna & Mr. Vikas Khanna",
   };
 
   return (

@@ -16,7 +16,7 @@ export async function generateMetadata({
 
   if (!context) {
     return {
-      title: "Private Wedding Invitation · Rachit Khanna & Freya Jayant Vora",
+      title: "Private Wedding Invitation · Rachit Khanna & Freya Vora",
     };
   }
 

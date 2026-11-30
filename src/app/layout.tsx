@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Freya Jayant Vora & Rachit Khanna · Royal Wedding Invitation (Feb 9–11, 2027)",
+  title: "Freya Vora & Rachit Khanna · Royal Wedding Invitation (Feb 9–11, 2027)",
   description:
-    "A personalized digital wedding invitation celebrating the union of Freya Jayant Vora & Rachit Khanna in Kapurthala, Punjab.",
+    "A personalized digital wedding invitation celebrating the union of Freya Vora & Rachit Khanna in Kapurthala, Punjab.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

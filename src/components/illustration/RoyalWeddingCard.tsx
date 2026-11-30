@@ -37,7 +37,7 @@ const DEFAULT_COUPLE_PHOTOS = [
  */
 export function RoyalWeddingCard({
   coupleTitle = "Rachit & Freya",
-  coupleSubtitle = "Rachit Khanna & Freya Jayant Vora",
+  coupleSubtitle = "Rachit Khanna & Freya Vora",
   dateVenueLabel = "09 Feb (Tue) · 10 Feb (Wed) · 11 Feb (Thu) — 2027 • Kapurthala, Punjab",
   className = "",
   compact = false,
@@ -512,7 +512,7 @@ export function RoyalWeddingCard({
               </g>
             </g>
 
-            {/* BRIDE (Freya Jayant Vora) - Right Side */}
+            {/* BRIDE (Freya Vora) - Right Side */}
             <g transform="translate(125, 30)">
               {/* Royal Crimson Bridal Lehenga Skirt */}
               <path
