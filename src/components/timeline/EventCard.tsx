@@ -1,6 +1,5 @@
 import type { WeddingEvent } from "@/types";
 import { resolveEventTheme } from "./eventThemeRegistry";
-import { DressCodeBadge } from "./DressCodeBadge";
 import { VenueMapEmbed } from "./VenueMapEmbed";
 
 export interface EventCardProps {
@@ -92,11 +91,8 @@ export function EventCard({ event }: EventCardProps) {
           </div>
         )}
 
-        {/* Dress Code & Venue Integration */}
-        <div className="grid gap-4 lg:grid-cols-2">
-          <DressCodeBadge dressCode={event.dressCode} />
-          <VenueMapEmbed venue={event.venue} eventTitle={event.title} />
-        </div>
+        {/* Venue Integration */}
+        <VenueMapEmbed venue={event.venue} eventTitle={event.title} />
       </div>
     </article>
   );
