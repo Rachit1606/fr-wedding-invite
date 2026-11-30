@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useId, useTransition } from "react";
+import Image from "next/image";
 
 export interface RoyalWeddingCardProps {
   coupleTitle?: string;
@@ -8,6 +9,8 @@ export interface RoyalWeddingCardProps {
   dateVenueLabel?: string;
   className?: string;
   compact?: boolean;
+  availablePhotos?: string[];
+  initialMode?: "photo" | "art";
 }
 
 interface BurstPetal {
@@ -20,14 +23,22 @@ interface BurstPetal {
   rotation: number;
 }
 
+const DEFAULT_COUPLE_PHOTOS = [
+  "/images/couple/DSCF4823.jpg",
+  "/images/couple/DSCF4587.jpg",
+  "/images/couple/DSCF4686.jpg",
+  "/images/couple/DSCF4878.jpg",
+  "/images/couple/DSCF5067.jpg",
+  "/images/couple/DSCF4815.jpg",
+];
+
 /**
  * RoyalAnimatedWeddingCard
- * Inspired by traditional Indian royal watercolor wedding invitations:
- * - Lush watercolor floral canopy (roses, marigolds, foliage)
- * - 4 hanging vintage brass lanterns swaying in the breeze with pulsating candle glow
- * - Regal couple: Rachit in cream/gold sherwani & red safa, Freya in crimson gold lehenga & embroidered veil
+ * Inspired by traditional Indian royal wedding invitations:
+ * - Real couple photoshoot portraits with royal golden filigree and lantern overlay
+ * - Watercolor floral canopy option with hanging vintage brass lanterns
  * - Floating celebratory flower petals (phoolon ki barish) and golden fairy sparkles
- * - Interactive petal shower button & motion controls
+ * - Interactive petal shower button, photo switcher, and motion controls
  */
 export function RoyalWeddingCard({
   coupleTitle = "Rachit & Freya",
@@ -35,11 +46,30 @@ export function RoyalWeddingCard({
   dateVenueLabel = "09 Feb (Tue) · 10 Feb (Wed) · 11 Feb (Thu) — 2027 • Kapurthala, Punjab",
   className = "",
   compact = false,
+  availablePhotos,
+  initialMode = "photo",
 }: RoyalWeddingCardProps) {
+  const [cardMode, setCardMode] = useState<"photo" | "art">(initialMode);
+  const [photoIndex, setPhotoIndex] = useState(0);
   const [animationsEnabled, setAnimationsEnabled] = useState(true);
   const [burstPetals, setBurstPetals] = useState<BurstPetal[]>([]);
   const [, startTransition] = useTransition();
   const idPrefix = useId().replace(/:/g, "");
+
+  const photos =
+    availablePhotos && availablePhotos.length > 0
+      ? availablePhotos
+      : DEFAULT_COUPLE_PHOTOS;
+
+  const handlePrevPhoto = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    setPhotoIndex((prev) => (prev - 1 + photos.length) % photos.length);
+  };
+
+  const handleNextPhoto = (e: React.MouseEvent) => {
+    e.stopPropagation();
+    setPhotoIndex((prev) => (prev + 1) % photos.length);
+  };
 
   const handleShowerPetals = () => {
     const newPetals: BurstPetal[] = Array.from({ length: 14 }).map((_, index) => ({
@@ -73,17 +103,152 @@ export function RoyalWeddingCard({
         compact ? "max-w-md p-3 sm:p-5" : "max-w-xl p-4 sm:p-7"
       } ${className}`}
     >
-      {/* Top Auspicious Inscription */}
-      <div className="z-10 mb-2 flex items-center justify-center gap-2 text-center">
-        <span className="font-serif text-[11px] font-semibold tracking-[0.3em] text-crimson/90 uppercase sm:text-xs">
+      {/* Top Controls: Auspicious Inscription & View Mode Toggle */}
+      <div className="z-10 mb-3 flex flex-wrap items-center justify-between gap-2 w-full px-1">
+        <span className="font-serif text-[11px] font-semibold tracking-[0.24em] text-crimson/90 uppercase sm:text-xs">
           || Shree Ganeshaya Namah ||
         </span>
+
+        {/* View Mode Toggle: Real Photos vs Watercolor Art */}
+        <div className="inline-flex items-center rounded-full border border-gold/45 bg-ivory/95 p-0.5 shadow-xs">
+          <button
+            type="button"
+            onClick={() => setCardMode("photo")}
+            className={`rounded-full px-3 py-1 text-[11px] font-semibold transition cursor-pointer ${
+              cardMode === "photo"
+                ? "border border-crimson/30 bg-crimson text-ivory shadow-xs"
+                : "text-ink-muted hover:text-ink"
+            }`}
+          >
+            📷 Photo Portrait ({photoIndex + 1}/{photos.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setCardMode("art")}
+            className={`rounded-full px-3 py-1 text-[11px] font-semibold transition cursor-pointer ${
+              cardMode === "art"
+                ? "border border-crimson/30 bg-crimson text-ivory shadow-xs"
+                : "text-ink-muted hover:text-ink"
+            }`}
+          >
+            🎨 Illustrated Keepsake
+          </button>
+        </div>
       </div>
 
       {/* Main Artwork Stage */}
       <div className="relative aspect-[4/5.1] w-full overflow-hidden rounded-2xl border border-gold/45 bg-[#FCF8F2] shadow-inner">
-        {/* SVG Artwork Canvas */}
-        <svg
+        {cardMode === "photo" ? (
+          <div className="relative h-full w-full overflow-hidden bg-parchment">
+            <Image
+              src={photos[photoIndex]}
+              alt={`Rachit and Freya portrait ${photoIndex + 1}`}
+              fill
+              priority
+              sizes="(max-width: 640px) 100vw, 560px"
+              className="object-cover transition-opacity duration-500"
+            />
+
+            {/* Gradient Overlays for contrast & elegance */}
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-black/35" />
+
+            {/* Top Inscription overlay */}
+            <div className="pointer-events-none absolute inset-x-0 top-3 text-center sm:top-4">
+              <span className="font-serif text-[10px] font-semibold tracking-[0.28em] text-[#F9E8B8] uppercase drop-shadow-md sm:text-[11px]">
+                || Shree Ganeshaya Namah ||
+              </span>
+            </div>
+
+            {/* Hanging Lanterns Overlay */}
+            {animationsEnabled && (
+              <>
+                <div
+                  className="pointer-events-none absolute top-0 left-3 h-14 w-7 animate-lantern-1 sm:left-5 sm:h-18 sm:w-8"
+                  aria-hidden="true"
+                >
+                  <svg viewBox="0 0 24 48" className="h-full w-full text-gold drop-shadow-md">
+                    <line x1="12" y1="0" x2="12" y2="24" stroke="currentColor" strokeWidth="1" strokeDasharray="2 2" />
+                    <path d="M 6 24 Q 12 18 18 24 Z" fill="currentColor" />
+                    <rect x="7" y="24" width="10" height="14" rx="2" fill="#2A141A" stroke="currentColor" strokeWidth="1" />
+                    <circle cx="12" cy="31" r="3" fill="#FFDC66" className="animate-candle-glow" />
+                    <path d="M 8 38 L 12 44 L 16 38 Z" fill="currentColor" />
+                  </svg>
+                </div>
+                <div
+                  className="pointer-events-none absolute top-0 right-3 h-14 w-7 animate-lantern-4 sm:right-5 sm:h-18 sm:w-8"
+                  aria-hidden="true"
+                >
+                  <svg viewBox="0 0 24 48" className="h-full w-full text-gold drop-shadow-md">
+                    <line x1="12" y1="0" x2="12" y2="24" stroke="currentColor" strokeWidth="1" strokeDasharray="2 2" />
+                    <path d="M 6 24 Q 12 18 18 24 Z" fill="currentColor" />
+                    <rect x="7" y="24" width="10" height="14" rx="2" fill="#2A141A" stroke="currentColor" strokeWidth="1" />
+                    <circle cx="12" cy="31" r="3" fill="#FFDC66" className="animate-candle-glow" />
+                    <path d="M 8 38 L 12 44 L 16 38 Z" fill="currentColor" />
+                  </svg>
+                </div>
+              </>
+            )}
+
+            {/* Next / Previous Photo arrows */}
+            {photos.length > 1 && (
+              <div className="absolute inset-x-2 top-1/2 -translate-y-1/2 flex items-center justify-between pointer-events-auto sm:inset-x-3">
+                <button
+                  type="button"
+                  onClick={handlePrevPhoto}
+                  aria-label="Previous couple photo"
+                  className="flex h-8 w-8 items-center justify-center rounded-full bg-black/50 text-white backdrop-blur-xs transition hover:bg-black/80 hover:scale-110 active:scale-95 cursor-pointer shadow-md sm:h-9 sm:w-9"
+                >
+                  ‹
+                </button>
+                <button
+                  type="button"
+                  onClick={handleNextPhoto}
+                  aria-label="Next couple photo"
+                  className="flex h-8 w-8 items-center justify-center rounded-full bg-black/50 text-white backdrop-blur-xs transition hover:bg-black/80 hover:scale-110 active:scale-95 cursor-pointer shadow-md sm:h-9 sm:w-9"
+                >
+                  ›
+                </button>
+              </div>
+            )}
+
+            {/* Bottom Caption Overlay */}
+            <div className="pointer-events-none absolute inset-x-4 bottom-4 text-center text-ivory drop-shadow-md sm:bottom-6 sm:inset-x-6">
+              <p className="font-script text-3xl sm:text-5xl text-[#F9E8B8] leading-tight">
+                {coupleTitle}
+              </p>
+              <p className="mt-1 font-serif text-xs tracking-[0.2em] text-ivory/95 uppercase sm:text-sm">
+                {coupleSubtitle}
+              </p>
+              <p className="mt-1 font-serif text-[11px] tracking-wider text-[#F9E8B8]/90 sm:text-xs">
+                {dateVenueLabel}
+              </p>
+
+              {/* Dot Indicators */}
+              {photos.length > 1 && (
+                <div className="pointer-events-auto mt-2.5 flex items-center justify-center gap-1.5">
+                  {photos.map((_, idx) => (
+                    <button
+                      key={idx}
+                      type="button"
+                      onClick={() => setPhotoIndex(idx)}
+                      aria-label={`Go to photo ${idx + 1}`}
+                      className={`h-1.5 rounded-full transition-all cursor-pointer ${
+                        idx === photoIndex
+                          ? "w-5 bg-[#F9E8B8]"
+                          : "w-1.5 bg-white/50 hover:bg-white/80"
+                      }`}
+                    />
+                  ))}
+                </div>
+              )}
+            </div>
+
+            {/* Vintage Double Gold Filigree Borders */}
+            <div className="pointer-events-none absolute inset-2 rounded-xl border border-gold/75" />
+            <div className="pointer-events-none absolute inset-3 rounded-lg border border-dashed border-gold/45" />
+          </div>
+        ) : (
+          <svg
           viewBox="0 0 600 760"
           className="h-full w-full select-none"
           xmlns="http://www.w3.org/2000/svg"
@@ -838,6 +1003,7 @@ export function RoyalWeddingCard({
             opacity="0.65"
           />
         </svg>
+        )}
 
         {/* Dynamic Interactive Petal Shower Particles Overlay */}
         {burstPetals.map((petal) => (

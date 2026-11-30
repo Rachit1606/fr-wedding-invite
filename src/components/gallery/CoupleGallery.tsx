@@ -61,7 +61,7 @@ export function CoupleGallery({ photos, coupleLabel }: CoupleGalleryProps) {
       </div>
 
       {/* Scrapbook Grid */}
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {photos.map((photo) => (
           <figure
             key={photo.id}
@@ -86,8 +86,7 @@ export function CoupleGallery({ photos, coupleLabel }: CoupleGalleryProps) {
                 src={photo.imageSrc}
                 alt={photo.imageAlt}
                 fill
-                unoptimized
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 className="object-cover transition-transform duration-500 group-hover:scale-105"
               />
             </button>
@@ -134,7 +133,7 @@ export function CoupleGallery({ photos, coupleLabel }: CoupleGalleryProps) {
                 src={activePhoto.imageSrc}
                 alt={activePhoto.imageAlt}
                 fill
-                unoptimized
+                priority
                 sizes="(max-width: 640px) 92vw, 512px"
                 className="object-cover"
               />

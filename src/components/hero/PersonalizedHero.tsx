@@ -171,39 +171,6 @@ export function PersonalizedHero({
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-relaxed text-ink-muted sm:text-base">
             {guest.personalNote}
           </p>
-
-          {/* Guest Privileges & Logistics Pills */}
-          <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5 text-xs">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/45 bg-ivory px-3.5 py-1.5 font-medium text-ink">
-              <span
-                className="h-2 w-2 rounded-full bg-crimson"
-                aria-hidden="true"
-              />
-              {invitedEvents.length}{" "}
-              {invitedEvents.length === 1
-                ? "Invited Function"
-                : "Invited Functions"}
-            </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/45 bg-ivory px-3.5 py-1.5 font-medium text-ink">
-              <span
-                className="h-2 w-2 rounded-full bg-gold"
-                aria-hidden="true"
-              />
-              Reserved Party Size: Up to {guest.maxPartySize}{" "}
-              {guest.maxPartySize === 1 ? "Guest" : "Guests"}
-            </span>
-            {guest.tableAssignmentHint && (
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-gold/45 bg-ivory px-3.5 py-1.5 font-medium text-ink-muted">
-                {guest.tableAssignmentHint}
-              </span>
-            )}
-          </div>
-
-          {guest.accommodationNote && (
-            <p className="mt-3 text-xs font-medium text-crimson/90">
-              Hospitality Note: {guest.accommodationNote}
-            </p>
-          )}
         </div>
 
         {/* Countdown Timer */}
