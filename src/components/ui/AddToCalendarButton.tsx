@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
+import { createPortal } from "react-dom";
 import {
   buildGoogleCalendarUrl,
   downloadIcsFile,
@@ -28,13 +29,48 @@ export function AddToCalendarButton({
 }: AddToCalendarButtonProps) {
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
+  const buttonRef = useRef<HTMLButtonElement>(null);
+  const menuRef = useRef<HTMLDivElement>(null);
+  const [menuPosition, setMenuPosition] = useState({ top: 0, left: 0 });
+
+  useEffect(() => {
+    if (!open || !buttonRef.current) return;
+
+    const updatePosition = () => {
+      const rect = buttonRef.current?.getBoundingClientRect();
+      if (!rect) return;
+
+      const menuWidth = 208;
+      const menuHeight = 88;
+      const viewportPadding = 12;
+      const left = Math.min(
+        window.innerWidth - menuWidth - viewportPadding,
+        Math.max(viewportPadding, rect.right - menuWidth),
+      );
+      const openBelow = rect.bottom + 8 + menuHeight <= window.innerHeight - viewportPadding;
+      const top = openBelow
+        ? rect.bottom + 8
+        : Math.max(viewportPadding, rect.top - menuHeight - 8);
+
+      setMenuPosition({ top, left });
+    };
+
+    updatePosition();
+    window.addEventListener("resize", updatePosition);
+    window.addEventListener("scroll", updatePosition, true);
+    return () => {
+      window.removeEventListener("resize", updatePosition);
+      window.removeEventListener("scroll", updatePosition, true);
+    };
+  }, [open]);
 
   useEffect(() => {
     if (!open) return;
     const onPointerDown = (e: PointerEvent) => {
       if (
         containerRef.current &&
-        !containerRef.current.contains(e.target as Node)
+        !containerRef.current.contains(e.target as Node) &&
+        !menuRef.current?.contains(e.target as Node)
       ) {
         setOpen(false);
       }
@@ -55,6 +91,7 @@ export function AddToCalendarButton({
   return (
     <div ref={containerRef} className={`relative inline-block ${className}`}>
       <button
+        ref={buttonRef}
         type="button"
         onClick={() => setOpen((prev) => !prev)}
         aria-expanded={open}
@@ -83,10 +120,12 @@ export function AddToCalendarButton({
         </span>
       </button>
 
-      {open && (
+      {open && createPortal(
         <div
+          ref={menuRef}
           role="menu"
-          className="absolute right-0 z-30 mt-2 w-52 overflow-hidden rounded-2xl border border-gold/55 bg-ivory p-1.5 text-left shadow-xl"
+          style={{ position: "fixed", top: menuPosition.top, left: menuPosition.left }}
+          className="z-[100] w-52 overflow-hidden rounded-2xl border border-gold/55 bg-ivory p-1.5 text-left shadow-2xl"
         >
           <button
             type="button"
@@ -111,7 +150,8 @@ export function AddToCalendarButton({
             <span aria-hidden="true">🗓️</span>
             <span>Google Calendar</span>
           </a>
-        </div>
+        </div>,
+        document.body,
       )}
     </div>
   );

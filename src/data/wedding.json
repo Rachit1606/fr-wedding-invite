@@ -7,7 +7,7 @@
     "monogram": "R & F"
   },
   "hosts": {
-    "groomSide": "The Khanna Family",
+    "groomSide": "The Khanna & Manocha Families",
     "brideSide": "The Vora Family"
   },
   "city": "Kapurthala",
@@ -18,41 +18,44 @@
   "primaryCeremonyLabel": "Departure of Baraat · Feb 11, 2027",
   "hashtag": "#RachitAndFreya",
   "rsvpDeadlineLabel": "January 10, 2027",
+  "rsvpDetails": {
+    "families": ["Khanna Family", "Manocha Family"],
+    "contacts": ["9417216448", "9417897111"]
+  },
+  "groomResidence": "House No. 45, Karol Bagh, Jalandhar Road, Kapurthala",
   "introDetails": {
-    "eyebrow": "Buzurgon Ke Aashirwad Se ✦",
-    "title": "Shaadi Ka Jashn",
-    "subtitle": "Apno ke pyaar aur aashirwad ke saath",
-    "groomLabel": "Dulha",
-    "groomGrandparents": "Pautre: Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata ❧",
-    "groomParents": "Suputra: Mr. Vikas Khanna & Mrs. Anita Khanna",
-    "brideParents": "Ms. Rama Jayant Vora",
-    "datesHighlight": "09 Feb (Mangalwar) · 10 Feb (Budhwar) · 11 Feb (Guruwar) — 2027",
-    "description": "Teen din ke rasm-o-riwaaz, sangeet, hasi-khushi aur pyaar — Karol Bagh ke ghar se shuru hokar Ramada tak ki shaandaar Baraat tak."
+    "eyebrow": "With the Blessings of Our Elders ✦",
+    "title": "Wedding Celebration",
+    "subtitle": "With the love and blessings of our loved ones",
+    "groomLabel": "Groom",
+    "groomGrandparents": "Grandson of Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata",
+    "groomParents": "Son of Mr. Vikas Khanna & Mrs. Anita Khanna",
+    "brideParents": "Daughter of Mr. Jayant Vora & Mrs. Rama Vora",
+    "datesHighlight": "09 Feb (Tuesday) · 10 Feb (Wednesday) · 11 Feb (Thursday) — 2027",
+    "description": "Three days of celebration — beginning with Shagun and the Ring Ceremony, continuing with Jaggo, dinner and dance at our residence, and culminating in the Sehra Bandi and Baraat departure for Ramada by Wyndham."
   },
   "familySection": {
-    "eyebrow": "Pyaar Aur Shukriya Ke Saath",
-    "heading": "Apno se hi har jashn khaas banta hai.",
-    "body": "Buzurgon, maa-baap aur sabhi pyaare rishtedaron ke saath, hum apna ghar aur dil aapke liye khol rahe hain — teen yaadgaar dinon ke liye.",
+    "eyebrow": "With Love and Gratitude",
+    "heading": "Every celebration is special when shared with loved ones.",
+    "body": "Surrounded by our elders, parents, and dear relatives, we open our home and hearts to you — for three memorable days.",
     "familyCard": {
-      "title": "Khanna Parivar",
+      "title": "The Khanna & Manocha Families",
       "grandparents": "Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata",
       "parents": "Mrs. Anita Khanna & Mr. Vikas Khanna"
     }
   },
   "closingDetails": {
-    "heading": "Dher Saara Pyaar",
-    "message": "“Aapka aana aur aashirwad hi hamare liye sabse bada tohfa hai. Zaroor aaiyega jashn mein shaamil hone.”",
+    "heading": "With Much Love",
+    "message": "“Your presence and blessings are the greatest gifts we could receive. Please join us in our celebration.”",
     "ornament": "✦ ❦ ✦",
-    "signOff": "Khanna Parivar · Kapurthala · February 2027",
+    "signOff": "Khanna Family · Manocha Family · Kapurthala · February 2027",
     "eventsStrip": [
-      "Mehndi",
-      "Shagun",
-      "Ring Ceremony",
-      "Dance & Dine",
-      "Haldi",
-      "DJ Night & Jaago",
-      "Sehrabandi",
-      "Baraat"
+      "Mehndi Ceremony",
+      "Shagun & Ring Ceremony",
+      "Haldi Ceremony",
+      "Jaggo, Dine & Dance",
+      "Sehra Bandi",
+      "Departure of Baraat"
     ]
   },
   "music": {
@@ -62,14 +65,14 @@
     "playlist": [
       {
         "id": "alfaaz",
-        "title": "Alfaaz",
+        "title": "Words",
         "subtitle": "Romantic Wedding Melody",
         "src": "/audio/alfaaz.mp3"
       },
       {
         "id": "aaj-sajeya",
-        "title": "Aaj Sajeya",
-        "subtitle": "Joyful Wedding & Baaraat Anthem",
+        "title": "Adorned Today",
+        "subtitle": "Joyful Wedding & Procession Anthem",
         "src": "/audio/aajsajeya.mp3"
       }
     ]

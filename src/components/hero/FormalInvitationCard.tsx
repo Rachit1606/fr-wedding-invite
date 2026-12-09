@@ -106,10 +106,13 @@ export function FormalInvitationCard({
       <div className="relative z-10 flex flex-col items-center">
         {/* Golden Ganesh Ji Symbol */}
         <GanpatiEmblem tone="gold" size="sm" />
+        <p className="mt-1 text-[10px] font-semibold tracking-[0.18em] text-gold-light/90 uppercase sm:text-[11px] sm:tracking-[0.24em]">
+          Jai Bawa Lal Dayal Ji
+        </p>
 
         {/* Together with Their Families */}
         <p className="mt-2.5 text-[10px] font-semibold tracking-[0.26em] text-gold-light uppercase sm:text-xs">
-          Parivar Ke Sabhi Sadasyon Ke Saath
+          With all family members
         </p>
 
         {/* Groom's Name + Parents + Grandparents */}
@@ -124,12 +127,16 @@ export function FormalInvitationCard({
             )}
           </h2>
           <p className="mt-1 font-serif text-xs text-ivory/90 sm:text-sm">
-            <span className="italic text-gold-light">Suputra</span>{" "}
+            <span className="italic text-gold-light">Son of</span>{" "}
             <span className="font-medium">{groomParents}</span>
           </p>
           <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
-            <span className="italic text-gold-light/90">Pautre</span>{" "}
+            <span className="italic text-gold-light/90">Grandson of</span>{" "}
             {groomGrandparents}
+          </p>
+          <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
+            <span className="italic text-gold-light/90">Grandson of</span>{" "}
+            Mr. Raj Kumar Manocha &amp; Mrs. Swarn Kanta
           </p>
         </div>
 
@@ -154,15 +161,18 @@ export function FormalInvitationCard({
             )}
           </h2>
           <p className="mt-1 font-serif text-xs text-ivory/90 sm:text-sm">
-            <span className="italic text-gold-light">Suputri</span>{" "}
+            <span className="italic text-gold-light">Daughter of</span>{" "}
             <span className="font-medium">{brideParents}</span>
+          </p>
+          <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
+            Andheri West, Mumbai
           </p>
         </div>
 
         {/* Beautiful Wedding Invitation Message */}
         <p className="mx-auto mt-3.5 max-w-md font-serif text-xs leading-relaxed italic text-ivory/88 sm:mt-4 sm:text-sm">
-          “Aap sabhi ki shubh upasthiti aur aashirwad ki aasha ke saath, aaiye
-          is pyaare bandhan ka jashn manayein.”
+          “With our warmest wishes for your presence and blessings, please join us
+          to celebrate this beautiful union.”
         </p>
 
         <p className="mt-2.5 rounded-full border border-gold/45 bg-black/20 px-4 py-1 text-[10px] font-semibold tracking-[0.2em] text-gold-light uppercase sm:text-[11px]">

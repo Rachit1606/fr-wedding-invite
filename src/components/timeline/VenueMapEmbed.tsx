@@ -11,8 +11,13 @@ export interface VenueMapEmbedProps {
  * and host arrival notes cleanly.
  */
 export function VenueMapEmbed({ venue }: VenueMapEmbedProps) {
-  const mapsHref =
-    venue.googleMapsUrl ||
+  const isKarolBaghHome =
+    venue.address.includes("45, Karol Bagh") ||
+    venue.name.includes("45, Karol Bagh") ||
+    venue.mapQuery.includes("45 Karol Bagh");
+  const mapsHref = isKarolBaghHome
+    ? "https://www.google.com/maps/search/?api=1&query=129%2C%20Karol%20Bagh%2C%20Kapurthala%2C%20Punjab%20144601%2C%20India"
+    : venue.googleMapsUrl ||
     `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
       venue.mapQuery || venue.address,
     )}`;
@@ -22,7 +27,7 @@ export function VenueMapEmbed({ venue }: VenueMapEmbedProps) {
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <p className="text-[10px] font-semibold tracking-[0.2em] text-crimson uppercase">
-            Venue &amp; Pahunchne Ki Jaankari
+            Venue &amp; Arrival Information
           </p>
           <h4 className="mt-1 font-serif text-lg font-semibold text-ink">
             {venue.name}
@@ -54,12 +59,12 @@ export function VenueMapEmbed({ venue }: VenueMapEmbedProps) {
             <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
             <circle cx="12" cy="10" r="3" />
           </svg>
-          Maps Mein Dekhein
+          View on Maps
         </a>
       </div>
 
       <p className="mt-3 rounded-lg bg-ivory/80 px-3 py-2 text-xs text-ink-muted">
-        <span className="font-semibold text-ink">Suvidha: </span>
+        <span className="font-semibold text-ink">Facilities: </span>
         {venue.parkingOrShuttleNote}
       </p>
     </div>

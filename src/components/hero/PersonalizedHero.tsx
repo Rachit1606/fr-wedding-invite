@@ -43,10 +43,10 @@ export function PersonalizedHero({
       {/* PAGE 3: Interactive Golden Save The Date Scroll with Hanging Tassel */}
       <SaveTheDateScroll
         coupleTitle={`${wedding.coupleNames.first} & ${wedding.coupleNames.second}`}
-        weddingDateLabel="Guruwar, 11 February 2027"
-        muhuratLabel="Shubh Muhurat & Baraat: Raat 8:00 Baje"
+        weddingDateLabel="Thursday, 11 February 2027"
+        muhuratLabel="Auspicious Muhurat & Baraat: 8:00 PM"
         targetIso={wedding.primaryCeremonyIso}
-        venueLabel={`Hotel Ramada, ${wedding.city}, ${wedding.state}`}
+        venueLabel={`Ramada by Wyndham, ${wedding.city}, ${wedding.state}`}
       />
 
       <section
