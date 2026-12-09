@@ -159,6 +159,9 @@ export function WaxSealEnvelope({
       {/* Opening Crest & Couple Names */}
       <div className="relative z-10 mb-4 text-center animate-fade-up">
         <GanpatiEmblem tone="gold" size="sm" className="mb-1.5 sm:mb-2.5" />
+        <p className="mt-1 text-[10px] font-semibold tracking-[0.18em] text-gold-light/90 uppercase sm:text-[11px] sm:tracking-[0.24em]">
+          Jai Bawa Lal Dayal Ji
+        </p>
         <p className="text-[10px] font-medium tracking-[0.22em] text-gold-light/90 uppercase sm:text-[11px] sm:tracking-[0.3em]">
           Shubh Vivah · {city}
         </p>

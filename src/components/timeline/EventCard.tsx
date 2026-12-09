@@ -107,13 +107,14 @@ export function EventCard({ event }: EventCardProps) {
           </div>
           <AddToCalendarButton
             variant="crimson"
-            label="Calendar Mein Jodein"
+            label="Add to Calendar"
             filenameSlug={`rachit-freya-${event.slug}`}
             event={{
               title: `${event.title} · Rachit & Freya`,
               description: `${event.tagline ? `${event.tagline} — ` : ""}${event.description}`,
               location: `${event.venue.name}, ${event.venue.address}`,
               startIso: event.startTimeIso,
+              endIso: event.endTimeIso,
               durationHours: 3,
             }}
           />

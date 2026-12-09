@@ -1,814 +1,734 @@
 [
-  {
-    "id": "guest-001",
-    "slug": "hemant-bajaj",
-    "displayName": "Hemant Bajaj & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-002",
-    "slug": "vinod-chawla",
-    "displayName": "Vinod Chawla & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-003",
-    "slug": "manik-arora",
-    "displayName": "Manik Arora & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-004",
-    "slug": "atul-arora",
-    "displayName": "Atul Arora & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-005",
-    "slug": "madaan-family",
-    "displayName": "Madaan & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-006",
-    "slug": "rajan-arora",
-    "displayName": "Rajan Arora & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-007",
-    "slug": "rajesh-chug",
-    "displayName": "Rajesh Chug & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-008",
-    "slug": "amit-chug",
-    "displayName": "Amit Chug & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-009",
-    "slug": "naresh-chug",
-    "displayName": "Naresh Chug & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-010",
-    "slug": "satish-chug",
-    "displayName": "Satish Chug & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-011",
-    "slug": "geeta-chug",
-    "displayName": "Geeta Chug & Family",
-    "salutation": "Sneh Sahit",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-012",
-    "slug": "surinder-chug",
-    "displayName": "Surinder Chug & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-013",
-    "slug": "pawan-gandhi",
-    "displayName": "Pawan Gandhi & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-014",
-    "slug": "manju-sehgal",
-    "displayName": "Sehgal & Family",
-    "salutation": "Aadarniya",
-    "side": "groom",
-    "relationTag": "Snehi Mehmaan · Shaadi Ka Din",
-    "personalNote": "Hum aapko sneh sahit Sehrabandi aur Ramada, Kapurthala ke liye Baraat ki rawaangi par aamantrit karte hain — aaiye aur Rachit va Freya ko apna aashirwad dein.",
-    "invitedEventIds": [
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-015",
-    "slug": "sanjay-gupta",
-    "displayName": "Sanjay Gupta & Family",
-    "salutation": "Aadarniya",
-    "side": "groom",
-    "relationTag": "Snehi Mehmaan · Shaadi Ka Din",
-    "personalNote": "Hum aapko sneh sahit Sehrabandi aur Ramada, Kapurthala ke liye Baraat ki rawaangi par aamantrit karte hain — aaiye aur Rachit va Freya ko apna aashirwad dein.",
-    "invitedEventIds": [
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-016",
-    "slug": "sanjeev-gupta",
-    "displayName": "Sanjeev Gupta & Family",
-    "salutation": "Aadarniya",
-    "side": "groom",
-    "relationTag": "Snehi Mehmaan · Shaadi Ka Din",
-    "personalNote": "Hum aapko sneh sahit Sehrabandi aur Ramada, Kapurthala ke liye Baraat ki rawaangi par aamantrit karte hain — aaiye aur Rachit va Freya ko apna aashirwad dein.",
-    "invitedEventIds": [
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-017",
-    "slug": "manwinder-sahai",
-    "displayName": "Manwinder Sahai & Family",
-    "salutation": "Aadarniya",
-    "side": "groom",
-    "relationTag": "Snehi Mehmaan · Shaadi Ka Din",
-    "personalNote": "Hum aapko sneh sahit Sehrabandi aur Ramada, Kapurthala ke liye Baraat ki rawaangi par aamantrit karte hain — aaiye aur Rachit va Freya ko apna aashirwad dein.",
-    "invitedEventIds": [
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-018",
-    "slug": "vishal-narula",
-    "displayName": "Vishal Narula & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-019",
-    "slug": "nipun-family",
-    "displayName": "Nipun & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-020",
-    "slug": "arvind-sehgal",
-    "displayName": "Mr. Arvind Sehgal & Family",
-    "salutation": "Aadarniya",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-021",
-    "slug": "usha-sondhi",
-    "displayName": "Usha Sondhi & Family",
-    "salutation": "Sneh Sahit",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-022",
-    "slug": "ankur-bajaj",
-    "displayName": "Ankur Bajaj & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-023",
-    "slug": "ashok-manocha",
-    "displayName": "Ashok Manocha & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-024",
-    "slug": "arun-manocha",
-    "displayName": "Arun Manocha & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-025",
-    "slug": "sushil-manocha",
-    "displayName": "Sushil Manocha & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-026",
-    "slug": "rajiv-manocha",
-    "displayName": "Rajiv Manocha & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-027",
-    "slug": "sanjeev-manocha",
-    "displayName": "Sanjeev Manocha & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-028",
-    "slug": "anshu-khanna",
-    "displayName": "Anshu Khanna & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-029",
-    "slug": "shanker-chubba",
-    "displayName": "Shanker Chubba & Family (Cheenu)",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-030",
-    "slug": "devash-khanna",
-    "displayName": "Devash Khanna & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-031",
-    "slug": "yogesh-chabra",
-    "displayName": "Yogesh Chabra & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-032",
-    "slug": "neetu-family",
-    "displayName": "Mr. Neetu & Family",
-    "salutation": "Aadarniya",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-033",
-    "slug": "atul-manocha",
-    "displayName": "Atul Manocha & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-034",
-    "slug": "anuj-manocha",
-    "displayName": "Anuj Manocha & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-035",
-    "slug": "sohan-lal",
-    "displayName": "Sohan Lal & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-036",
-    "slug": "naresh-verma",
-    "displayName": "Naresh Verma & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-037",
-    "slug": "sushma-verma",
-    "displayName": "Sushma Verma & Family",
-    "salutation": "Sneh Sahit",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-038",
-    "slug": "raman-arora",
-    "displayName": "Raman Arora & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-039",
-    "slug": "ved-prakash",
-    "displayName": "Ved Prakash & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaara Parivar",
-    "personalNote": "Kapurthala ki har rasm aur khushiyan aapke aashirwad aur saath ke bina adhoori hain. Rachit aur Freya ki nayi shuruat mein zaroor shaamil hoiye.",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-040",
-    "slug": "kashish-tayal",
-    "displayName": "Kashish Tayal & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaare Yaar-Dost",
-    "personalNote": "Apna sabse tez Bhangra aur dancing shoes tayyar rakho! Kapurthala mein har function mein tumhari maujoodgi zaroori hai — milkar dhoom machayenge!",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-041",
-    "slug": "krishna-mundra",
-    "displayName": "Krishna Mundra & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaare Yaar-Dost",
-    "personalNote": "Apna sabse tez Bhangra aur dancing shoes tayyar rakho! Kapurthala mein har function mein tumhari maujoodgi zaroori hai — milkar dhoom machayenge!",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-042",
-    "slug": "shaurya-vats",
-    "displayName": "Shaurya Vats & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaare Yaar-Dost",
-    "personalNote": "Apna sabse tez Bhangra aur dancing shoes tayyar rakho! Kapurthala mein har function mein tumhari maujoodgi zaroori hai — milkar dhoom machayenge!",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-043",
-    "slug": "sahil-garg",
-    "displayName": "Sahil Garg & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaare Yaar-Dost",
-    "personalNote": "Apna sabse tez Bhangra aur dancing shoes tayyar rakho! Kapurthala mein har function mein tumhari maujoodgi zaroori hai — milkar dhoom machayenge!",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  },
-  {
-    "id": "guest-044",
-    "slug": "rameez-parkar",
-    "displayName": "Rameez Parkar & Family",
-    "salutation": "Pyaare",
-    "side": "groom",
-    "relationTag": "Pyaare Yaar-Dost",
-    "personalNote": "Apna sabse tez Bhangra aur dancing shoes tayyar rakho! Kapurthala mein har function mein tumhari maujoodgi zaroori hai — milkar dhoom machayenge!",
-    "invitedEventIds": [
-      "mehndi",
-      "shagun",
-      "ring-ceremony",
-      "dance-and-dine",
-      "haldi",
-      "dj-night-jaago",
-      "sehrabandi",
-      "baraat"
-    ]
-  }
+    {
+        "id":  "guest-001",
+        "slug":  "hemant-bajaj",
+        "displayName":  "Hemant Bajaj \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-002",
+        "slug":  "vinod-chawla",
+        "displayName":  "Vinod Chawla \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-003",
+        "slug":  "manik-arora",
+        "displayName":  "Manik Arora \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-004",
+        "slug":  "atul-arora",
+        "displayName":  "Atul Arora \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-005",
+        "slug":  "madaan-family",
+        "displayName":  "Madaan \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-006",
+        "slug":  "rajan-arora",
+        "displayName":  "Rajan Arora \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-007",
+        "slug":  "rajesh-chug",
+        "displayName":  "Rajesh Chug \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-008",
+        "slug":  "amit-chug",
+        "displayName":  "Amit Chug \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-009",
+        "slug":  "naresh-chug",
+        "displayName":  "Naresh Chug \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-010",
+        "slug":  "satish-chug",
+        "displayName":  "Satish Chug \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-011",
+        "slug":  "geeta-chug",
+        "displayName":  "Geeta Chug \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-012",
+        "slug":  "surinder-chug",
+        "displayName":  "Surinder Chug \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-013",
+        "slug":  "pawan-gandhi",
+        "displayName":  "Pawan Gandhi \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-014",
+        "slug":  "manju-sehgal",
+        "displayName":  "Sehgal \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Guests · Wedding Day",
+        "personalNote":  "We warmly invite you to the turban ceremony and the wedding procession to Ramada Kapurthala. Please join us and bless Rachit and Freya.",
+        "invitedEventIds":  [
+                                "sehrabandi",
+                                "baraat"
+                            ]
+    },
+    {
+        "id":  "guest-015",
+        "slug":  "sanjay-gupta",
+        "displayName":  "Sanjay Gupta \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Guests · Wedding Day",
+        "personalNote":  "We warmly invite you to the turban ceremony and the wedding procession to Ramada Kapurthala. Please join us and bless Rachit and Freya.",
+        "invitedEventIds":  [
+                                "sehrabandi",
+                                "baraat"
+                            ]
+    },
+    {
+        "id":  "guest-016",
+        "slug":  "sanjeev-gupta",
+        "displayName":  "Sanjeev Gupta \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Guests · Wedding Day",
+        "personalNote":  "We warmly invite you to the turban ceremony and the wedding procession to Ramada Kapurthala. Please join us and bless Rachit and Freya.",
+        "invitedEventIds":  [
+                                "sehrabandi",
+                                "baraat"
+                            ]
+    },
+    {
+        "id":  "guest-017",
+        "slug":  "manwinder-sahai",
+        "displayName":  "Manwinder Sahai \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Guests · Wedding Day",
+        "personalNote":  "We warmly invite you to the turban ceremony and the wedding procession to Ramada Kapurthala. Please join us and bless Rachit and Freya.",
+        "invitedEventIds":  [
+                                "sehrabandi",
+                                "baraat"
+                            ]
+    },
+    {
+        "id":  "guest-018",
+        "slug":  "vishal-narula",
+        "displayName":  "Vishal Narula \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-019",
+        "slug":  "nipun-family",
+        "displayName":  "Nipun \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-020",
+        "slug":  "arvind-sehgal",
+        "displayName":  "Mr. Arvind Sehgal \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-021",
+        "slug":  "usha-sondhi",
+        "displayName":  "Usha Sondhi \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-022",
+        "slug":  "ankur-bajaj",
+        "displayName":  "Ankur Bajaj \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-023",
+        "slug":  "ashok-manocha",
+        "displayName":  "Ashok Manocha \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-024",
+        "slug":  "arun-manocha",
+        "displayName":  "Arun Manocha \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-025",
+        "slug":  "sushil-manocha",
+        "displayName":  "Sushil Manocha \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-026",
+        "slug":  "rajiv-manocha",
+        "displayName":  "Rajiv Manocha \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-027",
+        "slug":  "sanjeev-manocha",
+        "displayName":  "Sanjeev Manocha \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-028",
+        "slug":  "anshu-khanna",
+        "displayName":  "Anshu Khanna \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-029",
+        "slug":  "shanker-chubba",
+        "displayName":  "Shanker Chubba \u0026 Family (Cheenu)",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-030",
+        "slug":  "devash-khanna",
+        "displayName":  "Devash Khanna \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-031",
+        "slug":  "yogesh-chabra",
+        "displayName":  "Yogesh Chabra \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-032",
+        "slug":  "neetu-family",
+        "displayName":  "Mr. Neetu \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-033",
+        "slug":  "atul-manocha",
+        "displayName":  "Atul Manocha \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-034",
+        "slug":  "anuj-manocha",
+        "displayName":  "Anuj Manocha \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-035",
+        "slug":  "sohan-lal",
+        "displayName":  "Sohan Lal \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-036",
+        "slug":  "naresh-verma",
+        "displayName":  "Naresh Verma \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-037",
+        "slug":  "sushma-verma",
+        "displayName":  "Sushma Verma \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-038",
+        "slug":  "raman-arora",
+        "displayName":  "Raman Arora \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-039",
+        "slug":  "ved-prakash",
+        "displayName":  "Ved Prakash \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-040",
+        "slug":  "kashish-tayal",
+        "displayName":  "Kashish Tayal \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Friends",
+        "personalNote":  "Bring your best Bhangra moves and dancing shoes! Your presence at every celebration in Kapurthala means so much. Let us celebrate together!",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-041",
+        "slug":  "krishna-mundra",
+        "displayName":  "Krishna Mundra \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Friends",
+        "personalNote":  "Bring your best Bhangra moves and dancing shoes! Your presence at every celebration in Kapurthala means so much. Let us celebrate together!",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-042",
+        "slug":  "shaurya-vats",
+        "displayName":  "Shaurya Vats \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Friends",
+        "personalNote":  "Bring your best Bhangra moves and dancing shoes! Your presence at every celebration in Kapurthala means so much. Let us celebrate together!",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-043",
+        "slug":  "sahil-garg",
+        "displayName":  "Sahil Garg \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Friends",
+        "personalNote":  "Bring your best Bhangra moves and dancing shoes! Your presence at every celebration in Kapurthala means so much. Let us celebrate together!",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    },
+    {
+        "id":  "guest-044",
+        "slug":  "rameez-parkar",
+        "displayName":  "Rameez Parkar \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Friends",
+        "personalNote":  "Bring your best Bhangra moves and dancing shoes! Your presence at every celebration in Kapurthala means so much. Let us celebrate together!",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
+    }
 ]

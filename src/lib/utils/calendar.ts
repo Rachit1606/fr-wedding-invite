@@ -4,6 +4,7 @@ export interface CalendarEventInput {
   location: string;
   startIso: string;
   durationHours?: number;
+  endIso?: string;
 }
 
 function toIcsUtcTimestamp(date: Date): string {
@@ -27,9 +28,10 @@ export function buildGoogleCalendarUrl({
   location,
   startIso,
   durationHours = 3,
+  endIso,
 }: CalendarEventInput): string {
   const start = new Date(startIso);
-  const end = new Date(start.getTime() + durationHours * 60 * 60 * 1000);
+  const end = endIso ? new Date(endIso) : new Date(start.getTime() + durationHours * 60 * 60 * 1000);
   const dates = `${toIcsUtcTimestamp(start)}/${toIcsUtcTimestamp(end)}`;
 
   const params = new URLSearchParams({
@@ -53,9 +55,10 @@ export function buildIcsContent({
   location,
   startIso,
   durationHours = 3,
+  endIso,
 }: CalendarEventInput): string {
   const start = new Date(startIso);
-  const end = new Date(start.getTime() + durationHours * 60 * 60 * 1000);
+  const end = endIso ? new Date(endIso) : new Date(start.getTime() + durationHours * 60 * 60 * 1000);
   const now = new Date();
   const uid = `${start.getTime()}-rachit-freya@wedding`;
 

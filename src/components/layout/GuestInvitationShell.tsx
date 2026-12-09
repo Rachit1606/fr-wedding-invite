@@ -130,13 +130,12 @@ export function GuestInvitationShell({
           <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1.5 pt-2 text-xs font-medium text-ink-muted">
             {(
               wedding.closingDetails?.eventsStrip ?? [
-                "Mehndi",
+                "Mehndi Ceremony",
                 "Shagun",
                 "Ring Ceremony",
-                "Dance & Dine",
-                "Haldi",
-                "DJ Night & Jaago",
-                "Sehrabandi",
+                "Haldi Ceremony",
+                "Jaggo, Dine & Dance",
+                "Sehra Bandi",
                 "Baraat",
               ]
             ).map((eventTitle, idx, arr) => (

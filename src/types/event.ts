@@ -66,6 +66,7 @@ export interface WeddingEvent {
   dateLabel: string;
   dayNumber: number;
   startTimeIso: string;
+  endTimeIso?: string;
   timeRangeLabel: string;
   description: string;
   dressCode: DressCodeGuideline;

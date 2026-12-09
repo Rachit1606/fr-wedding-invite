@@ -17,50 +17,38 @@ export interface EventTimelineProps {
 const AT_A_GLANCE_EVENTS = [
   {
     name: "Mehndi Ceremony",
-    time: "11:00 AM",
-    dateBadge: "9 Feb · 01 / 08",
+    time: "12:00 PM",
+    dateBadge: "9 Feb · 01 / 06",
     targetId: "mehndi",
   },
   {
-    name: "Shagun Ceremony",
-    time: "8:00 PM",
-    dateBadge: "9 Feb · 02 / 08",
+    name: "Shagun & Ring Ceremony",
+    time: "8:00 PM onwards",
+    dateBadge: "9 Feb · 02 / 06",
     targetId: "shagun",
   },
   {
-    name: "Ring Ceremony",
-    time: "9:00 PM",
-    dateBadge: "9 Feb · 03 / 08",
-    targetId: "ring-ceremony",
-  },
-  {
-    name: "Dance & Dine",
-    time: "9:30 PM onwards",
-    dateBadge: "9 Feb · 04 / 08",
-    targetId: "dance-and-dine",
-  },
-  {
     name: "Haldi Ceremony",
-    time: "11:00 AM",
-    dateBadge: "10 Feb · 05 / 08",
+    time: "12:00 PM",
+    dateBadge: "10 Feb · 03 / 06",
     targetId: "haldi",
   },
   {
-    name: "DJ Night & Jaago",
+    name: "Jaggo, Dine & Dance",
     time: "8:00 PM onwards",
-    dateBadge: "10 Feb · 06 / 08",
+    dateBadge: "10 Feb · 04 / 06",
     targetId: "dj-night-jaago",
   },
   {
-    name: "Sehrabandi",
-    time: "6:00 PM",
-    dateBadge: "11 Feb · 07 / 08",
+    name: "Sehra Bandi",
+    time: "7:30 PM",
+    dateBadge: "11 Feb · 05 / 06",
     targetId: "sehrabandi",
   },
   {
     name: "Departure of Baraat",
-    time: "8:00 PM for Ramada, Kapurthala",
-    dateBadge: "11 Feb · 08 / 08",
+    time: "8:00 PM for Ramada by Wyndham",
+    dateBadge: "11 Feb · 06 / 06",
     targetId: "baraat",
   },
 ];
@@ -117,10 +105,10 @@ export function EventTimeline({
       <div className="rounded-2xl border border-gold/45 bg-parchment/60 p-5 shadow-xs sm:p-7">
         <div className="text-center">
           <h3 className="font-serif text-xl font-semibold text-ink sm:text-2xl">
-            Ek Nazar Mein — Mehndi se Baraat tak
+            At a Glance — Mehndi to Baraat
           </h3>
           <p className="mt-1 font-serif text-xs italic text-crimson sm:text-sm">
-            9 Feb · Mehndi subah 11 baje → 11 Feb · Baraat raat 8 baje
+            9 Feb · Mehndi at noon → 11 Feb · Baraat departure at 8 PM
           </p>
         </div>
 

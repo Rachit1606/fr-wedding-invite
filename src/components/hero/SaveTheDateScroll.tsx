@@ -44,7 +44,7 @@ export function SaveTheDateScroll({
   weddingDateLabel = "Thursday, 11 February 2027",
   muhuratLabel = "Muhurat & Baraat: 8:00 PM IST",
   targetIso = "2027-02-11T20:00:00+05:30",
-  venueLabel = "Hotel Ramada, Kapurthala, Punjab",
+  venueLabel = "Ramada by Wyndham, Kapurthala, Punjab",
 }: SaveTheDateScrollProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [pullOffset, setPullOffset] = useState(0);
@@ -258,7 +258,7 @@ export function SaveTheDateScroll({
                   description: `${muhuratLabel} — Celebrating the wedding of ${coupleTitle} in ${venueLabel}.`,
                   location: venueLabel,
                   startIso: targetIso,
-                  durationHours: 4,
+                  durationHours: 3,
                 }}
               />
             </div>
