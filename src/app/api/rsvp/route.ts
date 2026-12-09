@@ -4,6 +4,7 @@ import { defaultGoogleFormsRsvpService } from "@/lib/services/googleFormsService
 import type { RsvpApiResponse, RsvpSubmissionPayload } from "@/types";
 
 const guestRepository = new JsonGuestRepository();
+const MAX_PARTY_SIZE = 10;
 
 export async function POST(request: Request) {
   try {
@@ -64,12 +65,12 @@ export async function POST(request: Request) {
 
       if (
         decision.status === "attending" &&
-        (decision.guestCount < 1 || decision.guestCount > guest.maxPartySize)
+        (decision.guestCount < 1 || decision.guestCount > MAX_PARTY_SIZE)
       ) {
         return NextResponse.json<RsvpApiResponse>(
           {
             success: false,
-            message: `Party size per event must be between 1 and ${guest.maxPartySize}.`,
+            message: `Party size per event must be between 1 and ${MAX_PARTY_SIZE}.`,
             errors: [`Invalid guestCount for ${decision.eventId}.`],
           },
           { status: 400 },

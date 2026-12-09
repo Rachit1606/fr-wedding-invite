@@ -18,15 +18,16 @@ export interface RsvpFormProps {
   rsvpDeadlineLabel: string;
 }
 
+const DEFAULT_MAX_PARTY_SIZE = 10;
+
 function createInitialDecisions(
   invitedEvents: WeddingEvent[],
-  maxPartySize: number,
 ): EventRsvpDecision[] {
   return invitedEvents.map((event) => ({
     eventId: event.id,
     eventTitle: event.title,
     status: "attending",
-    guestCount: Math.min(2, maxPartySize),
+    guestCount: 2,
   }));
 }
 
@@ -36,7 +37,7 @@ export function RsvpForm({
   rsvpDeadlineLabel,
 }: RsvpFormProps) {
   const [decisions, setDecisions] = useState<EventRsvpDecision[]>(() =>
-    createInitialDecisions(invitedEvents, guest.maxPartySize),
+    createInitialDecisions(invitedEvents),
   );
   const [savedReceipt, setSavedReceipt] = useState<StoredRsvpReceipt | null>(
     null,
@@ -54,15 +55,13 @@ export function RsvpForm({
         setIsEditing(false);
       } else {
         setSavedReceipt(null);
-        setDecisions(
-          createInitialDecisions(invitedEvents, guest.maxPartySize),
-        );
+        setDecisions(createInitialDecisions(invitedEvents));
         setIsEditing(true);
       }
     }, 0);
 
     return () => window.clearTimeout(syncTimer);
-  }, [guest.slug, guest.maxPartySize, invitedEvents]);
+  }, [guest.slug, invitedEvents]);
 
   const updateDecisionStatus = (
     eventId: string,
@@ -87,7 +86,7 @@ export function RsvpForm({
   };
 
   const updateDecisionCount = (eventId: string, count: number) => {
-    const clamped = Math.max(1, Math.min(guest.maxPartySize, count));
+    const clamped = Math.max(1, Math.min(DEFAULT_MAX_PARTY_SIZE, count));
     setDecisions((prev) =>
       prev.map((item) =>
         item.eventId === eventId ? { ...item, guestCount: clamped } : item,
@@ -221,8 +220,7 @@ export function RsvpForm({
           </h2>
           <p className="mt-2 text-sm text-ink-muted">
             Please let us know how many guests from your family will attend
-            each celebration (reserved up to {guest.maxPartySize}{" "}
-            {guest.maxPartySize === 1 ? "guest" : "guests"}).
+            each celebration.
           </p>
           <OrnamentalDivider className="mt-4" />
         </div>
@@ -295,7 +293,7 @@ export function RsvpForm({
                           className="bg-transparent font-semibold text-crimson focus:outline-none cursor-pointer"
                         >
                           {Array.from(
-                            { length: guest.maxPartySize },
+                            { length: DEFAULT_MAX_PARTY_SIZE },
                             (_, idx) => idx + 1,
                           ).map((n) => (
                             <option key={n} value={n}>

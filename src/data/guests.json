@@ -1,13 +1,12 @@
 [
   {
     "id": "guest-001",
-    "slug": "fk8m2q9x",
-    "displayName": "Mr. Sharma & Family",
+    "slug": "hemant-bajaj",
+    "displayName": "Hemant Bajaj & Family",
     "salutation": "Dearest",
-    "accessTier": "all-events",
-    "side": "both",
-    "relationTag": "Cherished Family · All Celebrations",
-    "personalNote": "From decades of shared family moments to watching Rachit & Freya begin their forever, your blessings and joyful presence across every ceremony in Kapurthala mean everything to our family.",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
     "invitedEventIds": [
       "mehndi",
       "shagun",
@@ -17,80 +16,799 @@
       "dj-night-jaago",
       "sehrabandi",
       "baraat"
-    ],
-    "maxPartySize": 4,
-    "tableAssignmentHint": "Family Suite Wing · Priority Venue Valet",
-    "accommodationNote": "Rooms reserved at Hotel Ramada Kapurthala starting Feb 9, 12:00 PM."
+    ]
   },
   {
     "id": "guest-002",
-    "slug": "rh4v8n3p",
-    "displayName": "Mrs. Sunita Sharma & Family",
-    "salutation": "With Love & Reverence to",
-    "accessTier": "wedding-and-prewedding",
+    "slug": "vinod-chawla",
+    "displayName": "Vinod Chawla & Family",
+    "salutation": "Dearest",
     "side": "groom",
-    "relationTag": "Maternal Family · Pre-Wedding & Wedding",
-    "personalNote": "The Mehndi, Haldi, and DJ Night & Jaago at 45 Karol Bagh simply cannot begin without your laughter, folk songs, and blessings before we assemble for the Sehrabandi and Baraat to Ramada.",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
     "invitedEventIds": [
       "mehndi",
+      "shagun",
+      "ring-ceremony",
       "dance-and-dine",
       "haldi",
       "dj-night-jaago",
       "sehrabandi",
       "baraat"
-    ],
-    "maxPartySize": 5,
-    "tableAssignmentHint": "Groom's Family Pavilion",
-    "accommodationNote": "Family rooms arranged near 45 Karol Bagh starting Feb 10 morning."
+    ]
   },
   {
     "id": "guest-003",
-    "slug": "mh6r2w9z",
-    "displayName": "Mr. Vikram Mehta & Associates",
-    "salutation": "Cordially Inviting",
-    "accessTier": "engagement-only",
-    "side": "bride",
-    "relationTag": "Leadership & Studio Colleagues · Engagement",
-    "personalNote": "As we begin the wedding festivities in Kapurthala, we would be honored to raise a toast with you at the Shagun, Ring Ceremony, and Dance & Dine on February 9.",
+    "slug": "manik-arora",
+    "displayName": "Manik Arora & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
     "invitedEventIds": [
+      "mehndi",
       "shagun",
       "ring-ceremony",
-      "barrat"
-    ],
-    "maxPartySize": 2,
-    "tableAssignmentHint": "Best Western Kapurthala · VIP Lounge Table 4"
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
   },
   {
     "id": "guest-004",
-    "slug": "kp3t5y8b",
-    "displayName": "Kabir, Rhea & Squad",
-    "salutation": "Hey Besties,",
-    "accessTier": "wedding-and-prewedding",
-    "side": "bride",
-    "relationTag": "University Inner Circle · Celebrations",
-    "personalNote": "Pack your loudest Bhangra energy and dancing shoes—we need you front and center for Dance & Dine, DJ Night & Jaago at 45 Karol Bagh, and the grand Baraat procession to Ramada Kapurthala!",
+    "slug": "atul-arora",
+    "displayName": "Atul Arora & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
     "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
       "dance-and-dine",
+      "haldi",
       "dj-night-jaago",
+      "sehrabandi",
       "baraat"
-    ],
-    "maxPartySize": 3,
-    "tableAssignmentHint": "Friends Courtyard Lounge"
+    ]
   },
   {
     "id": "guest-005",
-    "slug": "vm9d4c7k",
-    "displayName": "Dr. Arvind & Mrs. Kavita Verma",
+    "slug": "madaan-family",
+    "displayName": "Madaan & Family",
+    "salutation": "With Love & Warmth to",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-006",
+    "slug": "rajan-arora",
+    "displayName": "Rajan Arora & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-007",
+    "slug": "rajesh-chug",
+    "displayName": "Rajesh Chug & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-008",
+    "slug": "amit-chug",
+    "displayName": "Amit Chug & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-009",
+    "slug": "naresh-chug",
+    "displayName": "Naresh Chug & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-010",
+    "slug": "satish-chug",
+    "displayName": "Satish Chug & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-011",
+    "slug": "geeta-chug",
+    "displayName": "Geeta Chug & Family",
+    "salutation": "With Love & Reverence to",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-012",
+    "slug": "surinder-chug",
+    "displayName": "Surinder Chug & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-013",
+    "slug": "pawan-gandhi",
+    "displayName": "Pawan Gandhi & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-014",
+    "slug": "manju-sehgal",
+    "displayName": "Sehgal & Family",
     "salutation": "Respectfully Inviting",
-    "accessTier": "wedding-day-only",
-    "side": "both",
-    "relationTag": "Honored Family Mentors · Wedding Day",
-    "personalNote": "Your wisdom and affection have guided our family for years. We warmly invite you to bless the couple during the Sehrabandi and Departure of Baraat for Ramada, Kapurthala.",
+    "side": "groom",
+    "relationTag": "Honored Guests · Wedding Day",
+    "personalNote": "We warmly invite you to grace the Sehrabandi and Departure of Baraat for Ramada, Kapurthala, and bless Rachit & Freya as they begin their new journey together.",
     "invitedEventIds": [
       "sehrabandi",
       "baraat"
-    ],
-    "maxPartySize": 2,
-    "tableAssignmentHint": "Mandap Front Row & Family Pavilion"
+    ]
+  },
+  {
+    "id": "guest-015",
+    "slug": "sanjay-gupta",
+    "displayName": "Sanjay Gupta & Family",
+    "salutation": "Respectfully Inviting",
+    "side": "groom",
+    "relationTag": "Honored Guests · Wedding Day",
+    "personalNote": "We warmly invite you to grace the Sehrabandi and Departure of Baraat for Ramada, Kapurthala, and bless Rachit & Freya as they begin their new journey together.",
+    "invitedEventIds": [
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-016",
+    "slug": "sanjeev-gupta",
+    "displayName": "Sanjeev Gupta & Family",
+    "salutation": "Respectfully Inviting",
+    "side": "groom",
+    "relationTag": "Honored Guests · Wedding Day",
+    "personalNote": "We warmly invite you to grace the Sehrabandi and Departure of Baraat for Ramada, Kapurthala, and bless Rachit & Freya as they begin their new journey together.",
+    "invitedEventIds": [
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-017",
+    "slug": "manwinder-sahai",
+    "displayName": "Manwinder Sahai & Family",
+    "salutation": "Respectfully Inviting",
+    "side": "groom",
+    "relationTag": "Honored Guests · Wedding Day",
+    "personalNote": "We warmly invite you to grace the Sehrabandi and Departure of Baraat for Ramada, Kapurthala, and bless Rachit & Freya as they begin their new journey together.",
+    "invitedEventIds": [
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-018",
+    "slug": "vishal-narula",
+    "displayName": "Vishal Narula & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-019",
+    "slug": "nipun-family",
+    "displayName": "Nipun & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-020",
+    "slug": "arvind-sehgal",
+    "displayName": "Mr. Arvind Sehgal & Family",
+    "salutation": "Respectfully Inviting",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-021",
+    "slug": "usha-sondhi",
+    "displayName": "Usha Sondhi & Family",
+    "salutation": "With Love & Reverence to",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-022",
+    "slug": "ankur-bajaj",
+    "displayName": "Ankur Bajaj & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-023",
+    "slug": "ashok-manocha",
+    "displayName": "Ashok Manocha & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-024",
+    "slug": "arun-manocha",
+    "displayName": "Arun Manocha & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-025",
+    "slug": "sushil-manocha",
+    "displayName": "Sushil Manocha & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-026",
+    "slug": "rajiv-manocha",
+    "displayName": "Rajiv Manocha & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-027",
+    "slug": "sanjeev-manocha",
+    "displayName": "Sanjeev Manocha & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-028",
+    "slug": "anshu-khanna",
+    "displayName": "Anshu Khanna & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-029",
+    "slug": "shanker-chubba",
+    "displayName": "Shanker Chubba & Family (Cheenu)",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-030",
+    "slug": "devash-khanna",
+    "displayName": "Devash Khanna & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-031",
+    "slug": "yogesh-chabra",
+    "displayName": "Yogesh Chabra & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-032",
+    "slug": "neetu-family",
+    "displayName": "Mr. Neetu & Family",
+    "salutation": "Respectfully Inviting",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-033",
+    "slug": "atul-manocha",
+    "displayName": "Atul Manocha & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-034",
+    "slug": "anuj-manocha",
+    "displayName": "Anuj Manocha & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-035",
+    "slug": "sohan-lal",
+    "displayName": "Sohan Lal & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-036",
+    "slug": "naresh-verma",
+    "displayName": "Naresh Verma & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-037",
+    "slug": "sushma-verma",
+    "displayName": "Sushma Verma & Family",
+    "salutation": "With Love & Reverence to",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-038",
+    "slug": "raman-arora",
+    "displayName": "Raman Arora & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-039",
+    "slug": "ved-prakash",
+    "displayName": "Ved Prakash & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Family",
+    "personalNote": "Your blessings, warmth, and joyful presence across every ceremony in Kapurthala mean the world to our family as Rachit & Freya begin their forever.",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-040",
+    "slug": "kashish-tayal",
+    "displayName": "Kashish Tayal & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Friends",
+    "personalNote": "Pack your loudest Bhangra energy, warm smiles, and dancing shoes—your presence across every celebration in Kapurthala means everything as Rachit & Freya begin their forever!",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-041",
+    "slug": "krishna-mundra",
+    "displayName": "Krishna Mundra & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Friends",
+    "personalNote": "Pack your loudest Bhangra energy, warm smiles, and dancing shoes—your presence across every celebration in Kapurthala means everything as Rachit & Freya begin their forever!",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-042",
+    "slug": "shaurya-vats",
+    "displayName": "Shaurya Vats & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Friends",
+    "personalNote": "Pack your loudest Bhangra energy, warm smiles, and dancing shoes—your presence across every celebration in Kapurthala means everything as Rachit & Freya begin their forever!",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-043",
+    "slug": "sahil-garg",
+    "displayName": "Sahil Garg & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Friends",
+    "personalNote": "Pack your loudest Bhangra energy, warm smiles, and dancing shoes—your presence across every celebration in Kapurthala means everything as Rachit & Freya begin their forever!",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
+  },
+  {
+    "id": "guest-044",
+    "slug": "rameez-parkar",
+    "displayName": "Rameez Parkar & Family",
+    "salutation": "Dearest",
+    "side": "groom",
+    "relationTag": "Cherished Friends",
+    "personalNote": "Pack your loudest Bhangra energy, warm smiles, and dancing shoes—your presence across every celebration in Kapurthala means everything as Rachit & Freya begin their forever!",
+    "invitedEventIds": [
+      "mehndi",
+      "shagun",
+      "ring-ceremony",
+      "dance-and-dine",
+      "haldi",
+      "dj-night-jaago",
+      "sehrabandi",
+      "baraat"
+    ]
   }
 ]

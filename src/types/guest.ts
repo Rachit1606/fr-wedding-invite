@@ -1,13 +1,3 @@
-/**
- * Represents standardized guest invitation tiers for internal organization,
- * while actual event visibility is driven granularly by `invitedEventIds`.
- */
-export type AccessTier =
-  | "all-events"
-  | "wedding-and-prewedding"
-  | "engagement-only"
-  | "wedding-day-only";
-
 export type GuestSide = "bride" | "groom" | "both";
 
 /**
@@ -18,14 +8,10 @@ export interface GuestProfile {
   slug: string;
   displayName: string;
   salutation: string;
-  accessTier: AccessTier;
   side: GuestSide;
   relationTag: string;
   personalNote: string;
   invitedEventIds: string[];
-  maxPartySize: number;
-  tableAssignmentHint?: string;
-  accommodationNote?: string;
 }
 
 export interface WeddingTrack {
