@@ -114,10 +114,7 @@ export function InvitationExperience({ context }: InvitationExperienceProps) {
 
           <FamilyBlessingsSection familySection={wedding.familySection} />
 
-          <CoupleGallery
-            photos={galleryPhotos}
-            coupleLabel={`${wedding.coupleNames.first} & ${wedding.coupleNames.second}`}
-          />
+          <CoupleGallery photos={galleryPhotos} />
 
           <EventTimeline
             eventsByDate={eventsByDate}
@@ -131,12 +128,14 @@ export function InvitationExperience({ context }: InvitationExperienceProps) {
         </GuestInvitationShell>
       )}
 
-      <WeddingMusicPlayer
-        music={wedding.music}
-        controller={audio}
-        isPlaying={audio.isPlaying}
-        onToggle={audio.toggle}
-      />
+      {isOpened && (
+        <WeddingMusicPlayer
+          music={wedding.music}
+          controller={audio}
+          isPlaying={audio.isPlaying}
+          onToggle={audio.toggle}
+        />
+      )}
     </>
   );
 }

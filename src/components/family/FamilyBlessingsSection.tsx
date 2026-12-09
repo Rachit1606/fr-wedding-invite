@@ -18,7 +18,7 @@ export function FamilyBlessingsSection({
     "Surrounded by elders, parents and everyone we hold dear, we open our home and our hearts for three unforgettable days.";
   const familyCard = familySection?.familyCard ?? {
     title: "The Khanna Family",
-    grandparents: "Late Mrs. Saroj Lata & Mr. Ramesh Khanna",
+    grandparents: "Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata",
     parents: "Mrs. Anita Khanna & Mr. Vikas Khanna",
   };
 
@@ -37,7 +37,7 @@ export function FamilyBlessingsSection({
         <OrnamentalDivider className="mt-4" />
       </div>
 
-      <div className="relative overflow-hidden rounded-3xl border border-gold/45 bg-ivory/95 px-6 py-8 shadow-[0_18px_44px_rgba(74,12,24,0.06)] sm:px-10 sm:py-10">
+      <div className="relative overflow-hidden rounded-3xl border border-gold/40 bg-ivory/65 px-6 py-8 shadow-[0_18px_44px_rgba(74,12,24,0.06)] backdrop-blur-sm sm:px-10 sm:py-10">
         <RoyalCornerFiligree position="top-left" />
         <RoyalCornerFiligree position="top-right" />
         <RoyalCornerFiligree position="bottom-left" />
@@ -54,33 +54,33 @@ export function FamilyBlessingsSection({
             {familyCard.title}
           </h3>
           <p className="mt-1 text-xs tracking-[0.18em] text-ink-muted uppercase">
-            Hosts &amp; Guardians of Tradition · Kapurthala
+            Mezbaan Aur Parivar · Kapurthala
           </p>
 
           <div className="mt-8 grid gap-5 sm:grid-cols-2">
             {/* Grandparents Block */}
             <div className="rounded-2xl border border-gold/35 bg-parchment/65 p-5 text-center transition hover:border-gold/60">
               <span className="inline-block rounded-full border border-gold/50 bg-ivory px-3 py-1 text-[10px] font-semibold tracking-[0.18em] text-crimson uppercase">
-                Grandparents
+                Dada · Dadi
               </span>
               <p className="mt-3 font-serif text-lg font-medium text-ink">
                 {familyCard.grandparents} ❧
               </p>
               <p className="mt-1 text-xs italic text-ink-muted">
-                Forever watching over us with eternal blessings
+                Unka aashirwad hamesha hamare saath hai
               </p>
             </div>
 
             {/* Parents Block */}
             <div className="rounded-2xl border border-gold/35 bg-parchment/65 p-5 text-center transition hover:border-gold/60">
               <span className="inline-block rounded-full border border-gold/50 bg-ivory px-3 py-1 text-[10px] font-semibold tracking-[0.18em] text-crimson uppercase">
-                Parents
+                Maa · Papa
               </span>
               <p className="mt-3 font-serif text-lg font-medium text-ink">
                 {familyCard.parents}
               </p>
               <p className="mt-1 text-xs italic text-ink-muted">
-                Welcoming our cherished friends and family
+                Sabhi pyaare mehmaanon ka dil se swagat karte hue
               </p>
             </div>
           </div>

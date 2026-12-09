@@ -1,0 +1,174 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import { GanpatiEmblem } from "@/components/ui/GanpatiEmblem";
+import { RoyalCornerFiligree } from "@/components/ui/OrnamentalDivider";
+import { RoseDecor } from "@/components/ui/RoseDecor";
+
+export interface FormalInvitationCardProps {
+  groomFirstName?: string;
+  brideFirstName?: string;
+  groomParents?: string;
+  groomGrandparents?: string;
+  brideParents?: string;
+  dateRangeLabel?: string;
+  city?: string;
+}
+
+/**
+ * PAGE 2: Formal Wedding Invitation Card.
+ * Placed at the very start of the unlocked portal and sized to fit comfortably
+ * on a single mobile screen (iPhone & Android) with an elegant typing reveal
+ * for the couple's names.
+ */
+export function FormalInvitationCard({
+  groomFirstName = "Rachit",
+  brideFirstName = "Freya",
+  groomParents = "Mr. Vikas Khanna & Mrs. Anita Khanna",
+  groomGrandparents = "Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata",
+  brideParents = "Ms. Rama Jayant Vora",
+  dateRangeLabel = "09 – 11 Feb 2027",
+  city = "Kapurthala, Punjab",
+}: FormalInvitationCardProps) {
+  const [groomChars, setGroomChars] = useState(0);
+  const [brideChars, setBrideChars] = useState(0);
+
+  useEffect(() => {
+    const prefersReduced =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (prefersReduced) {
+      const immediateTimer = window.setTimeout(() => {
+        setGroomChars(groomFirstName.length);
+        setBrideChars(brideFirstName.length);
+      }, 0);
+      return () => window.clearTimeout(immediateTimer);
+    }
+
+    let g = 0;
+    let b = 0;
+    let brideInterval: number | undefined;
+
+    const groomInterval = window.setInterval(() => {
+      g += 1;
+      setGroomChars(g);
+      if (g >= groomFirstName.length) {
+        window.clearInterval(groomInterval);
+        brideInterval = window.setInterval(() => {
+          b += 1;
+          setBrideChars(b);
+          if (b >= brideFirstName.length && brideInterval !== undefined) {
+            window.clearInterval(brideInterval);
+          }
+        }, 125);
+      }
+    }, 125);
+
+    return () => {
+      window.clearInterval(groomInterval);
+      if (brideInterval !== undefined) {
+        window.clearInterval(brideInterval);
+      }
+    };
+  }, [groomFirstName, brideFirstName]);
+
+  const typedGroom = groomFirstName.slice(0, groomChars);
+  const typedBride = brideFirstName.slice(0, brideChars);
+  const isTypingGroom = groomChars < groomFirstName.length;
+  const isTypingBride =
+    groomChars >= groomFirstName.length && brideChars < brideFirstName.length;
+
+  return (
+    <div className="relative mx-auto flex min-h-[calc(100svh-6.5rem)] w-full max-w-2xl flex-col justify-center overflow-hidden rounded-3xl border-2 border-gold/65 bg-gradient-to-b from-[#4E0D1E] via-[#621226] to-[#3B0815] px-5 py-6 text-center text-ivory shadow-[0_24px_60px_rgba(44,6,16,0.32)] sm:min-h-0 sm:px-10 sm:py-9">
+      {/* Subtle Inner Double Gold Border */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-2.5 rounded-2xl border border-gold/45"
+      />
+      <RoyalCornerFiligree position="top-left" />
+      <RoyalCornerFiligree position="top-right" />
+      <RoyalCornerFiligree position="bottom-left" />
+      <RoyalCornerFiligree position="bottom-right" />
+
+      {/* Corner 3D Roses */}
+      <RoseDecor
+        size={46}
+        tone="blush"
+        className="pointer-events-none absolute -top-2 -left-2 opacity-90 sm:size-14"
+      />
+      <RoseDecor
+        size={46}
+        tone="blush"
+        className="pointer-events-none absolute -top-2 -right-2 rotate-45 opacity-90 sm:size-14"
+      />
+
+      <div className="relative z-10 flex flex-col items-center">
+        {/* Golden Ganesh Ji Symbol */}
+        <GanpatiEmblem tone="gold" size="sm" />
+
+        {/* Together with Their Families */}
+        <p className="mt-2.5 text-[10px] font-semibold tracking-[0.26em] text-gold-light uppercase sm:text-xs">
+          Parivar Ke Sabhi Sadasyon Ke Saath
+        </p>
+
+        {/* Groom's Name + Parents + Grandparents */}
+        <div className="mt-3 sm:mt-4">
+          <h2 className="min-h-[2.6rem] font-script text-4xl leading-none text-[#F9E8B8] sm:min-h-[3.5rem] sm:text-6xl">
+            <span>{typedGroom}</span>
+            {isTypingGroom && (
+              <span
+                aria-hidden="true"
+                className="ml-0.5 inline-block h-7 w-0.5 animate-pulse bg-gold-light align-middle sm:h-10"
+              />
+            )}
+          </h2>
+          <p className="mt-1 font-serif text-xs text-ivory/90 sm:text-sm">
+            <span className="italic text-gold-light">Suputra</span>{" "}
+            <span className="font-medium">{groomParents}</span>
+          </p>
+          <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
+            <span className="italic text-gold-light/90">Pautre</span>{" "}
+            {groomGrandparents}
+          </p>
+        </div>
+
+        {/* Elegant & Symbol */}
+        <div className="my-2 flex items-center gap-3 sm:my-3">
+          <span className="h-px w-10 bg-gradient-to-r from-transparent to-gold/70" />
+          <span className="font-script text-3xl leading-none text-gold sm:text-4xl">
+            &amp;
+          </span>
+          <span className="h-px w-10 bg-gradient-to-l from-transparent to-gold/70" />
+        </div>
+
+        {/* Bride's Name + Parent */}
+        <div>
+          <h2 className="min-h-[2.6rem] font-script text-4xl leading-none text-[#F9E8B8] sm:min-h-[3.5rem] sm:text-6xl">
+            <span>{typedBride}</span>
+            {isTypingBride && (
+              <span
+                aria-hidden="true"
+                className="ml-0.5 inline-block h-7 w-0.5 animate-pulse bg-gold-light align-middle sm:h-10"
+              />
+            )}
+          </h2>
+          <p className="mt-1 font-serif text-xs text-ivory/90 sm:text-sm">
+            <span className="italic text-gold-light">Suputri</span>{" "}
+            <span className="font-medium">{brideParents}</span>
+          </p>
+        </div>
+
+        {/* Beautiful Wedding Invitation Message */}
+        <p className="mx-auto mt-3.5 max-w-md font-serif text-xs leading-relaxed italic text-ivory/88 sm:mt-4 sm:text-sm">
+          “Aap sabhi ki shubh upasthiti aur aashirwad ki aasha ke saath, aaiye
+          is pyaare bandhan ka jashn manayein.”
+        </p>
+
+        <p className="mt-2.5 rounded-full border border-gold/45 bg-black/20 px-4 py-1 text-[10px] font-semibold tracking-[0.2em] text-gold-light uppercase sm:text-[11px]">
+          {dateRangeLabel} · {city}
+        </p>
+      </div>
+    </div>
+  );
+}

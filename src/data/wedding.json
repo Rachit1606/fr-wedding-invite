@@ -19,30 +19,31 @@
   "hashtag": "#RachitAndFreya",
   "rsvpDeadlineLabel": "January 10, 2027",
   "introDetails": {
-    "eyebrow": "With the Blessings of ✦",
-    "title": "Wedding Celebrations",
-    "subtitle": "With the blessings of our loved ones",
-    "groomLabel": "The Groom",
-    "groomGrandparents": "Grandson of Late Mrs. Saroj Lata & Mr. Ramesh Khanna ❧",
-    "groomParents": "Son of Mrs. Anita Khanna & Mr. Vikas Khanna",
-    "datesHighlight": "09 Feb (Tue) · 10 Feb (Wed) · 11 Feb (Thu) — 2027",
-    "description": "Three days of rituals, music, laughter and love — beginning at home in Karol Bagh and ending with the baraat’s joyful journey."
+    "eyebrow": "Buzurgon Ke Aashirwad Se ✦",
+    "title": "Shaadi Ka Jashn",
+    "subtitle": "Apno ke pyaar aur aashirwad ke saath",
+    "groomLabel": "Dulha",
+    "groomGrandparents": "Pautre: Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata ❧",
+    "groomParents": "Suputra: Mr. Vikas Khanna & Mrs. Anita Khanna",
+    "brideParents": "Ms. Rama Jayant Vora",
+    "datesHighlight": "09 Feb (Mangalwar) · 10 Feb (Budhwar) · 11 Feb (Guruwar) — 2027",
+    "description": "Teen din ke rasm-o-riwaaz, sangeet, hasi-khushi aur pyaar — Karol Bagh ke ghar se shuru hokar Ramada tak ki shaandaar Baraat tak."
   },
   "familySection": {
-    "eyebrow": "With love & gratitude",
-    "heading": "A family becomes a celebration.",
-    "body": "Surrounded by elders, parents and everyone we hold dear, we open our home and our hearts for three unforgettable days.",
+    "eyebrow": "Pyaar Aur Shukriya Ke Saath",
+    "heading": "Apno se hi har jashn khaas banta hai.",
+    "body": "Buzurgon, maa-baap aur sabhi pyaare rishtedaron ke saath, hum apna ghar aur dil aapke liye khol rahe hain — teen yaadgaar dinon ke liye.",
     "familyCard": {
-      "title": "The Khanna Family",
-      "grandparents": "Late Mrs. Saroj Lata & Mr. Ramesh Khanna",
+      "title": "Khanna Parivar",
+      "grandparents": "Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata",
       "parents": "Mrs. Anita Khanna & Mr. Vikas Khanna"
     }
   },
   "closingDetails": {
-    "heading": "With Love",
-    "message": "“Your presence is the most precious gift. Please join us to bless the couple.”",
+    "heading": "Dher Saara Pyaar",
+    "message": "“Aapka aana aur aashirwad hi hamare liye sabse bada tohfa hai. Zaroor aaiyega jashn mein shaamil hone.”",
     "ornament": "✦ ❦ ✦",
-    "signOff": "The Khanna Family · Kapurthala · February 2027",
+    "signOff": "Khanna Parivar · Kapurthala · February 2027",
     "eventsStrip": [
       "Mehndi",
       "Shagun",

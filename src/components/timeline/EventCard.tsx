@@ -1,6 +1,7 @@
 import type { WeddingEvent } from "@/types";
 import { resolveEventTheme } from "./eventThemeRegistry";
 import { VenueMapEmbed } from "./VenueMapEmbed";
+import { AddToCalendarButton } from "@/components/ui/AddToCalendarButton";
 
 export interface EventCardProps {
   event: WeddingEvent;
@@ -68,7 +69,7 @@ export function EventCard({ event }: EventCardProps) {
         {event.rituals.length > 0 && (
           <div>
             <p className="text-[10px] font-semibold tracking-[0.2em] text-crimson uppercase">
-              Ceremony Flow
+              Rasm Ka Flow
             </p>
             <ol className="mt-2.5 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
               {event.rituals.map((ritual) => (
@@ -93,6 +94,30 @@ export function EventCard({ event }: EventCardProps) {
 
         {/* Venue Integration */}
         <VenueMapEmbed venue={event.venue} eventTitle={event.title} />
+
+        {/* Save the Date & Add to Calendar for this Function */}
+        <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-gold/30 bg-parchment/45 px-4 py-3">
+          <div>
+            <p className="text-[10px] font-semibold tracking-[0.2em] text-crimson uppercase">
+              Save the Date
+            </p>
+            <p className="mt-0.5 text-xs font-medium text-ink">
+              {event.dateLabel} · {event.timeRangeLabel}
+            </p>
+          </div>
+          <AddToCalendarButton
+            variant="crimson"
+            label="Calendar Mein Jodein"
+            filenameSlug={`rachit-freya-${event.slug}`}
+            event={{
+              title: `${event.title} · Rachit & Freya`,
+              description: `${event.tagline ? `${event.tagline} — ` : ""}${event.description}`,
+              location: `${event.venue.name}, ${event.venue.address}`,
+              startIso: event.startTimeIso,
+              durationHours: 3,
+            }}
+          />
+        </div>
       </div>
     </article>
   );

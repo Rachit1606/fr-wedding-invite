@@ -95,18 +95,20 @@ export function EventTimeline({
         <div className="mb-1 flex items-center justify-center gap-3 text-crimson/75">
           <DoodleMarigoldHearts className="h-8 w-8" />
           <p className="text-[11px] font-semibold tracking-[0.26em] text-crimson uppercase">
-            ✦ The Celebrations ✦
+            ✦ Jashn-e-Shaadi ✦
           </p>
           <DoodleDhol className="h-8 w-8" />
         </div>
         <h2 className="mt-1 font-serif text-3xl font-semibold text-ink sm:text-4xl">
-          Schedule of Ceremonies
+          Rasmon Ka Schedule
         </h2>
         <p className="mx-auto mt-2 max-w-xl font-serif text-sm italic text-ink-muted sm:text-base">
-          Each moment has its own colour, its own music — and its own blessing.
+          Har rasm ka apna rang hai, apna sangeet hai — aur apna ek pyaara
+          aashirwad.
         </p>
         <p className="mt-1 text-xs text-ink-muted">
-          Showing personalized invitations for {guestDisplayName} ({totalFunctions} {totalFunctions === 1 ? "ceremony" : "ceremonies"}).
+          {guestDisplayName} ke liye khaas nimantran ({totalFunctions}{" "}
+          {totalFunctions === 1 ? "rasm" : "rasmein"}).
         </p>
         <OrnamentalDivider className="mt-4" />
       </div>
@@ -115,10 +117,10 @@ export function EventTimeline({
       <div className="rounded-2xl border border-gold/45 bg-parchment/60 p-5 shadow-xs sm:p-7">
         <div className="text-center">
           <h3 className="font-serif text-xl font-semibold text-ink sm:text-2xl">
-            At a glance — From mehndi to baraat
+            Ek Nazar Mein — Mehndi se Baraat tak
           </h3>
           <p className="mt-1 font-serif text-xs italic text-crimson sm:text-sm">
-            9 Feb · Mehndi at 11 AM → 11 Feb · Baraat at 8 PM
+            9 Feb · Mehndi subah 11 baje → 11 Feb · Baraat raat 8 baje
           </p>
         </div>
 
@@ -161,7 +163,7 @@ export function EventTimeline({
                 : "border-gold/45 bg-ivory text-ink hover:bg-parchment"
             }`}
           >
-            All days
+            Sabhi Din
           </button>
 
           {eventsByDate.map((group) => {
