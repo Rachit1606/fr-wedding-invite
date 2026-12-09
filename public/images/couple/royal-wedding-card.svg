@@ -2,10 +2,10 @@
   <defs>
     <!-- Soft Warm Watercolor Backdrop Gradient -->
     <radialGradient id="bgGrad" cx="50%" cy="40%" r="70%">
-      <stop offset="0%" stop-color="#FFFDF7" />
-      <stop offset="50%" stop-color="#FAF2E3" />
-      <stop offset="85%" stop-color="#F4E6CF" />
-      <stop offset="100%" stop-color="#EAD8BE" />
+      <stop offset="0%" stop-color="#FFF9E8" />
+      <stop offset="38%" stop-color="#F8E8D6" />
+      <stop offset="72%" stop-color="#F2DDD9" />
+      <stop offset="100%" stop-color="#E6D1DB" />
     </radialGradient>
 
     <!-- Regal Antique Gold Gradient -->

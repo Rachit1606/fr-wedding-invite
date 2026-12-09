@@ -41,6 +41,7 @@ export interface IntroDetails {
   groomLabel: string;
   groomGrandparents: string;
   groomParents: string;
+  brideParents?: string;
   datesHighlight: string;
   description: string;
 }

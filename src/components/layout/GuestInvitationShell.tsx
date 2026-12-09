@@ -11,11 +11,10 @@ export interface GuestInvitationShellProps {
 }
 
 const NAV_LINKS = [
-  { href: "#overview", label: "Invitation" },
-  { href: "#family", label: "Family" },
-  { href: "#schedule", label: "Schedule" },
-  { href: "#moments", label: "Moments" },
-  { href: "#weather", label: "Weather" },
+  { href: "#overview", label: "Nimantran" },
+  { href: "#family", label: "Parivar" },
+  { href: "#schedule", label: "Karyakram" },
+  { href: "#weather", label: "Mausam" },
 ];
 
 /**
@@ -29,9 +28,9 @@ export function GuestInvitationShell({
   children,
 }: GuestInvitationShellProps) {
   return (
-    <div className="flex min-h-screen flex-col">
+    <div className="invitation-keepsake-backdrop flex min-h-screen flex-col">
       {/* Sticky Luxury Navigation Bar */}
-      <header className="sticky top-0 z-40 border-b border-gold/35 bg-ivory/90 backdrop-blur-md">
+      <header className="sticky top-0 z-40 border-b border-gold/35 bg-ivory/80 backdrop-blur-md">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex min-w-0 items-center gap-3">
             <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gold/60 bg-crimson font-serif text-[10px] leading-none font-semibold tracking-tight whitespace-nowrap text-gold-light shadow-xs">
@@ -69,7 +68,7 @@ export function GuestInvitationShell({
               onClick={onResealEnvelope}
               className="cursor-pointer rounded-full border border-gold/55 bg-parchment/70 px-3 py-1.5 text-[11px] font-semibold text-ink transition hover:bg-gold/20"
             >
-              Re-seal Envelope
+              Re-seal Lifafa
             </button>
           </div>
         </div>
@@ -77,7 +76,7 @@ export function GuestInvitationShell({
         {/* Mobile Sticky Section Strip */}
         <nav
           aria-label="Mobile invitation sections"
-          className="flex items-center justify-around border-t border-gold/20 bg-ivory/95 px-2 py-1.5 md:hidden"
+          className="flex items-center justify-around border-t border-gold/20 bg-ivory/80 px-2 py-1.5 md:hidden"
         >
           {NAV_LINKS.map((link) => (
             <a
@@ -92,12 +91,12 @@ export function GuestInvitationShell({
       </header>
 
       {/* Main Content Container */}
-      <main className="mx-auto w-full max-w-5xl flex-1 space-y-12 px-4 py-8 sm:px-6 sm:py-12 animate-fade-up">
+      <main className="invitation-content-shell mx-auto my-5 w-full max-w-5xl flex-1 space-y-12 px-4 py-8 sm:px-6 sm:py-12 animate-fade-up">
         {children}
       </main>
 
       {/* Footer / Closing */}
-      <footer className="border-t border-gold/35 bg-parchment/60 px-4 py-12 text-center">
+      <footer className="border-t border-gold/35 bg-ivory/75 px-4 py-12 text-center backdrop-blur-sm">
         <div className="mx-auto max-w-3xl space-y-4">
           <p className="font-script text-4xl text-crimson sm:text-5xl">
             {wedding.coupleNames.first} &amp; {wedding.coupleNames.second}
@@ -155,13 +154,14 @@ export function GuestInvitationShell({
           <OrnamentalDivider className="py-2" />
 
           <p className="text-xs text-ink-muted">
-            Viewing personalized invitation for{" "}
-            <span className="font-semibold text-ink">{guest.displayName}</span>.{" "}
+            Yeh nimantran khaas{" "}
+            <span className="font-semibold text-ink">{guest.displayName}</span>{" "}
+            ke liye hai.{" "}
             <Link
               href="/"
               className="font-medium text-crimson underline decoration-gold/60 underline-offset-4 hover:text-crimson-deep"
             >
-              Enter Another Guest Code
+              Doosra Guest Code Daalein
             </Link>
           </p>
         </div>

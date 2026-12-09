@@ -44,6 +44,33 @@ body {
     radial-gradient(circle at 50% 88%, rgba(200, 162, 83, 0.14), transparent 50%);
 }
 
+.invitation-keepsake-backdrop {
+  isolation: isolate;
+  background: linear-gradient(135deg, #fff9e8 0%, #f8e8d6 48%, #e6d1db 100%);
+}
+
+.invitation-keepsake-backdrop::before {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  background: url("/images/couple/royal-wedding-card.svg") center 10vh / min(100vw, 760px) auto no-repeat;
+  content: "";
+  opacity: 0.36;
+  pointer-events: none;
+}
+
+.invitation-content-shell {
+  border: 1px solid rgba(200, 162, 83, 0.42);
+  border-radius: 1.75rem;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 253, 248, 0.62),
+    rgba(250, 242, 235, 0.66)
+  );
+  box-shadow: 0 24px 70px rgba(74, 12, 24, 0.08);
+  backdrop-filter: blur(2px);
+}
+
 /* Deep royal maroon velvet & antique zari aura */
 .bg-silk-backdrop {
   background-color: #2c0610;
@@ -92,6 +119,17 @@ body {
 .envelope-card[data-open="true"] {
   transform: translateY(-135px) scale(1.02);
   box-shadow: 0 28px 55px -12px rgba(24, 4, 8, 0.45);
+}
+
+.envelope-safe-center {
+  justify-content: center;
+  justify-content: safe center;
+}
+
+@media (max-height: 700px) {
+  .envelope-safe-center {
+    justify-content: flex-start;
+  }
 }
 
 @media (max-width: 640px) {
@@ -331,6 +369,37 @@ body {
   animation: gold-twinkle 3s ease-in-out infinite;
 }
 
+/* Book & Scroll Falling Petals / Confetti */
+@keyframes book-petal-fall {
+  0% {
+    transform: translate3d(0, -10px, 0) rotate(0deg) scale(0.9);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate3d(28px, 105vh, 0) rotate(360deg) scale(1.05);
+    opacity: 0;
+  }
+}
+
+/* Animated Finger Pull Hint for Scroll Tassel */
+@keyframes finger-pull-hint {
+  0%, 100% {
+    transform: translateY(0px);
+    opacity: 0.95;
+  }
+  50% {
+    transform: translateY(10px);
+    opacity: 0.65;
+  }
+}
+
+.animate-finger-pull {
+  animation: finger-pull-hint 1.5s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -349,7 +418,8 @@ body {
   .animate-petal-1,
   .animate-petal-2,
   .animate-petal-3,
-  .animate-gold-twinkle {
+  .animate-gold-twinkle,
+  .animate-finger-pull {
     animation: none !important;
     transition: opacity 0.2s ease !important;
   }

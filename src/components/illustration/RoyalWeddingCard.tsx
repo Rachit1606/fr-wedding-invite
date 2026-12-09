@@ -42,7 +42,7 @@ export function RoyalWeddingCard({
   className = "",
   compact = false,
   availablePhotos,
-  initialMode = "photo",
+  initialMode = "art",
 }: RoyalWeddingCardProps) {
   const [cardMode, setCardMode] = useState<"photo" | "art">(initialMode);
   const [photoIndex, setPhotoIndex] = useState(0);
@@ -94,7 +94,7 @@ export function RoyalWeddingCard({
 
   return (
     <div
-      className={`relative mx-auto flex flex-col items-center overflow-hidden rounded-3xl border-2 border-gold/60 bg-[#FAF4E8] shadow-[0_24px_60px_rgba(40,10,18,0.18)] transition-all ${
+      className={`relative mx-auto flex flex-col items-center overflow-hidden rounded-3xl border-2 border-gold/60 bg-[radial-gradient(ellipse_at_50%_0%,_#fff6dc_0%,_#f6e5dc_52%,_#ead5df_100%)] shadow-[0_24px_60px_rgba(40,10,18,0.18)] transition-all ${
         compact ? "max-w-md p-3 sm:p-5" : "max-w-xl p-4 sm:p-7"
       } ${className}`}
     >
@@ -253,10 +253,10 @@ export function RoyalWeddingCard({
           <defs>
             {/* Soft Warm Watercolor Backdrop Gradient */}
             <radialGradient id={bgGradId} cx="50%" cy="40%" r="70%">
-              <stop offset="0%" stopColor="#FFFDF7" />
-              <stop offset="50%" stopColor="#FAF2E3" />
-              <stop offset="85%" stopColor="#F4E6CF" />
-              <stop offset="100%" stopColor="#EAD8BE" />
+              <stop offset="0%" stopColor="#FFF9E8" />
+              <stop offset="38%" stopColor="#F8E8D6" />
+              <stop offset="72%" stopColor="#F2DDD9" />
+              <stop offset="100%" stopColor="#E6D1DB" />
             </radialGradient>
 
             {/* Regal Antique Gold Gradient */}

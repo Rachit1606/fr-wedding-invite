@@ -3,12 +3,10 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import type { CouplePhotoMoment, FrameStyle } from "@/types";
-import { OrnamentalDivider } from "@/components/ui/OrnamentalDivider";
 import { DoodleSticker } from "@/components/ui/WeddingDoodles";
 
 export interface CoupleGalleryProps {
   photos: CouplePhotoMoment[];
-  coupleLabel: string;
 }
 
 const FRAME_CLASSES: Record<FrameStyle, string> = {
@@ -22,7 +20,7 @@ const FRAME_CLASSES: Record<FrameStyle, string> = {
  * Scrapbook gallery combining couple photos (`public/images/couple/`)
  * with hand-drawn Indian wedding doodle stickers and a click-to-zoom lightbox.
  */
-export function CoupleGallery({ photos, coupleLabel }: CoupleGalleryProps) {
+export function CoupleGallery({ photos }: CoupleGalleryProps) {
   const [activePhoto, setActivePhoto] = useState<CouplePhotoMoment | null>(
     null,
   );
@@ -46,20 +44,6 @@ export function CoupleGallery({ photos, coupleLabel }: CoupleGalleryProps) {
 
   return (
     <section id="moments" className="scroll-mt-24 space-y-6">
-      <div className="text-center">
-        <p className="text-[11px] font-semibold tracking-[0.26em] text-crimson uppercase">
-          Scrapbook &amp; Illustrated Doodles
-        </p>
-        <h2 className="mt-1 font-serif text-3xl font-semibold text-ink sm:text-4xl">
-          Moments with {coupleLabel}
-        </h2>
-        <p className="mx-auto mt-2 max-w-xl text-sm text-ink-muted">
-          Favorite chapters from our journey together—framed with hand-drawn
-          celebration doodles ahead of Kapurthala.
-        </p>
-        <OrnamentalDivider className="mt-4" />
-      </div>
-
       {/* Scrapbook Grid */}
       <div
         className={

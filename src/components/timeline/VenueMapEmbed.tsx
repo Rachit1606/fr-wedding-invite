@@ -22,7 +22,7 @@ export function VenueMapEmbed({ venue }: VenueMapEmbedProps) {
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div>
           <p className="text-[10px] font-semibold tracking-[0.2em] text-crimson uppercase">
-            Venue &amp; Arrival
+            Venue &amp; Pahunchne Ki Jaankari
           </p>
           <h4 className="mt-1 font-serif text-lg font-semibold text-ink">
             {venue.name}
@@ -54,12 +54,12 @@ export function VenueMapEmbed({ venue }: VenueMapEmbedProps) {
             <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
             <circle cx="12" cy="10" r="3" />
           </svg>
-          Open in Maps
+          Maps Mein Dekhein
         </a>
       </div>
 
       <p className="mt-3 rounded-lg bg-ivory/80 px-3 py-2 text-xs text-ink-muted">
-        <span className="font-semibold text-ink">Logistics: </span>
+        <span className="font-semibold text-ink">Suvidha: </span>
         {venue.parkingOrShuttleNote}
       </p>
     </div>

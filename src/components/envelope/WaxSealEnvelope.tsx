@@ -115,7 +115,7 @@ export function WaxSealEnvelope({
   const isOpen = phase === "opening" || phase === "revealed";
 
   return (
-    <main className="bg-silk-backdrop relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-4 py-8 text-ivory">
+    <main className="bg-silk-backdrop envelope-safe-center relative flex min-h-screen flex-col items-center overflow-hidden px-4 py-6 text-ivory sm:py-8">
       {/* Subtle rotating sacred mandala halo */}
       <svg
         viewBox="0 0 400 400"
@@ -158,22 +158,22 @@ export function WaxSealEnvelope({
 
       {/* Opening Crest & Couple Names */}
       <div className="relative z-10 mb-4 text-center animate-fade-up">
-        <GanpatiEmblem tone="gold" size="md" className="mb-2.5" />
-        <p className="text-[11px] font-medium tracking-[0.3em] text-gold-light/90 uppercase">
+        <GanpatiEmblem tone="gold" size="sm" className="mb-1.5 sm:mb-2.5" />
+        <p className="text-[10px] font-medium tracking-[0.22em] text-gold-light/90 uppercase sm:text-[11px] sm:tracking-[0.3em]">
           Shubh Vivah · {city}
         </p>
-        <h1 className="mt-1.5 font-script text-5xl leading-none text-ivory drop-shadow-[0_4px_16px_rgba(0,0,0,0.45)] sm:text-6xl">
+        <h1 className="mt-1.5 max-w-full break-words font-script text-3xl leading-tight text-ivory drop-shadow-[0_4px_16px_rgba(0,0,0,0.45)] sm:text-6xl">
           {coupleDisplay}
         </h1>
-        <p className="mt-2 font-serif text-xs font-medium tracking-[0.26em] text-gold-light/85 uppercase sm:text-sm">
+        <p className="mt-2 font-serif text-[10px] leading-relaxed font-medium tracking-[0.16em] text-gold-light/85 uppercase sm:text-sm sm:tracking-[0.26em]">
           {dateRangeLabel}
         </p>
       </div>
 
       {/* Interactive 3D Envelope Stage */}
-      <div className="envelope-perspective relative z-10 w-full max-w-[450px] pt-16">
+      <div className="envelope-perspective relative z-10 w-full max-w-[450px] pt-12 sm:pt-16">
         <div
-          className={`relative mx-auto aspect-[4/3] w-full rounded-2xl border-2 border-gold/50 bg-[#E2D2B5] shadow-[0_36px_85px_rgba(8,1,3,0.85)] transition-transform duration-700 ${
+          className={`relative mx-auto aspect-[6/5] w-full rounded-2xl border-2 border-gold/50 bg-[#E2D2B5] shadow-[0_36px_85px_rgba(8,1,3,0.85)] transition-transform duration-700 sm:aspect-[4/3] ${
             isOpen ? "translate-y-12 sm:translate-y-14" : ""
           }`}
         >
@@ -186,7 +186,7 @@ export function WaxSealEnvelope({
           {/* RISING INNER INVITATION CARD (Glides UP out of the pocket) */}
           <div
             data-open={isOpen}
-            className="envelope-card absolute inset-x-4 top-4 bottom-4 z-10 flex flex-col items-center justify-between rounded-xl border border-gold/65 bg-[#FAF4E8] px-5 py-4 text-center text-ink shadow-lg overflow-hidden cursor-pointer"
+            className="envelope-card absolute inset-x-4 top-4 bottom-4 z-10 flex flex-col items-center justify-between gap-1 rounded-xl border border-gold/65 bg-[#FAF4E8] px-3 py-2 text-center text-ink shadow-lg overflow-hidden cursor-pointer sm:px-5 sm:py-4"
             onClick={() => isOpen && onUnlock()}
             role="region"
             aria-label="Rising invitation card preview"
@@ -211,30 +211,32 @@ export function WaxSealEnvelope({
               </svg>
             </div>
 
-            <div className="w-full">
-              <span className="font-serif text-[10px] font-semibold tracking-[0.24em] text-crimson/90 uppercase">
+            <div className="w-full shrink-0">
+              <span className="whitespace-nowrap font-serif text-[9px] font-semibold tracking-[0.12em] text-crimson/90 uppercase sm:text-[10px] sm:tracking-[0.24em]">
                 || Shree Ganeshaya Namah ||
               </span>
-              <p className="mt-1 font-script text-2xl text-crimson">
+              <p className="mt-1 break-words font-script text-xl leading-tight text-crimson sm:text-2xl">
                 {coupleDisplay}
               </p>
-              <OrnamentalDivider tone="gold" className="my-1.5" />
-              <p className="text-[10px] font-semibold tracking-[0.24em] text-crimson uppercase">
+              <OrnamentalDivider tone="gold" className="my-1 sm:my-1.5" />
+              <p className="text-[9px] font-semibold tracking-[0.16em] text-crimson uppercase sm:text-[10px] sm:tracking-[0.24em]">
                 {salutation}
               </p>
-              <p className="font-serif text-xl font-semibold text-ink sm:text-2xl">
+              <p className="line-clamp-2 break-words font-serif text-base leading-tight font-semibold text-ink sm:text-xl sm:leading-normal">
                 {guestDisplayName}
               </p>
-              <p className="text-xs text-ink-muted">{relationTag}</p>
+              <p className="break-words text-[10px] leading-tight text-ink-muted sm:text-xs">
+                {relationTag}
+              </p>
             </div>
 
-            <div className="w-full rounded-lg border border-gold/40 bg-parchment/80 px-3 py-2">
-              <p className="text-[11px] font-semibold tracking-wider text-crimson uppercase">
+            <div className="w-full shrink-0 rounded-lg border border-gold/40 bg-parchment/80 px-2 py-1.5 sm:px-3 sm:py-2">
+              <p className="whitespace-nowrap text-[9px] font-semibold tracking-wide text-crimson uppercase sm:text-[11px] sm:tracking-wider">
                 {eventCount === 1
                   ? "1 Celebration Awaits"
                   : `${eventCount} Celebrations Curated For You`}
               </p>
-              <p className="mt-0.5 line-clamp-1 text-xs text-ink-muted">
+              <p className="mt-0.5 line-clamp-1 text-[10px] leading-tight text-ink-muted sm:text-xs">
                 {eventTitlesSummary}
               </p>
             </div>
@@ -265,14 +267,14 @@ export function WaxSealEnvelope({
 
           {/* Couture Front Nameplate Plaque on Closed Pocket */}
           <div
-            className={`pointer-events-none absolute inset-x-8 bottom-4 z-20 rounded-xl border border-gold/45 bg-ivory/90 px-4 py-2.5 text-center shadow-xs backdrop-blur-xs transition-opacity duration-300 ${
+            className={`pointer-events-none absolute inset-x-5 bottom-3 z-20 rounded-xl border border-gold/45 bg-ivory/90 px-2 py-1.5 text-center shadow-xs backdrop-blur-xs transition-opacity duration-300 sm:inset-x-8 sm:bottom-4 sm:px-4 sm:py-2.5 ${
               isOpen ? "opacity-0" : "opacity-100"
             }`}
           >
-            <p className="text-[9px] font-semibold tracking-[0.26em] text-crimson/85 uppercase">
+            <p className="text-[8px] font-semibold tracking-[0.16em] text-crimson/85 uppercase sm:text-[9px] sm:tracking-[0.26em]">
               {salutation}
             </p>
-            <p className="mt-0.5 font-serif text-lg font-semibold text-ink sm:text-xl">
+            <p className="mt-0.5 line-clamp-2 break-words font-serif text-base leading-tight font-semibold text-ink sm:text-xl sm:leading-normal">
               {guestDisplayName}
             </p>
           </div>
@@ -310,7 +312,7 @@ export function WaxSealEnvelope({
 
           {/* WAX SEAL TRIGGER BUTTON */}
           <div
-            className={`absolute inset-x-0 top-[31%] z-40 flex flex-col items-center transition-all duration-400 ${
+            className={`absolute inset-x-0 top-[14%] z-40 flex flex-col items-center transition-all duration-400 sm:top-[31%] ${
               isOpen
                 ? "pointer-events-none scale-75 opacity-0 -translate-y-4"
                 : "opacity-100"
@@ -320,13 +322,13 @@ export function WaxSealEnvelope({
               type="button"
               onClick={() => handleOpen(true)}
               aria-label={`Break wax seal and open wedding invitation for ${guestDisplayName}`}
-              className="group relative flex flex-col items-center rounded-full p-1 focus-visible:ring-2 focus-visible:ring-gold-light focus-visible:ring-offset-4 focus-visible:ring-offset-crimson-deep focus-visible:outline-none cursor-pointer transition-transform duration-300 hover:scale-105 active:scale-95"
+              className="group relative flex flex-col-reverse items-center rounded-full p-1 focus-visible:ring-2 focus-visible:ring-gold-light focus-visible:ring-offset-4 focus-visible:ring-offset-crimson-deep focus-visible:outline-none cursor-pointer transition-transform duration-300 hover:scale-105 active:scale-95 sm:flex-col"
             >
               <WaxSealEmblem
                 monogram={coupleMonogram}
                 isCracking={isCracking}
               />
-              <span className="mt-3.5 inline-flex items-center gap-2 rounded-full border border-gold/75 bg-crimson-deep/95 px-5 py-1.5 text-[11px] font-semibold tracking-[0.22em] text-gold-light uppercase shadow-lg transition-colors group-hover:bg-crimson">
+              <span className="mb-1.5 mt-0 inline-flex items-center gap-2 rounded-full border border-gold/75 bg-crimson-deep/95 px-3 py-1.5 text-[9px] font-semibold tracking-[0.12em] text-gold-light uppercase shadow-lg transition-colors group-hover:bg-crimson sm:mt-3.5 sm:mb-0 sm:px-5 sm:text-[11px] sm:tracking-[0.22em]">
                 {isCracking ? "Breaking Seal..." : "Tap Wax Seal to Open"}
               </span>
             </button>
