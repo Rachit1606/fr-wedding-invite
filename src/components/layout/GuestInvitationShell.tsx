@@ -11,10 +11,10 @@ export interface GuestInvitationShellProps {
 }
 
 const NAV_LINKS = [
-  { href: "#overview", label: "Nimantran" },
-  { href: "#family", label: "Parivar" },
-  { href: "#schedule", label: "Karyakram" },
-  { href: "#weather", label: "Mausam" },
+  { href: "#overview", label: "Invitation" },
+  { href: "#family", label: "Family" },
+  { href: "#schedule", label: "Schedule" },
+  { href: "#weather", label: "Weather" },
 ];
 
 /**
@@ -68,7 +68,7 @@ export function GuestInvitationShell({
               onClick={onResealEnvelope}
               className="cursor-pointer rounded-full border border-gold/55 bg-parchment/70 px-3 py-1.5 text-[11px] font-semibold text-ink transition hover:bg-gold/20"
             >
-              Re-seal Lifafa
+              Re-seal Envelope
             </button>
           </div>
         </div>

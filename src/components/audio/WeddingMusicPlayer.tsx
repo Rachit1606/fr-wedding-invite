@@ -19,16 +19,16 @@ export interface WeddingAudioController {
 
 const DEFAULT_PLAYLIST: WeddingTrack[] = [
   {
-    id: "alfaaz",
-    title: "Alfaaz",
-    subtitle: "Romantic Wedding Melody",
-    src: "/audio/alfaaz.mp3",
-  },
-  {
     id: "aaj-sajeya",
     title: "Aaj Sajeya",
     subtitle: "Joyful Wedding & Baaraat Anthem",
     src: "/audio/aajsajeya.mp3",
+  },
+  {
+    id: "alfaaz",
+    title: "Alfaaz",
+    subtitle: "Romantic Wedding Melody",
+    src: "/audio/alfaaz.mp3",
   },
 ];
 

@@ -89,13 +89,13 @@ export function PersonalizedHero({
             href="#schedule"
             className="inline-flex items-center justify-center rounded-full border border-crimson bg-crimson px-7 py-2.5 text-xs font-semibold tracking-[0.16em] text-ivory uppercase shadow-sm transition hover:bg-crimson-deep"
           >
-            Karyakram Dekhein
+            View the Schedule
           </a>
           <a
             href="#family"
             className="inline-flex items-center justify-center rounded-full border border-gold/60 bg-ivory px-7 py-2.5 text-xs font-semibold tracking-[0.16em] text-ink uppercase shadow-sm transition hover:bg-parchment hover:border-crimson"
           >
-            Parivar &amp; Aashirwad
+            Family &amp; Blessings
           </a>
         </div>
       </div>
