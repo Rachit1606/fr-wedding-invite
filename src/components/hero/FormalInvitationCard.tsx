@@ -113,23 +113,32 @@ export function FormalInvitationCard({
         </p>
 
         <p className="mt-2.5 text-[10px] font-semibold tracking-[0.26em] text-gold-light uppercase sm:text-xs">
-          With the blessings of
+          With the blessings and good wishes of our beloved elders
         </p>
 
-        <div className="mt-2 space-y-1">
-          <p className="font-serif text-xs font-medium text-ivory/95 sm:text-sm">
-            {groomGrandparents}
-          </p>
-          <p className="text-[10px] italic text-gold-light/90">
-            Dadda Ji &amp; Daddi Ji
-          </p>
-          <p className="pt-1 font-serif text-xs font-medium text-ivory/95 sm:text-sm">
-            {maternalGrandparents}
-          </p>
-          <p className="text-[10px] italic text-gold-light/90">
-            Nanna Ji &amp; Nanni Ji
-          </p>
+        <div className="mt-3 grid w-full max-w-xl grid-cols-1 gap-2 sm:grid-cols-2">
+          <div className="rounded-xl border border-gold/35 bg-black/10 px-3 py-2.5">
+            <p className="text-[10px] font-semibold tracking-[0.16em] text-gold-light uppercase">
+              Dadda Ji &amp; Daddi Ji
+            </p>
+            <p className="mt-1 font-serif text-xs font-medium leading-relaxed text-ivory/95 sm:text-sm">
+              {groomGrandparents}
+            </p>
+          </div>
+          <div className="rounded-xl border border-gold/35 bg-black/10 px-3 py-2.5">
+            <p className="text-[10px] font-semibold tracking-[0.16em] text-gold-light uppercase">
+              Nanna Ji &amp; Nanni Ji
+            </p>
+            <p className="mt-1 font-serif text-xs font-medium leading-relaxed text-ivory/95 sm:text-sm">
+              {maternalGrandparents}
+            </p>
+          </div>
         </div>
+        <p className="mt-2 max-w-xl font-serif text-[11px] italic leading-relaxed text-ivory/80 sm:text-xs">
+          Their love, guidance, and blessings have been a cherished part of our
+          journey, and we carry them with us as we begin this beautiful new
+          chapter together.
+        </p>
 
         <div className="my-2 flex items-center gap-3 sm:my-3" aria-hidden="true">
           <span className="h-px w-10 bg-gradient-to-r from-transparent to-gold/70" />
@@ -139,7 +148,7 @@ export function FormalInvitationCard({
 
         
         <p className="mt-3 text-[10px] font-semibold tracking-[0.2em] text-gold-light uppercase sm:text-xs">
-          We invite you to the wedding of
+          We invite you to join us in celebrating the wedding of
         </p>
 
         {/* Couple's Names */}
