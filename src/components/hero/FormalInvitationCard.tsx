@@ -165,7 +165,7 @@ export function FormalInvitationCard({
             <span className="font-medium">{brideParents}</span>
           </p>
           <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
-            Andheri West, Mumbai
+            Andheri East, Mumbai
           </p>
         </div>
 

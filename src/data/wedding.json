@@ -30,7 +30,7 @@
     "groomLabel": "Groom",
     "groomGrandparents": "Grandson of Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata",
     "groomParents": "Son of Mr. Vikas Khanna & Mrs. Anita Khanna",
-    "brideParents": "Daughter of Mr. Jayant Vora & Mrs. Rama Vora",
+    "brideParents": "Mr. Jayant Vora & Mrs. Rama Vora",
     "datesHighlight": "09 Feb (Tuesday) · 10 Feb (Wednesday) · 11 Feb (Thursday) — 2027",
     "description": "Three days of celebration — beginning with Shagun and the Ring Ceremony, continuing with Jaggo, dinner and dance at our residence, and culminating in the Sehra Bandi and Baraat departure for Ramada by Wyndham."
   },
@@ -41,6 +41,7 @@
     "familyCard": {
       "title": "The Khanna & Manocha Families",
       "grandparents": "Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata",
+      "maternalGrandparents": "Mr. Raj Kumar Manocha & Mrs. Swarn Kanta",
       "parents": "Mrs. Anita Khanna & Mr. Vikas Khanna"
     }
   },

@@ -49,6 +49,7 @@ export interface IntroDetails {
 export interface FamilyCardDetails {
   title: string;
   grandparents: string;
+  maternalGrandparents: string;
   parents: string;
 }
 

@@ -19,6 +19,7 @@ export function FamilyBlessingsSection({
   const familyCard = familySection?.familyCard ?? {
     title: "The Khanna Family",
     grandparents: "Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata",
+    maternalGrandparents: "Mr. Raj Kumar Manocha & Mrs. Swarn Kanta",
     parents: "Mrs. Anita Khanna & Mr. Vikas Khanna",
   };
 
@@ -57,7 +58,7 @@ export function FamilyBlessingsSection({
             Hosts &amp; Family · Kapurthala
           </p>
 
-          <div className="mt-8 grid gap-5 sm:grid-cols-2">
+          <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {/* Grandparents Block */}
             <div className="rounded-2xl border border-gold/35 bg-parchment/65 p-5 text-center transition hover:border-gold/60">
               <span className="inline-block rounded-full border border-gold/50 bg-ivory px-3 py-1 text-[10px] font-semibold tracking-[0.18em] text-crimson uppercase">
@@ -65,6 +66,19 @@ export function FamilyBlessingsSection({
               </span>
               <p className="mt-3 font-serif text-lg font-medium text-ink">
                 {familyCard.grandparents} ❧
+              </p>
+              <p className="mt-1 text-xs italic text-ink-muted">
+                Unka aashirwad hamesha hamare saath hai
+              </p>
+            </div>
+
+            {/* Maternal Grandparents Block */}
+            <div className="rounded-2xl border border-gold/35 bg-parchment/65 p-5 text-center transition hover:border-gold/60">
+              <span className="inline-block rounded-full border border-gold/50 bg-ivory px-3 py-1 text-[10px] font-semibold tracking-[0.18em] text-crimson uppercase">
+                Nanna · Nanni
+              </span>
+              <p className="mt-3 font-serif text-lg font-medium text-ink">
+                {familyCard.maternalGrandparents} ❧
               </p>
               <p className="mt-1 text-xs italic text-ink-muted">
                 Unka aashirwad hamesha hamare saath hai
