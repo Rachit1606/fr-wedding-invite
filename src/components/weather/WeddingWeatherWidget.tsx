@@ -85,6 +85,12 @@ export function WeddingWeatherWidget({
 
       <div className="mt-7 grid gap-4 md:grid-cols-3">
         {forecast.map((day) => {
+          const celebrationLabel =
+            day.dateIso === "2027-02-09"
+              ? "Shagun & Ring Ceremony Day"
+              : day.dateIso === "2027-02-10"
+                ? "Haldi & Jaggo Day"
+                : null;
           const isWeddingDay = day.dateIso === "2027-02-11";
           return (
             <div
@@ -109,9 +115,9 @@ export function WeddingWeatherWidget({
                 </div>
 
                 <div className="mt-3 flex flex-wrap gap-1.5">
-                  {day.isInvitedDay && (
+                  {celebrationLabel && (
                     <span className="inline-flex items-center rounded-full bg-crimson px-2.5 py-0.5 text-[10px] font-semibold tracking-wider text-ivory uppercase">
-                      Your Celebration Day
+                      {celebrationLabel}
                     </span>
                   )}
                   {isWeddingDay && (

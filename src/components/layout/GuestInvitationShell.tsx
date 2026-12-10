@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
 import type { GuestProfile, WeddingMetadata } from "@/types";
 import { OrnamentalDivider } from "@/components/ui/OrnamentalDivider";
 
@@ -152,16 +151,8 @@ export function GuestInvitationShell({
 
           <OrnamentalDivider className="py-2" />
 
-          <p className="text-xs text-ink-muted">
-            Yeh nimantran khaas{" "}
-            <span className="font-semibold text-ink">{guest.displayName}</span>{" "}
-            ke liye hai.{" "}
-            <Link
-              href="/"
-              className="font-medium text-crimson underline decoration-gold/60 underline-offset-4 hover:text-crimson-deep"
-            >
-              Doosra Guest Code Daalein
-            </Link>
+          <p className="text-xs tracking-wide text-ink-muted">
+            © 2027 Property of Rachit Khanna &amp; Freya Vora. All rights reserved.
           </p>
         </div>
       </footer>

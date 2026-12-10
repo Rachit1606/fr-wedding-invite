@@ -48,11 +48,11 @@ const EVENT_THEME_REGISTRY: Record<string, EventThemeStyle> = {
     categoryLabel: "Garden Courtyard",
   },
   "phulkari-midnight": {
-    accentBorderClass: "border-[#9D174D]/45",
-    headerGradientClass: "from-[#FCF0F5] via-[#F8E2EB] to-[#F2D5E3]",
-    badgeClass: "border-[#9D174D]/40 bg-[#9D174D]/12 text-[#7A123D]",
-    pillTextClass: "text-[#9D174D]",
-    dotColorClass: "bg-[#C21E56]",
+    accentBorderClass: "border-[#16655B]/45",
+    headerGradientClass: "from-[#EEF7F4] via-[#E5F2EE] to-[#D8EBE5]",
+    badgeClass: "border-[#16655B]/40 bg-[#16655B]/12 text-[#114B44]",
+    pillTextClass: "text-[#16655B]",
+    dotColorClass: "bg-[#16655B]",
     categoryLabel: "Folk Night",
   },
   "crimson-heritage": {
@@ -61,7 +61,7 @@ const EVENT_THEME_REGISTRY: Record<string, EventThemeStyle> = {
     badgeClass: "border-[#7A1C2E]/40 bg-[#7A1C2E]/12 text-[#6B1829]",
     pillTextClass: "text-[#6B1829]",
     dotColorClass: "bg-[#7A1C2E]",
-    categoryLabel: "Sacred Pheras",
+    categoryLabel: "Wedding Day",
   },
   "velvet-gala": {
     accentBorderClass: "border-[#3B2F4A]/45",
