@@ -127,15 +127,15 @@ export function FormalInvitationCard({
             )}
           </h2>
           <p className="mt-1 font-serif text-xs text-ivory/90 sm:text-sm">
-            <span className="italic text-gold-light">Son of</span>{" "}
+            <span className="mr-1 italic text-gold-light">Son of</span>{" "}
             <span className="font-medium">{groomParents}</span>
           </p>
           <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
-            <span className="italic text-gold-light/90">Grandson of</span>{" "}
+            <span className="mr-1 italic text-gold-light/90">Grandson of</span>{" "}
             {groomGrandparents}
           </p>
           <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
-            <span className="italic text-gold-light/90">Grandson of</span>{" "}
+            <span className="mr-1 italic text-gold-light/90">Grandson of</span>{" "}
             Mr. Raj Kumar Manocha &amp; Mrs. Swarn Kanta
           </p>
         </div>
@@ -161,7 +161,7 @@ export function FormalInvitationCard({
             )}
           </h2>
           <p className="mt-1 font-serif text-xs text-ivory/90 sm:text-sm">
-            <span className="italic text-gold-light">Daughter of</span>{" "}
+            <span className="mr-1 italic text-gold-light">Daughter of</span>{" "}
             <span className="font-medium">{brideParents}</span>
           </p>
           <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
