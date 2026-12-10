@@ -10,6 +10,7 @@ export interface FormalInvitationCardProps {
   brideFirstName?: string;
   groomParents?: string;
   groomGrandparents?: string;
+  maternalGrandparents?: string;
   brideParents?: string;
   dateRangeLabel?: string;
   city?: string;
@@ -26,7 +27,8 @@ export function FormalInvitationCard({
   brideFirstName = "Freya",
   groomParents = "Mr. Vikas Khanna & Mrs. Anita Khanna",
   groomGrandparents = "Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata",
-  brideParents = "Ms. Rama Jayant Vora",
+  maternalGrandparents = "Mr. Raj Kumar Manocha & Mrs. Swarn Kanta",
+  brideParents = "Mr. Jayant Vora & Mrs. Rama Vora",
   dateRangeLabel = "09 – 11 Feb 2027",
   city = "Kapurthala, Punjab",
 }: FormalInvitationCardProps) {
@@ -110,13 +112,38 @@ export function FormalInvitationCard({
           Jai Bawa Lal Dayal Ji
         </p>
 
-        {/* Together with Their Families */}
         <p className="mt-2.5 text-[10px] font-semibold tracking-[0.26em] text-gold-light uppercase sm:text-xs">
-          With all family members
+          With the blessings of
         </p>
 
-        {/* Groom's Name + Parents + Grandparents */}
-        <div className="mt-3 sm:mt-4">
+        <div className="mt-2 space-y-1">
+          <p className="font-serif text-xs font-medium text-ivory/95 sm:text-sm">
+            {groomGrandparents}
+          </p>
+          <p className="text-[10px] italic text-gold-light/90">
+            Dadda Ji &amp; Daddi Ji
+          </p>
+          <p className="pt-1 font-serif text-xs font-medium text-ivory/95 sm:text-sm">
+            {maternalGrandparents}
+          </p>
+          <p className="text-[10px] italic text-gold-light/90">
+            Nanna Ji &amp; Nanni Ji
+          </p>
+        </div>
+
+        <div className="my-2 flex items-center gap-3 sm:my-3" aria-hidden="true">
+          <span className="h-px w-10 bg-gradient-to-r from-transparent to-gold/70" />
+          <span className="font-script text-2xl leading-none text-gold">❧</span>
+          <span className="h-px w-10 bg-gradient-to-l from-transparent to-gold/70" />
+        </div>
+
+        
+        <p className="mt-3 text-[10px] font-semibold tracking-[0.2em] text-gold-light uppercase sm:text-xs">
+          We invite you to the wedding of
+        </p>
+
+        {/* Couple's Names */}
+        <div className="mt-1 sm:mt-2">
           <h2 className="min-h-[2.6rem] font-script text-4xl leading-none text-[#F9E8B8] sm:min-h-[3.5rem] sm:text-6xl">
             <span>{typedGroom}</span>
             {isTypingGroom && (
@@ -130,13 +157,8 @@ export function FormalInvitationCard({
             <span className="mr-1 italic text-gold-light">Son of</span>{" "}
             <span className="font-medium">{groomParents}</span>
           </p>
-          <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
-            <span className="mr-1 italic text-gold-light/90">Grandson of</span>{" "}
-            {groomGrandparents}
-          </p>
-          <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
-            <span className="mr-1 italic text-gold-light/90">Grandson of</span>{" "}
-            Mr. Raj Kumar Manocha &amp; Mrs. Swarn Kanta
+          <p className="mt-0.5 text-[11px] text-ivory/75 sm:text-xs">
+            Kapurthala, Punjab
           </p>
         </div>
 
@@ -149,7 +171,7 @@ export function FormalInvitationCard({
           <span className="h-px w-10 bg-gradient-to-l from-transparent to-gold/70" />
         </div>
 
-        {/* Bride's Name + Parent */}
+        {/* Bride's Name */}
         <div>
           <h2 className="min-h-[2.6rem] font-script text-4xl leading-none text-[#F9E8B8] sm:min-h-[3.5rem] sm:text-6xl">
             <span>{typedBride}</span>
@@ -164,9 +186,14 @@ export function FormalInvitationCard({
             <span className="mr-1 italic text-gold-light">Daughter of</span>{" "}
             <span className="font-medium">{brideParents}</span>
           </p>
-          <p className="mt-0.5 font-serif text-[11px] text-ivory/75 sm:text-xs">
+          <p className="mt-0.5 text-[11px] text-ivory/75 sm:text-xs">
             Andheri East, Mumbai
           </p>
+        </div>
+        <div className="my-2 flex items-center gap-3 sm:my-3">
+          <span className="h-px w-10 bg-gradient-to-r from-transparent to-gold/70" />
+          <span className="font-script text-2xl leading-none text-gold">❧</span>
+          <span className="h-px w-10 bg-gradient-to-l from-transparent to-gold/70" />
         </div>
 
         {/* Beautiful Wedding Invitation Message */}

@@ -33,8 +33,11 @@ export function PersonalizedHero({
       <FormalInvitationCard
         groomFirstName={wedding.coupleNames.first}
         brideFirstName={wedding.coupleNames.second}
-        groomParents="Mr. Vikas Khanna & Mrs. Anita Khanna"
-        groomGrandparents="Mr. Ramesh Chander Khanna & Late Mrs. Saroj Lata"
+        groomParents={intro?.groomParents}
+        groomGrandparents={intro?.groomGrandparents}
+        maternalGrandparents={
+          wedding.familySection?.familyCard.maternalGrandparents
+        }
         brideParents={intro?.brideParents ?? "Ms. Rama Jayant Vora"}
         dateRangeLabel={wedding.dateRangeLabel}
         city={`${wedding.city}, ${wedding.state}`}

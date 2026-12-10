@@ -62,7 +62,7 @@ export function FamilyBlessingsSection({
             {/* Grandparents Block */}
             <div className="rounded-2xl border border-gold/35 bg-parchment/65 p-5 text-center transition hover:border-gold/60">
               <span className="inline-block rounded-full border border-gold/50 bg-ivory px-3 py-1 text-[10px] font-semibold tracking-[0.18em] text-crimson uppercase">
-                Grandparents
+                Dadda · Daddi
               </span>
               <p className="mt-3 font-serif text-lg font-medium text-ink">
                 {familyCard.grandparents} ❧
