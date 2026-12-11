@@ -917,5 +917,22 @@
                                 "baraat",
                                 "haldi"
                             ]
+    },
+    {
+        "id":  "guest-056",
+        "slug":  "taranjeet-kaur",
+        "displayName":  "Taranjeet Kaur \u0026 Family",
+        "salutation":  "Dear",
+        "side":  "groom",
+        "relationTag":  "Dear Family",
+        "personalNote":  "The traditions and celebrations of Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.",
+        "invitedEventIds":  [
+                                "mehndi",
+                                "shagun",
+                                "dj-night-jaago",
+                                "sehrabandi",
+                                "baraat",
+                                "haldi"
+                            ]
     }
 ]
