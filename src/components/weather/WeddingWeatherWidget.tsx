@@ -74,16 +74,25 @@ export function WeddingWeatherWidget({
           Destination Climate Preview
         </p>
         <h2 className="mt-1 font-serif text-3xl font-semibold text-ink sm:text-4xl">
-          {city} Wedding Week Forecast
+          {forecast.length === 1
+            ? `${city} Wedding Day Forecast`
+            : `${city} Wedding Week Forecast`}
         </h2>
         <p className="mx-auto mt-2 max-w-2xl text-sm text-ink-muted">
           February in Punjab brings bright winter sunshine, pleasant afternoons,
-          and crisp starlit evenings. Seasonal outlook for Feb 9–11, 2027:
+          and crisp starlit evenings.{" "}
+          {forecast.length === 1
+            ? "Seasonal outlook for Feb 11, 2027:"
+            : "Seasonal outlook for Feb 9–11, 2027:"}
         </p>
         <OrnamentalDivider className="mt-4" />
       </div>
 
-      <div className="mt-7 grid gap-4 md:grid-cols-3">
+      <div
+        className={`mt-7 grid gap-4 ${
+          forecast.length === 1 ? "mx-auto max-w-md" : "md:grid-cols-3"
+        }`}
+      >
         {forecast.map((day) => {
           const celebrationLabel =
             day.dateIso === "2027-02-09"

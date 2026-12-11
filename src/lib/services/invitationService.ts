@@ -84,20 +84,58 @@ export class InvitationService {
     ]);
 
     const invitedDateSet = new Set(events.map((event) => event.dateIso));
-    const weatherForecast = rawForecast.map((day) => ({
-      ...day,
-      isInvitedDay: invitedDateSet.has(day.dateIso),
-    }));
+    const isWeddingDayOnly =
+      events.length > 0 &&
+      events.every((event) => event.dateIso === "2027-02-11");
+    const weatherForecast = rawForecast
+      .filter((day) => !isWeddingDayOnly || day.dateIso === "2027-02-11")
+      .map((day) => ({
+        ...day,
+        isInvitedDay: invitedDateSet.has(day.dateIso),
+      }));
 
     const isBrideSide = guest.side === "bride";
     const personalizedWedding: WeddingMetadata = {
       ...wedding,
+      dateRangeLabel: isWeddingDayOnly
+        ? "11 Feb (Thu) — 2027"
+        : wedding.dateRangeLabel,
       coupleNames: {
         ...wedding.coupleNames,
         first: isBrideSide ? "Freya" : "Rachit",
         second: isBrideSide ? "Rachit" : "Freya",
         monogram: isBrideSide ? "F & R" : "R & F",
       },
+      introDetails: wedding.introDetails
+        ? {
+            ...wedding.introDetails,
+            datesHighlight: isWeddingDayOnly
+              ? "11 Feb (Thursday) — 2027"
+              : wedding.introDetails.datesHighlight,
+            description: isWeddingDayOnly
+              ? "Join Rachit and Freya for the Sehra Bandi and Baraat departure, culminating in their wedding celebration at Ramada by Wyndham."
+              : wedding.introDetails.description,
+          }
+        : wedding.introDetails,
+      familySection: wedding.familySection
+        ? {
+            ...wedding.familySection,
+            body: isWeddingDayOnly
+              ? "Surrounded by our elders, parents, and dear relatives, we open our home and hearts to you for Rachit and Freya's wedding celebration."
+              : wedding.familySection.body,
+          }
+        : wedding.familySection,
+      closingDetails: wedding.closingDetails
+        ? {
+            ...wedding.closingDetails,
+            signOff: isWeddingDayOnly
+              ? "Khanna Family · Manocha Family · Kapurthala · 11 Feb 2027"
+              : wedding.closingDetails.signOff,
+            eventsStrip: isWeddingDayOnly
+              ? ["Sehra Bandi", "Departure of Baraat"]
+              : wedding.closingDetails.eventsStrip,
+          }
+        : wedding.closingDetails,
       hosts: {
         brideSide: isBrideSide ? wedding.hosts.brideSide : wedding.hosts.groomSide,
         groomSide: isBrideSide ? wedding.hosts.groomSide : wedding.hosts.brideSide,

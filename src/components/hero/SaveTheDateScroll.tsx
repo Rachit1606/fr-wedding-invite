@@ -13,6 +13,7 @@ export interface SaveTheDateScrollProps {
   muhuratLabel?: string;
   targetIso?: string;
   venueLabel?: string;
+  dateRangeStrip?: string;
 }
 
 interface ConfettiPiece {
@@ -45,6 +46,7 @@ export function SaveTheDateScroll({
   muhuratLabel = "Muhurat & Baraat: 8:00 PM IST",
   targetIso = "2027-02-11T20:00:00+05:30",
   venueLabel = "Ramada by Wyndham, Kapurthala, Punjab",
+  dateRangeStrip = "09 · 10 · 11 Feb 2027",
 }: SaveTheDateScrollProps) {
   const [isOpen, setIsOpen] = useState(false);
   const [pullOffset, setPullOffset] = useState(0);
@@ -267,7 +269,7 @@ export function SaveTheDateScroll({
             <div className="mt-4 flex items-center justify-center gap-3 text-crimson/70">
               <RoseDecor size={36} tone="blush" />
               <span className="font-serif text-xs italic text-ink-muted">
-                09 · 10 · 11 Feb 2027
+                {dateRangeStrip}
               </span>
               <RoseDecor size={36} tone="blush" className="rotate-45" />
             </div>

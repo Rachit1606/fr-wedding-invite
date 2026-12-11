@@ -16,8 +16,12 @@ export interface PersonalizedHeroProps {
 export function PersonalizedHero({
   guest,
   wedding,
+  invitedEvents,
 }: PersonalizedHeroProps) {
   const isBrideSide = guest.side === "bride";
+  const isWeddingDayOnly =
+    invitedEvents.length > 0 &&
+    invitedEvents.every((event) => event.dateIso === "2027-02-11");
   const primaryFullName = isBrideSide
     ? wedding.coupleNames.brideFullName
     : wedding.coupleNames.groomFullName;
@@ -39,7 +43,9 @@ export function PersonalizedHero({
           wedding.familySection?.familyCard.maternalGrandparents
         }
         brideParents={intro?.brideParents ?? "Ms. Rama Jayant Vora"}
-        dateRangeLabel={wedding.dateRangeLabel}
+        dateRangeLabel={
+          isWeddingDayOnly ? "11 Feb 2027" : wedding.dateRangeLabel
+        }
         city={`${wedding.city}, ${wedding.state}`}
       />
 
@@ -50,6 +56,9 @@ export function PersonalizedHero({
         muhuratLabel="Auspicious Muhurat & Baraat: 8:00 PM"
         targetIso={wedding.primaryCeremonyIso}
         venueLabel={`Ramada by Wyndham, ${wedding.city}, ${wedding.state}`}
+        dateRangeStrip={
+          isWeddingDayOnly ? "11 Feb 2027" : "09 · 10 · 11 Feb 2027"
+        }
       />
 
       <section
@@ -65,7 +74,7 @@ export function PersonalizedHero({
         <RoyalWeddingCard
           coupleTitle={`${wedding.coupleNames.first} & ${wedding.coupleNames.second}`}
           coupleSubtitle={`${primaryFullName} & ${secondaryFullName}`}
-          dateVenueLabel={`${wedding.dateRangeLabel} • ${wedding.city}, ${wedding.state}`}
+          dateVenueLabel={`${isWeddingDayOnly ? "11 Feb (Thu) — 2027" : wedding.dateRangeLabel} • ${wedding.city}, ${wedding.state}`}
         />
 
         <OrnamentalDivider className="my-7" />

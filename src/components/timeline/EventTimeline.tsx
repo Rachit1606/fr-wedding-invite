@@ -14,45 +14,6 @@ export interface EventTimelineProps {
   guestDisplayName: string;
 }
 
-const AT_A_GLANCE_EVENTS = [
-  {
-    name: "Mehndi Ceremony",
-    time: "12:00 PM",
-    dateBadge: "9 Feb · 01 / 06",
-    targetId: "mehndi",
-  },
-  {
-    name: "Shagun & Ring Ceremony",
-    time: "8:00 PM onwards",
-    dateBadge: "9 Feb · 02 / 06",
-    targetId: "shagun",
-  },
-  {
-    name: "Haldi Ceremony",
-    time: "12:00 PM",
-    dateBadge: "10 Feb · 03 / 06",
-    targetId: "haldi",
-  },
-  {
-    name: "Jaggo, Dine & Dance",
-    time: "8:00 PM onwards",
-    dateBadge: "10 Feb · 04 / 06",
-    targetId: "dj-night-jaago",
-  },
-  {
-    name: "Sehra Bandi",
-    time: "7:30 PM",
-    dateBadge: "11 Feb · 05 / 06",
-    targetId: "sehrabandi",
-  },
-  {
-    name: "Departure of Baraat",
-    time: "8:00 PM for Ramada by Wyndham",
-    dateBadge: "11 Feb · 06 / 06",
-    targetId: "baraat",
-  },
-];
-
 /**
  * Schedule of ceremonies component supporting day filters, at-a-glance overview,
  * and individual ceremony cards.
@@ -71,6 +32,17 @@ export function EventTimeline({
   const totalFunctions = eventsByDate.reduce(
     (sum, group) => sum + group.events.length,
     0,
+  );
+  const isWeddingDayOnly =
+    eventsByDate.length === 1 &&
+    eventsByDate[0]?.dateIso === "2027-02-11";
+  const atAGlanceEvents = eventsByDate.flatMap((group) =>
+    group.events.map((event) => ({
+      name: event.title,
+      time: event.timeRangeLabel,
+      dateBadge: event.dateLabel,
+      targetId: event.slug,
+    })),
   );
 
   return (
@@ -105,15 +77,23 @@ export function EventTimeline({
       <div className="rounded-2xl border border-gold/45 bg-parchment/60 p-5 shadow-xs sm:p-7">
         <div className="text-center">
           <h3 className="font-serif text-xl font-semibold text-ink sm:text-2xl">
-            At a Glance — Mehndi to Baraat
+            {isWeddingDayOnly
+              ? "At a Glance — Wedding Day"
+              : "At a Glance — Mehndi to Baraat"}
           </h3>
           <p className="mt-1 font-serif text-xs italic text-crimson sm:text-sm">
-            9 Feb · Mehndi at noon → 11 Feb · Baraat departure at 8 PM
+            {isWeddingDayOnly
+              ? "11 Feb · Sehra Bandi at 7:30 PM → Baraat departure at 8 PM"
+              : "9 Feb · Mehndi at noon → 11 Feb · Baraat departure at 8 PM"}
           </p>
         </div>
 
-        <div className="mt-5 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-          {AT_A_GLANCE_EVENTS.map((item) => (
+        <div
+          className={`mt-5 grid gap-2.5 ${
+            isWeddingDayOnly ? "sm:grid-cols-2" : "sm:grid-cols-2 lg:grid-cols-4"
+          }`}
+        >
+          {atAGlanceEvents.map((item) => (
             <a
               key={item.name}
               href={`#${item.targetId}`}
