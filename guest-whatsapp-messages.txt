@@ -1,5 +1,5 @@
 RACHIT & FREYA - PERSONALIZED WHATSAPP INVITATIONS
-Ready-to-send messages for 55 guest households
+Ready-to-send messages for 57 guest households
 Each message includes the guest-specific invitation link, code, and personal note.
 MESSAGE 01 - Hemant Bajaj & Family
 
@@ -13,6 +13,24 @@ Use the link below to open your personalized invitation and view the ceremonies 
 
 Your invitation: https://rachit-weds-freya.vercel.app/guest_code=hemant-bajaj
 Your invitation code: hemant-bajaj
+
+With love and warm regards,
+Khanna Family
+
+========================================================================
+
+MESSAGE 57 - Gaurav Sehdev & Family
+
+Hello Gaurav Sehdev & Family,
+
+We are delighted to share the joy of Rachit and Freya's wedding with you.
+The traditions and celebrations in Kapurthala would be incomplete without your blessings and presence. Please join Rachit and Freya as they begin their new life together.
+
+Your presence and blessings are the greatest gift we could receive. The wedding celebrations in Kapurthala will take place on 9, 10, and 11 February 2027.
+Use the link below to open your personalized invitation and view the ceremonies designated for you.
+
+Your invitation: https://rachit-weds-freya.vercel.app/guest_code=gaurav-sehdev
+Your invitation code: gaurav-sehdev
 
 With love and warm regards,
 Khanna Family
